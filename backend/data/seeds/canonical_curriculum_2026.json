@@ -1,0 +1,1098 @@
+{
+  "schema_version": "2026.1",
+  "units": [
+    {
+      "unit_code": "PR_GT_PLDC_CH0_GENERAL",
+      "chapter_number": 0,
+      "chapter_title": "Chương Tổng quan: Lý luận chung về Nhà nước và Pháp luật",
+      "section_title": "Khung lý luận mở rộng môn Pháp luật đại cương",
+      "unit_type": "barem",
+      "content": "Khung lý luận mở rộng môn Pháp luật đại cương\n\nLý luận chung về bản chất giai cấp và xã hội của pháp luật, các hình thức thực hiện pháp luật (Tuân thủ, Thi hành, Sử dụng, Áp dụng pháp luật) và hiệu lực của văn bản quy phạm pháp luật.",
+      "legal_basis": [
+        "GENERAL_THEORY"
+      ]
+    },
+    {
+      "unit_code": "PR_GT_PLDC_CH1_QPPL",
+      "chapter_number": 1,
+      "chapter_title": "Chương 1: Nguồn và Quy phạm pháp luật",
+      "section_title": "Cơ cấu 3 bộ phận của Quy phạm pháp luật",
+      "unit_type": "barem",
+      "content": "Cơ cấu 3 bộ phận của Quy phạm pháp luật\n\nQuy phạm pháp luật là quy tắc xử sự chung do Nhà nước ban hành và bảo đảm thực hiện. Cấu trúc gồm 3 bộ phận: 1. Giả định (Ai? Điều kiện, hoàn cảnh nào?); 2. Quy định (Được làm gì, không được làm gì, phải làm gì và như thế nào?); 3. Chế tài (Hậu quả bất lợi gì nếu không tuân thủ?). Quy phạm có thể khuyết bộ phận Quy định (thường dẫn chiếu) hoặc khuyết bộ phận Chế tài.",
+      "legal_basis": [
+        "QPPL_STRUCT"
+      ]
+    },
+    {
+      "unit_code": "PR_GT_PLDC_TRUE_FALSE_METHOD",
+      "chapter_number": 1,
+      "chapter_title": "Chương 1: Những vấn đề lý luận chung về Nhà nước và Pháp luật",
+      "section_title": "Phương pháp luận giải câu hỏi Nhận định Đúng / Sai",
+      "unit_type": "barem",
+      "content": "Phương pháp luận giải câu hỏi Nhận định Đúng / Sai\n\nBỐ CỤC BẮT BUỘC 3 PHẦN KHI GIẢI CÂU NHẬN ĐỊNH ĐÚNG / SAI:\n\n1. KẾT LUẬN TIÊN QUYẾT:\n- Ghi rõ ràng một trong hai từ: 'NHẬN ĐỊNH ĐÚNG' hoặc 'NHẬN ĐỊNH SAI'. (Nếu không có kết luận rõ ràng, bị trừ 50% số điểm của câu).\n\n2. CĂN CỨ PHÁP LÝ / LÝ LUẬN:\n- Trích dẫn chính xác Điều, Khoản của văn bản luật tương ứng (VD: Căn cứ Khoản 1 Điều 12 Bộ luật Hình sự 2015).\n- Nếu là câu hỏi lý luận: Trích dẫn khái niệm/nguyên lý trong Giáo trình PLĐC của Bộ GD&ĐT.\n\n3. GIẢI THÍCH VÀ PHẢN CHỨNG:\n- Nếu nhận định SAI: Chỉ ra trường hợp ngoại lệ hoặc chỉ ra điểm mâu thuẫn giữa câu nhận định với quy định pháp luật (chú ý các từ tuyệt đối hóa như 'luôn luôn', 'mọi', 'chỉ khi', 'bắt buộc').\n- Nếu nhận định ĐÚNG: Nêu rõ phân tích lý do tại sao quy định đó là đúng đắn và phù hợp với thực tiễn.",
+      "legal_basis": [
+        "TRUE_FALSE"
+      ]
+    },
+    {
+      "unit_code": "PR_TMU_PLDC_CH1_NHA_NUOC",
+      "chapter_number": 1,
+      "chapter_title": "Chương 1: Những vấn đề lý luận cơ bản về nhà nước - Nhà nước CHXHCN VN",
+      "section_title": "Lý luận về Nhà nước và Nhà nước CHXHCN Việt Nam (ĐH Thương Mại)",
+      "unit_type": "barem",
+      "content": "Lý luận về Nhà nước và Nhà nước CHXHCN Việt Nam (ĐH Thương Mại)\n\nNhà nước là tổ chức quyền lực công cộng đặc biệt có bộ máy cưỡng chế chuyên nghiệp. Bản chất gồm tính giai cấp và tính xã hội. Nhà nước Việt Nam là nhà nước pháp quyền XHCN của nhân dân, do nhân dân, vì nhân dân.",
+      "legal_basis": [
+        "GENERAL_THEORY"
+      ]
+    },
+    {
+      "unit_code": "TB_CH01_1.1.1",
+      "chapter_number": 1,
+      "chapter_title": "Chương 1: Một số vấn đề lý luận cơ bản về nhà nước - Nhà nước CHXHCN Việt Nam",
+      "section_title": "Nguồn gốc của Nhà nước (Quan niệm phi Mác-xít và Học thuyết Mác - Lênin)",
+      "unit_type": "textbook",
+      "content": "Lý giải nguồn gốc nhà nước qua các học thuyết phi Mác-xít và 2 tiền đề kinh tế - xã hội của Chủ nghĩa Mác - Lênin.\n\nI. CÁC QUAN NIỆM PHI MÁC-XÍT VỀ NGUỒN GỐC NHÀ NƯỚC:\n1. Thuyết thần học: Thượng đế là người sắp đặt trật tự xã hội, nhà nước là do Thượng đế sáng tạo ra để bảo vệ trật tự chung; quyền lực nhà nước là vĩnh cửu và con người có bổn phận phục tùng (J.Calvin, J.Althisius).\n2. Thuyết gia trưởng: Nhà nước là kết quả phát triển tự nhiên của gia đình và quyền gia trưởng; quyền lực nhà nước giống như quyền lực gia trưởng của người đứng đầu gia đình (Aristote, Bodin).\n3. Thuyết bạo lực: Nhà nước xuất hiện trực tiếp từ việc sử dụng bạo lực của thị tộc này đối với thị tộc khác, thị tộc chiến thắng lập ra bộ máy nhà nước để nô dịch kẻ chiến bại (Hume, Gumplowicz, E.Duhring).\n4. Thuyết khế ước xã hội: Nhà nước ra đời từ một bản \"khế ước xã hội\" (hợp đồng) giữa các thành viên nhằm bảo vệ quyền tự nhiên của con người. Nếu nhà nước vi phạm khế ước, nhân dân có quyền lật đổ và lập khế ước mới (Thomas Hobbes, John Locke, J.J.Rousseau).\n\nII. HỌC THUYẾT MÁC - LÊNIN VỀ NGUỒN GỐC NHÀ NƯỚC:\nChủ nghĩa Mác - Lênin khẳng định nhà nước là một hiện tượng lịch sử khách quan, xuất hiện khi xã hội phát triển đến một giai đoạn nhất định do 2 tiền đề:\n1. Tiền đề kinh tế: Lực lượng sản xuất phát triển qua ba lần phân công lao động xã hội lớn (Chăn nuôi tách khỏi trồng trọt -> Thủ công nghiệp tách khỏi nông nghiệp -> Thương nghiệp xuất hiện) làm năng suất lao động tăng, xuất hiện của cải dư thừa, dẫn đến sự xuất hiện của chế độ tư hữu về tư liệu sản xuất.\n2. Tiền đề xã hội: Xã hội phân chia thành các giai cấp đối kháng có lợi ích mâu thuẫn gay gắt không thể điều hòa. Để giữ cho sự xung đột giai cấp không tự thiêu hủy xã hội, giai cấp thống trị đã lập ra bộ máy quyền lực công đặc biệt để trấn áp và quản lý - đó là Nhà nước.\n\nCăn cứ pháp lý: Học thuyết Mác - Lênin về Nhà nước và Pháp luật, Tác phẩm Nguồn gốc của gia đình, của tư hữu và của nhà nước (Ph.Ăngghen)",
+      "legal_basis": [
+        "nguồn gốc nhà nước",
+        "thuyết thần học",
+        "thuyết gia trưởng",
+        "thuyết bạo lực",
+        "khế ước xã hội",
+        "mác lênin",
+        "tiền đề kinh tế",
+        "tiền đề xã hội"
+      ]
+    },
+    {
+      "unit_code": "TB_CH01_1.1.2_1.1.3",
+      "chapter_number": 1,
+      "chapter_title": "Chương 1: Một số vấn đề lý luận cơ bản về nhà nước - Nhà nước CHXHCN Việt Nam",
+      "section_title": "Khái niệm, Bản chất và Đặc điểm của Nhà nước",
+      "unit_type": "textbook",
+      "content": "Định nghĩa nhà nước, phân tích tính giai cấp và tính xã hội, 5 đặc trưng cơ bản phân biệt nhà nước với tổ chức khác.\n\nI. KHÁI NIỆM VÀ BẢN CHẤT NHÀ NƯỚC:\n- Định nghĩa: Nhà nước là tổ chức quyền lực công cộng đặc biệt, có bộ máy chuyên làm nhiệm vụ cưỡng chế và thực hiện chức năng quản lý xã hội, phục vụ và bảo vệ lợi ích của giai cấp cầm quyền và lợi ích chung của xã hội.\n- Bản chất của nhà nước bao gồm hai thuộc tính thống nhất biện chứng:\n1. Tính giai cấp: Nhà nước là công cụ thống trị giai cấp của giai cấp cầm quyền trên 3 mặt: quyền lực kinh tế (nắm tư liệu sản xuất), quyền lực chính trị (sử dụng bộ máy bạo lực trấn áp) và quyền lực tư tưởng (xác lập hệ tư tưởng thống trị).\n2. Tính xã hội: Nhà nước là bộ máy thực thi quyền lực công nhằm duy trì trật tự xã hội, giải quyết các nhu cầu chung của cộng đồng (y tế, giao thông, an sinh, đê điều, phòng chống dịch bệnh, thiên tai).\n\nII. NĂM ĐẶC ĐIỂM CƠ BẢN PHÂN BIỆT NHÀ NƯỚC VỚI CÁC TỔ CHỨC KHÁC:\n1. Thiết lập quyền lực công cộng đặc biệt: Có lớp người chuyên làm nhiệm vụ quản lý và bộ máy cưỡng chế chuyên nghiệp (quân đội, cảnh sát, tòa án, nhà tù).\n2. Phân chia dân cư theo lãnh thổ: Quản lý theo đơn vị hành chính lãnh thổ, không phụ thuộc vào quan hệ huyết thống.\n3. Có chủ quyền quốc gia: Có quyền tối cao về đối nội và độc lập tự quyết trong quan hệ đối ngoại.\n4. Ban hành pháp luật và quản lý xã hội bằng pháp luật: Là tổ chức duy nhất có quyền ban hành các quy tắc xử sự có tính bắt buộc chung.\n5. Quy định và thực hiện việc thu các loại thuế: Là chủ thể duy nhất quy định và thu thuế nhằm nuôi dưỡng bộ máy nhà nước và điều tiết xã hội.\n\nCăn cứ pháp lý: Hiến pháp 2013 (Điều 2), Giáo trình Pháp luật đại cương (ĐH Thương mại 2021)",
+      "legal_basis": [
+        "khái niệm nhà nước",
+        "bản chất nhà nước",
+        "tính giai cấp",
+        "tính xã hội",
+        "đặc điểm nhà nước",
+        "5 đặc trưng nhà nước"
+      ]
+    },
+    {
+      "unit_code": "TB_CH01_1.1.4_1.1.5_1.1.6",
+      "chapter_number": 1,
+      "chapter_title": "Chương 1: Một số vấn đề lý luận cơ bản về nhà nước - Nhà nước CHXHCN Việt Nam",
+      "section_title": "Hình thức Nhà nước, Chức năng Nhà nước và Các kiểu Nhà nước",
+      "unit_type": "textbook",
+      "content": "Cấu tạo 3 yếu tố độc lập của hình thức nhà nước (chính thể, cấu trúc đơn nhất/liên bang, chế độ chính trị), phân biệt chính thể với cấu trúc và kiểu nhà nước, chức năng đối nội/đối ngoại, 4 kiểu nhà nước lịch sử kèm ví dụ đối chiếu.\n\nI. HÌNH THỨC NHÀ NƯỚC (GỒM 3 YẾU TỐ ĐỘC LẬP):\n1. Hình thức chính thể: Cách thức tổ chức và trình tự thành lập cơ quan quyền lực nhà nước tối cao:\n- Chính thể quân chủ: Quyền lực tối cao tập trung vào người đứng đầu theo nguyên tắc thế tập/thừa kế (Quân chủ tuyệt đối hoặc Quân chủ hạn chế/lập hiến như Anh, Nhật Bản).\n- Chính thể cộng hòa: Quyền lực tối cao thuộc về cơ quan được bầu theo nhiệm kỳ (Cộng hòa dân chủ gồm cộng hòa đại nghị như Đức, Ấn Độ; cộng hòa tổng thống như Hoa Kỳ, Hàn Quốc, Indonesia, Philippines; cộng hòa hỗn hợp; cộng hòa XHCN; và Cộng hòa quý tộc).\n2. Hình thức cấu trúc: Cách thức tổ chức thành đơn vị hành chính lãnh thổ (độc lập với hình thức chính thể):\n- Nhà nước đơn nhất: Có chủ quyền chung, một Hiến pháp, một hệ thống pháp luật, một cơ quan quyền lực và hành chính cao nhất (Việt Nam, Pháp, Nhật Bản, Hàn Quốc, Indonesia, Philippines).\n- Nhà nước liên bang: Gồm hai hay nhiều nhà nước thành viên hợp lại, có hệ thống cơ quan chung và từng bang có hệ thống riêng (Hoa Kỳ, Liên bang Nga, Đức, Ấn Độ).\n- Nguyên tắc độc lập Chính thể vs Cấu trúc: Chính thể (Quân chủ / Cộng hòa: Tổng thống, Đại nghị) và Cấu trúc (Đơn nhất / Liên bang) là hai chiều độc lập. Cộng hòa tổng thống tồn tại ở cả Nhà nước liên bang (Hoa Kỳ, Brazil) lẫn Nhà nước đơn nhất (Hàn Quốc, Indonesia, Philippines); còn Nhà nước liên bang có thể theo Cộng hòa đại nghị (Đức, Ấn Độ) hoặc Quân chủ lập hiến (Canada, Australia).\n3. Chế độ chính trị: Tổng thể phương pháp thực hiện quyền lực nhà nước (Phương pháp dân chủ và Phương pháp phản dân chủ/độc tài).\n\nII. CHỨC NĂNG NHÀ NƯỚC:\n- Chức năng đối nội: Quản lý kinh tế, bảo đảm trật tự an toàn xã hội, y tế, giáo dục, bảo vệ môi trường.\n- Chức năng đối ngoại: Phòng thủ đất nước, mở rộng quan hệ hữu nghị và hội nhập quốc tế.\n\nIII. BỐN KIỂU NHÀ NƯỚC TRONG LỊCH SỬ & NGUYÊN TẮC PHÂN BIỆT VỚI HÌNH THỨC CHÍNH THỂ:\n- 4 kiểu nhà nước: Kiểu nhà nước chủ nô -> Kiểu nhà nước phong kiến -> Kiểu nhà nước tư sản -> Kiểu nhà nước xã hội chủ nghĩa (phản ánh bản chất giai cấp thống trị và hình thái kinh tế - xã hội, KHÔNG đồng nhất với hình thức chính thể).\n- Quy tắc đối chiếu chuẩn: Thay đổi từ chính thể quân chủ sang cộng hòa CHỈ LÀ sự biến đổi hình thức chính thể (thuộc hình thức nhà nước), KHÔNG chắc chắn dẫn đến đổi kiểu nhà nước.\n+ Ví dụ 1 (Đổi chính thể KHÔNG đổi kiểu nhà nước): Nước Pháp năm 1792 chuyển từ quân chủ lập hiến sang Đệ nhất Cộng hòa nhưng bản chất giai cấp cầm quyền vẫn là giai cấp tư sản, vẫn thuộc Kiểu nhà nước Tư sản. Ở chiều ngược lại, các nước cùng Kiểu nhà nước Tư sản có thể mang chính thể khác nhau: Hoa Kỳ theo Cộng hòa tổng thống, còn Anh hiện đại và Nhật Bản theo Quân chủ lập hiến.\n+ Ví dụ 2 (Đổi kiểu nhà nước gắn với cách mạng xã hội): Cách mạng Tư sản Anh năm 1688 thay đổi bản chất giai cấp từ Kiểu nhà nước Phong kiến sang Kiểu nhà nước Tư sản dù vẫn duy trì chính thể quân chủ lập hiến; Cách mạng Tháng Mười Nga (1917) hoặc Cách mạng Tháng Tám Việt Nam (1945) chuyển từ phong kiến/thuộc địa sang Cộng hòa Dân chủ Nhân dân / Kiểu nhà nước Xã hội chủ nghĩa vì làm thay đổi giai cấp nắm quyền và hình thái kinh tế - xã hội.\n\nCăn cứ pháp lý: Hiến pháp 2013 (Điều 1, Điều 2), Giáo trình Pháp luật đại cương (ĐH Thương mại 2021)",
+      "legal_basis": [
+        "hình thức nhà nước",
+        "hình thức chính thể",
+        "quân chủ",
+        "cộng hòa",
+        "cấu trúc nhà nước",
+        "đơn nhất",
+        "liên bang",
+        "chế độ chính trị"
+      ]
+    },
+    {
+      "unit_code": "TB_CH01_1.1.7",
+      "chapter_number": 1,
+      "chapter_title": "Chương 1: Một số vấn đề lý luận cơ bản về nhà nước - Nhà nước CHXHCN Việt Nam",
+      "section_title": "Phân biệt Quyền lực Nhà nước và Quyền lực Xã hội trong thị tộc nguyên thủy",
+      "unit_type": "textbook",
+      "content": "So sánh và phân biệt Quyền lực Nhà nước (quyền lực công cộng đặc biệt mang tính giai cấp) với Quyền lực Xã hội trong xã hội nguyên thủy.\n\nI. KHẲNG ĐỊNH NHẬN ĐỊNH:\nNhận định: \"Quyền lực nhà nước và quyền lực xã hội là giống nhau\" là HÒAN TÒAN SAI.\n\nII. BẢNG TIÊU CHÍ PHÂN BIỆT QUYỀN LỰC NHÀ NƯỚC VÀ QUYỀN LỰC XÃ HỘI:\n\n| Tiêu chí phân biệt | Quyền lực Xã hội (Thị tộc nguyên thủy) | Quyền lực Nhà nước (Xã hội có giai cấp) |\n| :--- | :--- | :--- |\n| **1. Bản chất** | Mang tính xã hội thuần túy, thể hiện ý chí chung của mọi thành viên trong thị tộc, bộ lạc. | Mang tính giai cấp sâu sắc, thể hiện ý chí của giai cấp thống trị được hợp pháp hóa thành ý chí nhà nước. |\n| **2. Bộ máy thực thi** | Không tách rời khỏi xã hội, không có lớp người chuyên làm nhiệm vụ quản lý, không có bộ máy bạo lực cưỡng chế riêng. | Tách rời khỏi xã hội, thiết lập \"quyền lực công cộng đặc biệt\" gồm lớp người chuyên nghiệp và bộ máy bạo lực (quân đội, cảnh sát, tòa án, nhà tù). |\n| **3. Phạm vi tác động** | Chỉ giới hạn trong nội bộ thị tộc, bộ lạc dựa trên quan hệ huyết thống. | Bao trùm lên toàn bộ lãnh thổ quốc gia, quản lý dân cư theo đơn vị hành chính lãnh thổ không phụ thuộc huyết thống. |\n| **4. Công cụ quản lý** | Dựa trên tập quán, đạo đức, tín điều tôn giáo và dư luận xã hội. | Dựa trên Pháp luật - hệ thống quy tắc có tính bắt buộc chung và được cưỡng chế thi hành. |\n| **5. Phương thức thực hiện** | Dựa vào sự phục tùng tự nguyện, uy tín của tộc trưởng, già làng. | Dựa vào sức mạnh cưỡng chế đơn phương của Nhà nước, bắt buộc mọi chủ thể phải phục tùng.\n\nCăn cứ pháp lý: Giáo trình Pháp luật đại cương (ĐH Thương mại 2021, tr. 8 - 12)",
+      "legal_basis": [
+        "quyền lực nhà nước và quyền lực xã hội",
+        "quyền lực nhà nước",
+        "quyền lực xã hội",
+        "giống nhau",
+        "khác nhau",
+        "quyền lực công cộng đặc biệt",
+        "thị tộc nguyên thủy",
+        "bộ máy cưỡng chế"
+      ]
+    },
+    {
+      "unit_code": "TB_CH01_1.2.1_1.2.3",
+      "chapter_number": 1,
+      "chapter_title": "Chương 1: Một số vấn đề lý luận cơ bản về nhà nước - Nhà nước CHXHCN Việt Nam",
+      "section_title": "Nhà nước CHXHCN Việt Nam và Bộ máy Nhà nước theo Hiến pháp 2013",
+      "unit_type": "textbook",
+      "content": "Bản chất nhà nước pháp quyền XHCN của nhân dân, do nhân dân, vì nhân dân; cơ cấu bộ máy nhà nước theo Hiến pháp 2013.\n\nI. BẢN CHẤT NHÀ NƯỚC CHXHCN VIỆT NAM (ĐIỀU 2 HIẾN PHÁP 2013):\n\"Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam là nhà nước pháp quyền xã hội chủ nghĩa của Nhân dân, do Nhân dân, vì Nhân dân. Tất cả quyền lực nhà nước thuộc về Nhân dân mà nền tảng là liên minh giữa giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức.\"\n\nII. HỆ THỐNG CÁC CƠ QUAN TRONG BỘ MÁY NHÀ NƯỚC THEO HIẾN PHÁP 2013:\n1. Cơ quan quyền lực nhà nước (Cơ quan đại diện do nhân dân bầu):\n- Quốc hội: Cơ quan đại biểu cao nhất của Nhân dân, cơ quan quyền lực nhà nước cao nhất; thực hiện quyền lập hiến, lập pháp, quyết định các vấn đề trọng đại và giám sát tối cao (Điều 69).\n- Hội đồng nhân dân (cấp tỉnh, huyện, xã): Cơ quan quyền lực nhà nước ở địa phương (Điều 113).\n2. Nguyên thủ quốc gia: Chủ tịch nước là người đứng đầu Nhà nước, thay mặt nước CHXHCN Việt Nam về đối nội và đối ngoại, thống lĩnh lực lượng vũ trang nhân dân (Điều 86).\n3. Cơ quan hành chính nhà nước (Cơ quan chấp hành và hành pháp):\n- Chính phủ: Cơ quan hành chính nhà nước cao nhất, cơ quan chấp hành của Quốc hội, thực hiện quyền hành pháp (Điều 94).\n- Ủy ban nhân dân các cấp: Cơ quan chấp hành của HĐND cùng cấp, cơ quan hành chính nhà nước ở địa phương (Điều 114).\n4. Cơ quan xét xử (Thực hiện quyền tư pháp): Tòa án nhân dân (TAND Tối cao, TAND Cấp cao, TAND cấp tỉnh, cấp huyện và Tòa án quân sự) (Điều 102).\n5. Cơ quan thực hiện quyền công tố và kiểm sát hoạt động tư pháp: Viện kiểm sát nhân dân (Điều 107).\n6. Các thiết chế hiến định độc lập: Kiểm tóan nhà nước (Điều 118) và Hội đồng bầu cử quốc gia (Điều 117).\n\nCăn cứ pháp lý: Hiến pháp năm 2013 (Điều 2, 69, 86, 94, 102, 107, 113, 114)",
+      "legal_basis": [
+        "bộ máy nhà nước việt nam",
+        "quốc hội",
+        "chính phủ",
+        "chủ tịch nước",
+        "tòa án",
+        "viện kiểm sát",
+        "hiến pháp 2013",
+        "ubnd"
+      ]
+    },
+    {
+      "unit_code": "TH_CH01_SEC01_STATE_ORIGIN",
+      "chapter_number": 1,
+      "chapter_title": "Chương 1: Nguồn gốc, Bản chất, Chức năng và Hình thức của Nhà nước",
+      "section_title": "Nguồn gốc của Nhà nước theo quan điểm Chủ nghĩa Mác - Lênin",
+      "unit_type": "theory",
+      "content": "Theo học thuyết Chủ nghĩa Mác - Lênin, Nhà nước không phải là hiện tượng vĩnh cửu bất biến mà là một hiện tượng lịch sử có quá trình phát sinh, phát triển và tiêu vong khi các điều kiện khách quan không còn nữa. Trong thời kỳ cộng sản nguyên thủy, xã hội chưa có giai cấp và chưa có nhà nước; quyền lực mang tính xã hội tự quản dựa trên uy tín của tù trưởng và hội đồng thị tộc. Sự ra đời của Nhà nước gắn liền với quá trình tan rã của chế độ công xã nguyên thủy qua ba lần đại phân công lao động xã hội trong lịch sử:\n1. Lần 1: Chăn nuôi tách khỏi trồng trọt -> tạo ra sản phẩm dư thừa thường xuyên.\n2. Lần 2: Thủ công nghiệp tách khỏi nông nghiệp -> năng suất lao động tăng vọt, phân hóa giàu nghèo.\n3. Lần 3: Thương nghiệp ra đời -> tiền tệ xuất hiện, đẩy nhanh quá trình tích tụ tài sản.\nNhà nước chỉ ra đời khi hội tụ đầy đủ HAI TIỀN ĐỀ QUYẾT ĐỊNH:\n- Tiền đề kinh tế: Sự xuất hiện của chế độ tư hữu về tư liệu sản xuất.\n- Tiền đề xã hội: Sự phân hóa xã hội thành các giai cấp đối kháng có lợi ích mâu thuẫn gay gắt không thể điều hòa được.\nNhà nước xuất hiện như một công cụ quyền lực đặc biệt nhằm giữ cho sự xung đột giai cấp nằm trong một trật tự nhất định và bảo vệ lợi ích của giai cấp thống trị.\n\nĐiểm cốt lõi:\n- Nhà nước là hiện tượng lịch sử có điều kiện phát sinh và tiêu vong.\n- Hai tiền đề bắt buộc: Tiền đề kinh tế (chế độ tư hữu) và Tiền đề xã hội (giai cấp đối kháng không thể điều hòa).\n- Ba lần đại phân công lao động là nguồn gốc kinh tế sâu xa dẫn đến tư hữu.\n\nLưu ý sai lầm thường gặp:\nCạm bẫy đề thi: Nhận định cho rằng 'Nhà nước đã tồn tại từ thời công xã nguyên thủy' -> SAI.\nNhận định cho rằng 'Ba lần đại phân công lao động là tiền đề duy nhất làm nảy sinh nhà nước' -> SAI (cần cả tiền đề kinh tế và tiền đề xã hội kết hợp).",
+      "legal_basis": [
+        "nguồn gốc nhà nước",
+        "mác lênin",
+        "công xã nguyên thủy",
+        "thị tộc",
+        "bộ lạc",
+        "ba lần đại phân công lao động",
+        "tư hữu",
+        "giai cấp đối kháng"
+      ]
+    },
+    {
+      "unit_code": "TH_CH01_SEC02_STATE_NATURE",
+      "chapter_number": 1,
+      "chapter_title": "Chương 1: Nguồn gốc, Bản chất, Chức năng và Hình thức của Nhà nước",
+      "section_title": "Bản chất của Nhà nước: Tính Giai cấp và Tính Xã hội",
+      "unit_type": "theory",
+      "content": "Bản chất của Nhà nước là thuộc tính bên trong cơ bản quyết định sự tồn tại và phát triển của nhà nước. Theo quan điểm Mác - Lênin, bất kỳ nhà nước nào trong lịch sử cũng đều mang tính hai mặt kết hợp hữu cơ:\n1. Bản chất giai cấp (Tính giai cấp):\n- Nhà nước trước hết là một bộ máy bạo lực có tổ chức, là công cụ chuyên chính do giai cấp thống trị lập ra để duy trì sự thống trị và bảo vệ địa vị, lợi ích kinh tế, chính trị của giai cấp mình, đồng thời trấn áp sự phản kháng của các giai cấp bị trị.\n- Giai cấp thống trị nắm giữ ba loại quyền lực: Quyền lực kinh tế, Quyền lực chính trị và Quyền lực tư tưởng; trong đó Quyền lực kinh tế giữ vai trò quan trọng nhất và là cơ sở quyết định (giai cấp nắm tư liệu sản xuất sẽ quyết định quyền lực chính trị).\n2. Bản chất xã hội (Tính xã hội):\n- Nhà nước là người đại diện chính thức của toàn xã hội, thực hiện chức năng quản lý các công việc chung vì sự tồn tại, phát triển của cả cộng đồng như: xây dựng công trình thủy lợi, giao thông, phòng chống dịch bệnh, thiên tai, y tế, giáo dục, duy trì trật tự an toàn công cộng.\nMối quan hệ biện chứng: Tính giai cấp và tính xã hội luôn tồn tại song song trong mọi nhà nước. Không có nhà nước nào chỉ có thuần túy tính giai cấp mà không thực hiện chức năng xã hội, và ngược lại. Tùy từng kiểu nhà nước mà sự ưu tiên hoặc mức độ thể hiện có thể khác nhau.\n\nĐiểm cốt lõi:\n- Bản chất nhà nước luôn gồm 2 mặt: Bản chất giai cấp và Bản chất xã hội.\n- Quyền lực kinh tế là quyền lực giữ vai trò quyết định nhất trong 3 loại quyền lực.\n- Không có nhà nước nào chỉ có thuần túy một bản chất.\n\nLưu ý sai lầm thường gặp:\nCạm bẫy đề thi: Nhận định 'Tùy vào kiểu nhà nước mà bản chất nhà nước có thể chỉ là bản chất giai cấp hoặc chỉ là bản chất xã hội' -> SAI.\nNhận định 'Quyền lực chính trị quan trọng nhất trong 3 quyền lực' -> SAI (Quyền lực kinh tế là cơ sở quyết định).",
+      "legal_basis": [
+        "bản chất nhà nước",
+        "tính giai cấp",
+        "tính xã hội",
+        "công cụ chuyên chính",
+        "bạo lực có tổ chức",
+        "quản lý xã hội",
+        "công việc chung",
+        "mác lênin"
+      ]
+    },
+    {
+      "unit_code": "TH_CH01_SEC03_STATE_CHARACTERISTICS",
+      "chapter_number": 1,
+      "chapter_title": "Chương 1: Nguồn gốc, Bản chất, Chức năng và Hình thức của Nhà nước",
+      "section_title": "Năm đặc trưng cơ bản phân biệt Nhà nước với các tổ chức khác",
+      "unit_type": "theory",
+      "content": "So với các tổ chức chính trị - xã hội khác (như Đảng phái, Công đoàn, Đoàn thanh niên, Giáo hội), Nhà nước có 5 đặc trưng cơ bản độc quyền:\n1. Phân chia và quản lý dân cư theo các đơn vị hành chính - lãnh thổ: Nhà nước tập hợp dân cư dựa trên địa hạt cư trú lãnh thổ (tỉnh, huyện, xã), không phân biệt huyết thống, dòng họ, dân tộc hay tôn giáo.\n2. Thiết lập quyền lực công cộng đặc biệt: Nhà nước có bộ máy chuyên chế cưỡng chế chuyên nghiệp tách rời khỏi xã hội (gồm quân đội thường trực, cảnh sát, tòa án, nhà tù, trại giam) để thực thi quyền lực bắt buộc.\n3. Có chủ quyền quốc gia: Nhà nước có quyền lực tối cao trong việc quyết định mọi vấn đề đối nội trong phạm vi lãnh thổ và hoàn toàn độc lập, bình đẳng trong các quan hệ quốc tế đối ngoại.\n4. Độc quyền ban hành pháp luật và quản lý xã hội bằng pháp luật: Pháp luật là hệ thống quy tắc xử sự có tính bắt buộc chung đối với mọi cá nhân, tổ chức trên toàn lãnh thổ quốc gia.\n5. Độc quyền quy định và thu các loại thuế bắt buộc: Thuế là nguồn thu ngân sách chủ yếu để nuôi dưỡng bộ máy nhà nước và tái đầu tư cho các công trình hạ tầng, an sinh xã hội.\n\nĐiểm cốt lõi:\n- 5 đặc trưng phân biệt: (1) Đơn vị hành chính lãnh thổ; (2) Quyền lực công cộng đặc biệt; (3) Chủ quyền quốc gia; (4) Độc quyền ban hành pháp luật; (5) Độc quyền thu thuế.\n- Đây là đặc trưng hình thức, không phải bản chất của nhà nước.\n\nLưu ý sai lầm thường gặp:\nCạm bẫy đề thi: Nhận định 'Họat động ban hành pháp luật hoặc thu thuế là bản chất của nhà nước' -> SAI (đó là đặc trưng cơ bản, bản chất nhà nước là tính giai cấp và tính xã hội).\nNhận định 'Nhà nước quản lý dân cư theo huyết thống hoặc tôn giáo' -> SAI (quản lý theo lãnh thổ hành chính).",
+      "legal_basis": [
+        "đặc trưng nhà nước",
+        "phân biệt nhà nước",
+        "đơn vị hành chính lãnh thổ",
+        "quyền lực công cộng đặc biệt",
+        "chủ quyền quốc gia",
+        "ban hành pháp luật",
+        "thu thuế bắt buộc"
+      ]
+    },
+    {
+      "unit_code": "TH_CH01_SEC04_STATE_FUNCTIONS",
+      "chapter_number": 1,
+      "chapter_title": "Chương 1: Nguồn gốc, Bản chất, Chức năng và Hình thức của Nhà nước",
+      "section_title": "Chức năng của Nhà nước: Chức năng Đối nội và Chức năng Đối ngoại",
+      "unit_type": "theory",
+      "content": "Chức năng của Nhà nước là những phương diện hoạt động cơ bản mang tính định hướng của nhà nước nhằm thực hiện các nhiệm vụ đặt ra trước nhà nước trong từng giai đoạn phát triển.\nPhân loại theo phạm vi lãnh thổ hoạt động:\n1. Chức năng đối nội: Là những phương diện hoạt động chủ yếu của nhà nước diễn ra trong nội bộ đất nước, bao gồm: quản lý và phát triển kinh tế; bảo đảm trật tự an toàn xã hội và trấn áp tội phạm; phát triển giáo dục, khoa học, y tế, văn hóa; bảo vệ môi trường và bảo đảm an sinh xã hội.\n2. Chức năng đối ngoại: Là những phương diện hoạt động của nhà nước trong mối quan hệ với các quốc gia, vùng lãnh thổ và tổ chức quốc tế khác, bao gồm: phòng thủ bảo vệ Tổ quốc, bảo vệ độc lập chủ quyền toàn vẹn lãnh thổ; thiết lập và phát triển quan hệ ngoại giao hữu nghị, hợp tác kinh tế, tham gia giải quyết các vấn đề toàn cầu.\nMối quan hệ: Chức năng đối nội và đối ngoại gắn bó mật thiết, tác động qua lại lẫn nhau; trong đó chức năng đối nội giữ vai trò quyết định chức năng đối ngoại, còn chức năng đối ngoại tạo điều kiện quốc tế thuận lợi để thực hiện tốt chức năng đối nội.\n\nĐiểm cốt lõi:\n- Chức năng là phương diện hoạt động chủ yếu của nhà nước.\n- Đối nội giữ vai trò quyết định đối ngoại; hai mặt hỗ trợ mật thiết lẫn nhau.\n\nLưu ý sai lầm thường gặp:\nCạm bẫy đề thi: Nhận định 'Đối nội và đối ngoại là bản chất của nhà nước' -> SAI (đó là hai chức năng cơ bản).\nNhận định 'Chức năng đối ngoại quyết định chức năng đối nội' -> SAI (đối nội quyết định đối ngoại).",
+      "legal_basis": [
+        "chức năng nhà nước",
+        "đối nội",
+        "đối ngoại",
+        "phương diện hoạt động",
+        "bảo vệ tổ quốc",
+        "phát triển kinh tế",
+        "trật tự trị an"
+      ]
+    },
+    {
+      "unit_code": "TH_CH01_SEC05_STATE_FORMS",
+      "chapter_number": 1,
+      "chapter_title": "Chương 1: Nguồn gốc, Bản chất, Chức năng và Hình thức của Nhà nước",
+      "section_title": "Hình thức Nhà nước: Chính thể, Cấu trúc và Chế độ Chính trị",
+      "unit_type": "theory",
+      "content": "Hình thức Nhà nước là cách thức tổ chức quyền lực nhà nước và những phương pháp thực hiện quyền lực nhà nước. Hình thức nhà nước được cấu thành từ 3 yếu tố độc lập nhau:\n1. Hình thức chính thể: Cách thức tổ chức và trình tự thành lập các cơ quan quyền lực nhà nước tối cao, mối quan hệ giữa các cơ quan này và mức độ tham gia của nhân dân vào việc thiết lập chính quyền. Gồm hai dạng chính thể chính:\n- Chính thể Quân chủ: Quyền lực nhà nước tối cao tập trung toàn bộ hoặc một phần vào tay người đứng đầu theo nguyên tắc thế tập (cha truyền con nối). Gồm Quân chủ tuyệt đối (chuyên chế) và Quân chủ hạn chế (quân chủ lập hiến / đại nghị như Vương quốc Anh hiện đại, Nhật Bản).\n- Chính thể Cộng hòa: Quyền lực nhà nước tối cao thuộc về một cơ quan do nhân dân bầu ra trong một nhiệm kỳ nhất định. Gồm Cộng hòa dân chủ (cộng hòa đại nghị như Đức, Ấn Độ; cộng hòa tổng thống như Hoa Kỳ, Hàn Quốc, Indonesia, Philippines; cộng hòa hỗn hợp như Pháp; cộng hòa XHCN như Việt Nam) và Cộng hòa quý tộc.\n2. Hình thức cấu trúc: Cách thức phân chia nhà nước thành các đơn vị hành chính - lãnh thổ và mối quan hệ giữa trung ương với địa phương (độc lập với hình thức chính thể). Gồm:\n- Nhà nước đơn nhất: Có chủ quyền chung duy nhất, một hệ thống cơ quan nhà nước thống nhất, một bản hiến pháp và một hệ thống pháp luật (ví dụ: Việt Nam, Pháp, Nhật Bản, Hàn Quốc, Indonesia, Philippines).\n- Nhà nước liên bang: Được hợp thành từ hai hay nhiều bang/nước thành viên; có hiến pháp và hệ thống pháp luật của liên bang song song với hiến pháp, pháp luật riêng của từng bang (ví dụ: Hoa Kỳ, Liên bang Nga, Đức, Ấn Độ, Brazil).\n3. Chế độ chính trị: Tổng thể các phương pháp, thủ đoạn mà các cơ quan nhà nước sử dụng để thực hiện quyền lực nhà nước (Chế độ dân chủ và Chế độ phản dân chủ/độc tài phát xít).\n\nĐiểm cốt lõi:\n- Hình thức Nhà nước gồm 3 yếu tố độc lập: Chính thể (Quân chủ / Cộng hòa: Tổng thống, Đại nghị, Hỗn hợp) + Cấu trúc (Đơn nhất / Liên bang) + Chế độ chính trị (Dân chủ / Phản dân chủ).\n- Hình thức chính thể và Hình thức cấu trúc là hai chiều độc lập, KHÔNG ràng buộc một-một với nhau: Chính thể Cộng hòa tổng thống tồn tại ở cả Nhà nước liên bang (như Hoa Kỳ, Brazil) lẫn Nhà nước đơn nhất (như Hàn Quốc, Indonesia, Philippines). Ngược lại, Nhà nước liên bang cũng có thể mang chính thể Cộng hòa đại nghị (Đức, Ấn Độ) hoặc Quân chủ lập hiến (Canada, Australia, Malaysia).\n- Phân biệt rạch ròi: Hình thức chính thể (quân chủ hay cộng hòa) chỉ phản ánh cách thức tổ chức bộ máy quyền lực tối cao, KHÔNG đồng nhất với Kiểu nhà nước (bản chất giai cấp).\n- Cùng Kiểu nhà nước Tư sản nhưng các nước có thể mang chính thể khác nhau: Hoa Kỳ (Cộng hòa tổng thống) vs Vương quốc Anh, Nhật Bản (Quân chủ lập hiến).\n- Việt Nam có hình thức: Chính thể Cộng hòa dân chủ XHCN, Hình thức cấu trúc Đơn nhất, Chế độ chính trị Dân chủ XHCN.\n\nLưu ý sai lầm thường gặp:\nĐiểm dễ nhầm lẫn: (1) Đồng nhất Hình thức chính thể với Hình thức cấu trúc: hai yếu tố này độc lập nhau, do đó Cộng hòa tổng thống tồn tại ở cả nhà nước liên bang (Hoa Kỳ, Brazil) lẫn nhà nước đơn nhất (Hàn Quốc, Indonesia, Philippines); tương tự nhà nước liên bang cũng có thể theo Cộng hòa đại nghị (Đức, Ấn Độ) hoặc Quân chủ lập hiến (Canada, Australia). (2) Gọi tên hình thức chính thể (quân chủ lập hiến, cộng hòa quý tộc) là một 'kiểu nhà nước': chính thể thuộc yếu tố tổ chức quyền lực, không phải kiểu nhà nước. (3) Đồng nhất biến đổi chính thể với biến đổi kiểu nhà nước: Pháp năm 1792 chuyển từ quân chủ lập hiến sang cộng hòa nhưng giai cấp thống trị vẫn là tư sản nên vẫn thuộc Kiểu nhà nước Tư sản; chỉ khi gắn với cách mạng xã hội thay đổi bản chất giai cấp (Anh 1688, Nga tháng 10/1917, Việt Nam 1945) mới thay đổi kiểu nhà nước.",
+      "legal_basis": [
+        "hình thức nhà nước",
+        "hình thức chính thể",
+        "hình thức cấu trúc",
+        "chế độ chính trị",
+        "quân chủ",
+        "cộng hòa",
+        "quân chủ lập hiến",
+        "cộng hòa tổng thống"
+      ]
+    },
+    {
+      "unit_code": "TH_CH01_SEC06_STATE_TYPES",
+      "chapter_number": 1,
+      "chapter_title": "Chương 1: Nguồn gốc, Bản chất, Chức năng và Hình thức của Nhà nước",
+      "section_title": "Kiểu Nhà nước và Quy luật Phát triển Lịch sử",
+      "unit_type": "theory",
+      "content": "Kiểu Nhà nước là tổng thể các đặc trưng cơ bản của nhà nước thể hiện bản chất giai cấp, giá trị xã hội và những điều kiện tồn tại, phát triển của nhà nước trong một hình thái kinh tế - xã hội nhất định.\nLịch sử nhân loại gắn liền với sự phân chia giai cấp đối kháng đã từng tồn tại 4 kiểu nhà nước cơ bản:\n1. Kiểu Nhà nước Chủ nô: Kiểu nhà nước đầu tiên trong lịch sử, là công cụ chuyên chính của giai cấp chủ nô nhằm duy trì sự áp bức đối với giai cấp nô lệ.\n2. Kiểu Nhà nước Phong kiến: Công cụ thống trị của giai cấp địa chủ phong kiến đối với nông dân và nông nô.\n3. Kiểu Nhà nước Tư sản: Công cụ thống trị của giai cấp tư sản đối với giai cấp vô sản và nhân dân lao động (có thể tồn tại dưới nhiều chính thể như Cộng hòa tổng thống Hoa Kỳ hoặc Quân chủ lập hiến Anh, Nhật Bản).\n4. Kiểu Nhà nước Xã hội chủ nghĩa: Kiểu nhà nước kiểu mới (nhà nước nửa nhà nước), mang bản chất của giai cấp công nhân và nhân dân lao động, hướng tới việc thủ tiêu áp bức giai cấp và tiến tới xã hội không còn nhà nước.\nQuy luật phát triển và điều kiện đổi kiểu nhà nước: Sự thay thế các kiểu nhà nước diễn ra theo quy luật phát triển khách quan từ thấp đến cao thông qua các cuộc cách mạng xã hội làm thay đổi giai cấp thống trị và cơ sở kinh tế - xã hội. Tuy nhiên, sự phát triển không nhất thiết tuần tự qua đủ 4 kiểu ở mọi quốc gia mà có thể nhảy vọt (Việt Nam từ phong kiến tiến thẳng lên XHCN bỏ qua kiểu tư sản; Hoa Kỳ từ thuộc địa lên nhà nước tư sản không qua kiểu phong kiến). Đồng thời, việc đổi hình thức chính thể (từ quân chủ sang cộng hòa) KHÔNG tự động đồng nghĩa với đổi kiểu nhà nước nếu giai cấp thống trị và hình thái kinh tế - xã hội không thay đổi.\n\nĐiểm cốt lõi:\n- Có 4 kiểu nhà nước lịch sử: Chủ nô -> Phong kiến -> Tư sản -> Xã hội chủ nghĩa.\n- Tiêu chí phân định Kiểu nhà nước là bản chất giai cấp và hình thái kinh tế - xã hội, KHÔNG phải tên gọi chính thể (quân chủ hay cộng hòa).\n- Đổi chính thể quân chủ -> cộng hòa CHỈ làm đổi kiểu nhà nước khi cuộc chuyển đổi gắn với cách mạng xã hội thay đổi giai cấp cầm quyền (như Nga 1917, Việt Nam 1945); nếu giữ nguyên giai cấp cầm quyền (Pháp 1792: quân chủ lập hiến tư sản -> Đệ nhất Cộng hòa tư sản) thì KHÔNG đổi kiểu nhà nước.\n- Sự phát triển kiểu nhà nước có thể nhảy vọt bỏ qua một kiểu nhà nước tùy điều kiện lịch sử cụ thể.\n\nLưu ý sai lầm thường gặp:\nĐiểm dễ nhầm lẫn: (1) Cho rằng mọi quốc gia phải tuần tự trải qua đủ cả 4 kiểu nhà nước: lịch sử ghi nhận sự phát triển nhảy vọt tùy điều kiện kinh tế - xã hội và cách mạng (Việt Nam tiến thẳng lên XHCN; Hoa Kỳ hình thành nhà nước tư sản không qua giai đoạn phong kiến). (2) Đồng nhất sự thay đổi giữa quân chủ và cộng hòa với sự thay đổi kiểu nhà nước: chuyển đổi chính thể chỉ làm đổi kiểu nhà nước nếu đi kèm cuộc cách mạng thay đổi bản chất giai cấp nắm quyền và hình thái kinh tế - xã hội. Pháp năm 1792 đổi sang cộng hòa nhưng vẫn do giai cấp tư sản cầm quyền nên không đổi kiểu nhà nước; ngược lại Cách mạng Tư sản Anh năm 1688 giữ hình thức quân chủ (quân chủ lập hiến) nhưng đã đổi Kiểu nhà nước từ Phong kiến sang Tư sản.",
+      "legal_basis": [
+        "kiểu nhà nước",
+        "hình thái kinh tế xã hội",
+        "4 kiểu nhà nước",
+        "chủ nô",
+        "phong kiến",
+        "tư sản",
+        "xã hội chủ nghĩa",
+        "phát triển nhảy vọt"
+      ]
+    },
+    {
+      "unit_code": "PR_GT_PLDC_CH2_TRUE_FALSE",
+      "chapter_number": 2,
+      "chapter_title": "Chương 2: Vi phạm pháp luật và Trách nhiệm pháp lý",
+      "section_title": "Phương pháp giải câu hỏi Nhận định Đúng / Sai",
+      "unit_type": "barem",
+      "content": "Phương pháp giải câu hỏi Nhận định Đúng / Sai\n\nDạng bài Đúng/Sai đòi hỏi kết luận rõ ràng. Mọi hành vi vi phạm pháp luật đều trái pháp luật, nhưng không phải mọi hành vi trái pháp luật đều là vi phạm pháp luật (ví dụ: người mắc bệnh tâm thần, trẻ em dưới tuổi luật định, phòng vệ chính đáng Điều 22 BLHS, tình thế cấp thiết Điều 23 BLHS).",
+      "legal_basis": [
+        "TRUE_FALSE"
+      ]
+    },
+    {
+      "unit_code": "PR_GT_PLDC_CH2_VPPL",
+      "chapter_number": 2,
+      "chapter_title": "Chương 2: Vi phạm pháp luật và Trách nhiệm pháp lý",
+      "section_title": "Bốn yếu tố cấu thành Vi phạm pháp luật",
+      "unit_type": "barem",
+      "content": "Bốn yếu tố cấu thành Vi phạm pháp luật\n\nCấu thành vi phạm pháp luật gồm 4 mặt không thể tách rời: Mặt khách quan (biểu hiện bên ngoài gồm hành vi, hậu quả, mối liên hệ nhân quả); Mặt chủ quan (trạng thái tâm lý bên trong, đặc biệt là lỗi); Khách thể (quan hệ xã hội bị xâm hại); Chủ thể (cá nhân hoặc tổ chức có năng lực trách nhiệm pháp lý).",
+      "legal_basis": [
+        "VPPL_4_ELEMENTS"
+      ]
+    },
+    {
+      "unit_code": "PR_GT_PLDC_QPPL_STRUCTURE",
+      "chapter_number": 2,
+      "chapter_title": "Chương 2: Quy phạm pháp luật và Quan hệ pháp luật",
+      "section_title": "Cơ cấu ba bộ phận của Quy phạm pháp luật (QPPL)",
+      "unit_type": "barem",
+      "content": "Cơ cấu ba bộ phận của Quy phạm pháp luật (QPPL)\n\n1. BỘ PHẬN GIẢ ĐỊNH:\n- Trả lời câu hỏi: Ai? (cá nhân, tổ chức nào?), Trong điều kiện, hoàn cảnh, tình huống nào?\n- Dấu hiệu nhận biết: Thường bắt đầu bằng các từ 'Người nào', 'Công dân', 'Khi', 'Trong trường hợp', hoặc nêu lên hoàn cảnh thực tế.\n\n2. BỘ PHẬN QUY ĐỊNH:\n- Trả lời câu hỏi: Phải làm gì? Được làm gì? Không được làm gì? Làm như thế nào?\n- Thể hiện mệnh lệnh của Nhà nước: Mệnh lệnh dứt khoát (cấm đoán, bắt buộc) hoặc mệnh lệnh tùy nghi (cho phép, lựa chọn).\n\n3. BỘ PHẬN CHẾ TÀI:\n- Trả lời câu hỏi: Hậu quả pháp lý bất lợi nào sẽ áp dụng nếu không thực hiện đúng bộ phận quy định?\n- Phân loại chế tài: Chế tài hình sự (hình phạt), chế tài dân sự (bồi thường, phạt vi phạm), chế tài hành chính (phạt tiền, tước giấy phép), chế tài kỷ luật.\n\n4. LƯU Ý KHI LÀM BÀI:\n- Một điều luật có thể chứa một hoặc nhiều QPPL.\n- Không phải QPPL nào cũng chứa đủ cả 3 bộ phận (có thể khuyết quy định hoặc khuyết chế tài trong cùng một điều, nhưng được dẫn chiếu sang điều khác).",
+      "legal_basis": [
+        "QPPL_STRUCTURE"
+      ]
+    },
+    {
+      "unit_code": "PR_TMU_PLDC_CH2_PHAP_LUAT",
+      "chapter_number": 2,
+      "chapter_title": "Chương 2: Một số vấn đề lý luận cơ bản về pháp luật",
+      "section_title": "Lý luận cơ bản về Pháp luật và Hệ thống VBQPPL (ĐH Thương Mại)",
+      "unit_type": "barem",
+      "content": "Lý luận cơ bản về Pháp luật và Hệ thống VBQPPL (ĐH Thương Mại)\n\nPháp luật là hệ thống quy tắc xử sự mang tính bắt buộc chung do Nhà nước ban hành/thừa nhận và bảo đảm thực hiện. Hệ thống VBQPPL tuân thủ nghiêm ngặt Điều 4 và Điều 156 Luật Ban hành VBQPPL 2015.",
+      "legal_basis": [
+        "GENERAL_THEORY"
+      ]
+    },
+    {
+      "unit_code": "TB_CH02_2.1.1_2.1.4",
+      "chapter_number": 2,
+      "chapter_title": "Chương 2: Một số vấn đề lý luận cơ bản về pháp luật",
+      "section_title": "Khái niệm, Nguồn gốc, Bản chất và 4 Đặc trưng của Pháp luật",
+      "unit_type": "textbook",
+      "content": "Khái niệm pháp luật, bản chất giai cấp và xã hội, 4 đặc trưng cốt lõi theo giáo trình ĐH Thương Mại.\n\nI. KHÁI NIỆM VÀ BẢN CHẤT CỦA PHÁP LUẬT:\n- Khái niệm: Pháp luật là hệ thống các quy tắc xử sự mang tính bắt buộc chung do Nhà nước ban hành hoặc thừa nhận, nhằm điều chỉnh các quan hệ xã hội theo mục tiêu, định hướng cụ thể và được bảo đảm thực hiện bằng sức mạnh quyền lực nhà nước.\n- Bản chất của pháp luật:\n1. Tính giai cấp: Phản ánh ý chí nhà nước của giai cấp thống trị, là công cụ để điều chỉnh các quan hệ xã hội phục vụ cho lợi ích của giai cấp cầm quyền.\n2. Tính xã hội: Do nhà nước đại diện chính thức cho toàn xã hội ban hành, điều chỉnh các vấn đề chung bảo đảm an toàn, trật tự và sự phát triển ổn định của cộng đồng.\n\nII. BỐN ĐẶC TRƯNG CƠ BẢN CỦA PHÁP LUẬT:\n1. Thể hiện tính quyền lực nhà nước: Do nhà nước ban hành hoặc thừa nhận; chỉ pháp luật mới được bảo đảm thực hiện bằng sức mạnh cưỡng chế nhà nước.\n2. Mang tính ý chí: Thể hiện ý chí của giai cấp cầm quyền được hợp pháp hóa thành ý chí của nhà nước.\n3. Mang tính bắt buộc chung: Bất cứ chủ thể nào ở vào hoàn cảnh pháp luật dự liệu đều phải xử sự theo quy định, không ai được đứng ngoài pháp luật.\n4. Mang tính quy phạm phổ biến: Là khuôn mẫu, mực thước chuẩn cho hành vi của nhiều người, được áp dụng lặp đi lặp lại nhiều lần trong không gian và thời gian rộng lớn.\n\nCăn cứ pháp lý: Giáo trình Pháp luật đại cương (ĐH Thương mại 2021, tr. 34-38)",
+      "legal_basis": [
+        "khái niệm pháp luật",
+        "nguồn gốc pháp luật",
+        "bản chất pháp luật",
+        "4 đặc trưng pháp luật",
+        "tính quyền lực",
+        "tính ý chí",
+        "tính bắt buộc chung",
+        "tính quy phạm phổ biến"
+      ]
+    },
+    {
+      "unit_code": "TB_CH02_2.2.1_2.2.2",
+      "chapter_number": 2,
+      "chapter_title": "Chương 2: Một số vấn đề lý luận cơ bản về pháp luật",
+      "section_title": "Mối quan hệ biện chứng giữa Nhà nước và Pháp luật",
+      "unit_type": "textbook",
+      "content": "Phân tích mối quan hệ hữu cơ biện chứng 2 chiều giữa Nhà nước và Pháp luật: Nhà nước ban hành và bảo đảm pháp luật; Pháp luật là công cụ tối cao để Nhà nước quản lý xã hội và thực thi chức năng.\n\nI. BẢN CHẤT MỐI QUAN HỆ GIỮA NHÀ NƯỚC VÀ PHÁP LUẬT:\nTrong khoa học pháp lý đại cương, Nhà nước và Pháp luật là hai hiện tượng thượng tầng kiến trúc cùng phát sinh, cùng tồn tại, cùng phát triển và cùng tiêu vong; có mối quan hệ biện chứng gắn bó hữu cơ, tương hỗ và không thể tách rời:\n\n1. Tác động của Nhà nước đối với Pháp luật (Nhà nước sinh ra và bảo đảm thực thi Pháp luật):\n- Nhà nước là tổ chức quyền lực công cộng đặc biệt duy nhất có thẩm quyền ban hành hoặc thừa nhận các quy tắc xử sự chung thành Pháp luật.\n- Nhà nước bảo đảm cho pháp luật được thực hiện trong đời sống bằng các biện pháp thuyết phục, giáo dục và đặc biệt là bằng sức mạnh cưỡng chế của bộ máy nhà nước (quân đội, công an, tòa án, viện kiểm sát, nhà tù). Nếu không có quyền lực nhà nước bảo đảm, pháp luật sẽ mất đi tính bắt buộc chung và không thể phát huy hiệu lực thực tế.\n\n2. Tác động của Pháp luật đối với Nhà nước (Pháp luật là công cụ chủ yếu để Nhà nước tồn tại và quản lý):\n- Pháp luật là công cụ quản lý chủ yếu, quan trọng và sắc bén nhất của Nhà nước: Thông qua pháp luật, Nhà nước thể chế hóa đường lối chính trị, điều hòa các mâu thuẫn giai cấp và quản lý mọi mặt của đời sống kinh tế - xã hội. Không có pháp luật, Nhà nước không thể thiết lập trật tự xã hội và không thể thực hiện các chức năng đối nội, đối ngoại của mình.\n- Pháp luật là khuôn khổ pháp lý xác lập cơ cấu tổ chức, thẩm quyền và phương thức hoạt động của các cơ quan trong bộ máy nhà nước; đồng thời tạo ra cơ chế kiểm soát, kiềm chế quyền lực nhà nước, ngăn ngừa sự tùy tiện, lạm quyền và độc đoán (nguyên tắc thượng tôn pháp luật theo Điều 8 Hiến pháp 2013).\n\nII. KẾT LUẬN & ĐÁNH GIÁ NHẬN ĐỊNH:\nNhà nước KHÔNG THỂ tồn tại và KHÔNG THỂ phát huy chức năng của mình nếu không có pháp luật. Mọi nhận định cho rằng Nhà nước có thể tồn tại và phát huy tốt chức năng mà không cần đến pháp luật là HÒAN TÒAN SAI LẦM VÀ TRÁI VỚI NGUYÊN LÝ KHOA HỌC PHÁP LÝ.\n\nCăn cứ pháp lý: Hiến pháp 2013 (Điều 2, Điều 8), Giáo trình Pháp luật đại cương (ĐH Thương mại 2021, tr. 39 - 42)",
+      "legal_basis": [
+        "mối quan hệ giữa nhà nước và pháp luật",
+        "nhà nước và pháp luật",
+        "nhà nước không cần pháp luật",
+        "tồn tại mà không cần pháp luật",
+        "phát huy tốt chức năng của mình mà không cần đến pháp luật",
+        "không cần đến pháp luật",
+        "chức năng của mình mà không cần",
+        "tác động của nhà nước đối với pháp luật"
+      ]
+    },
+    {
+      "unit_code": "TB_CH02_2.3.1_2.3.3",
+      "chapter_number": 2,
+      "chapter_title": "Chương 2: Một số vấn đề lý luận cơ bản về pháp luật",
+      "section_title": "Ba hình thức Pháp luật và Hệ thống VBQPPL Việt Nam",
+      "unit_type": "textbook",
+      "content": "3 hình thức pháp luật (tập quán pháp, tiền lệ pháp/án lệ, VBQPPL) và bảng hệ thống 13 loại văn bản QPPL theo Luật 2015.\n\nI. BA HÌNH THỨC CƠ BẢN CỦA PHÁP LUẬT:\n1. Tập quán pháp: Những tập quán lưu truyền trong xã hội được nhà nước thừa nhận có giá trị pháp lý (Điều 5 BLDS 2015: áp dụng tập quán khi không có thỏa thuận và luật không quy định).\n2. Tiền lệ pháp (Án lệ): Các quyết định hoặc bản án của tòa án có thẩm quyền trong vụ việc cụ thể được thừa nhận làm khuôn mẫu xét xử vụ việc tương tự (Việt Nam chính thức áp dụng án lệ từ năm 2014 theo Luật Tổ chức TAND).\n3. Văn bản quy phạm pháp luật: Văn bản do cơ quan nhà nước có thẩm quyền ban hành theo trình tự, thủ tục luật định, chứa quy tắc xử sự chung. Đây là hình thức chủ yếu và quan trọng nhất ở Việt Nam.\n\nII. HỆ THỐNG VĂN BẢN QUY PHẠM PHÁP LUẬT Ở VIỆT NAM (ĐIỀU 4 LUẬT BAN HÀNH VBQPPL 2015):\n- Quốc hội: Hiến pháp, Bộ luật, Luật, Nghị quyết.\n- UBTVQH: Pháp lệnh, Nghị quyết; Nghị quyết liên tịch với UBTW MTTQVN.\n- Chủ tịch nước: Lệnh, Quyết định.\n- Chính phủ: Nghị định; Nghị quyết liên tịch với UBTW MTTQVN.\n- Thủ tướng Chính phủ: Quyết định.\n- Hội đồng Thẩm phán TAND Tối cao: Nghị quyết.\n- Chánh án TANDTC, Viện trưởng VKSNDTC, Bộ trưởng: Thông tư, Thông tư liên tịch.\n- Tổng Kiểm tóan nhà nước: Quyết định.\n- HĐND các cấp: Nghị quyết.\n- UBND các cấp: Quyết định.\n\nCăn cứ pháp lý: Luật Ban hành văn bản quy phạm pháp luật năm 2015 (sửa đổi 2020) Điều 4, Bộ luật Dân sự 2015 Điều 5",
+      "legal_basis": [
+        "hình thức pháp luật",
+        "tập quán pháp",
+        "tiền lệ pháp",
+        "án lệ",
+        "văn bản quy phạm pháp luật",
+        "hệ thống vbqppl",
+        "luật ban hành văn bản 2015"
+      ]
+    },
+    {
+      "unit_code": "TB_CH02_2.3.4_2.3.5",
+      "chapter_number": 2,
+      "chapter_title": "Chương 2: Một số vấn đề lý luận cơ bản về pháp luật",
+      "section_title": "Hiệu lực của VBQPPL và Nguyên tắc Áp dụng Văn bản",
+      "unit_type": "textbook",
+      "content": "Hiệu lực về thời gian, không gian, đối tượng, hiệu lực trở về trước (hồi tố) và các nguyên tắc xử lý xung đột văn bản.\n\nI. HIỆU LỰC CỦA VĂN BẢN QUY PHẠM PHÁP LUẬT:\n1. Hiệu lực về thời gian: Bắt đầu phát sinh và chấm dứt hiệu lực (văn bản trung ương có hiệu lực không sớm hơn 45 ngày; cấp tỉnh 10 ngày; cấp huyện/xã 07 ngày).\n2. Hiệu lực hồi tố (trở về trước): Về nguyên tắc không áp dụng hồi tố. Chỉ áp dụng trong trường hợp nhân đạo có lợi cho đối tượng chịu tác động (Khoản 3 Điều 7 BLHS 2015: điều luật xóa bỏ tội phạm, giảm nhẹ hình phạt mới được áp dụng hồi tố). Tuyệt đối không hồi tố quy định trách nhiệm pháp lý mới hoặc nặng hơn.\n3. Hiệu lực về không gian và đối tượng: Tòan quốc hoặc địa phương; áp dụng đối với mọi cơ quan, tổ chức, công dân và người nước ngoài tại Việt Nam.\n\nII. NGUYÊN TẮC ÁP DỤNG VĂN BẢN QUY PHẠM PHÁP LUẬT (ĐIỀU 156 LUẬT 2015):\n1. Áp dụng văn bản có hiệu lực pháp lý cao hơn nếu có quy định khác nhau về cùng một vấn đề.\n2. Áp dụng văn bản ban hành sau nếu các văn bản do cùng một cơ quan ban hành có quy định khác nhau.\n3. Ưu tiên áp dụng Điều ước quốc tế mà Việt Nam là thành viên (trừ Hiến pháp).\n\nCăn cứ pháp lý: Luật Ban hành VBQPPL 2015 (Điều 79, 154, 156), Bộ luật Hình sự 2015 (Khoản 3 Điều 7)",
+      "legal_basis": [
+        "hiệu lực văn bản",
+        "hiệu lực thời gian",
+        "hiệu lực hồi tố",
+        "nguyên tắc áp dụng văn bản",
+        "điều ước quốc tế"
+      ]
+    },
+    {
+      "unit_code": "TH_CH02_SEC01_APPARATUS_PRINCIPLES",
+      "chapter_number": 2,
+      "chapter_title": "Chương 2: Bộ máy Nhà nước Cộng hòa Xã hội Chủ nghĩa Việt Nam",
+      "section_title": "Khái niệm và Nguyên tắc Tổ chức Bộ máy Nhà nước CHXHCN Việt Nam",
+      "unit_type": "theory",
+      "content": "Bộ máy Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam là hệ thống các cơ quan nhà nước từ trung ương đến địa phương, được tổ chức và hoạt động theo những nguyên tắc thống nhất tạo thành một cơ chế đồng bộ nhằm thực hiện các chức năng và nhiệm vụ của Nhà nước.\nNguyên tắc hiến định cốt lõi (Khoản 3 Điều 2 Hiến pháp 2013):\n\"Quyền lực nhà nước là thống nhất, có sự phân công, phối hợp, kiểm soát giữa các cơ quan nhà nước trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp.\"\nKhẳng định học thuật mấu chốt: Nhà nước Việt Nam KHÔNG ÁP DỤNG mô hình 'Tam quyền phân lập' (Separation of Powers) của các nhà nước tư sản. Ở Việt Nam, quyền lực nhà nước là thống nhất thuộc về toàn thể Nhân dân, Quốc hội là cơ quan quyền lực nhà nước cao nhất; giữa lập pháp (Quốc hội), hành pháp (Chính phủ) và tư pháp (Tòa án) có sự phân công chuyên môn hóa, phối hợp chặt chẽ và kiểm soát quyền lực lẫn nhau.\nCác nguyên tắc tổ chức cơ bản khác:\n- Nguyên tắc tất cả quyền lực nhà nước thuộc về Nhân dân.\n- Nguyên tắc Đảng Cộng sản Việt Nam lãnh đạo Nhà nước và xã hội (Điều 4 Hiến pháp 2013).\n- Nguyên tắc tập trung dân chủ.\n- Nguyên tắc pháp chế xã hội chủ nghĩa.\n\nĐiểm cốt lõi:\n- Quyền lực nhà nước tại Việt Nam là THỐNG NHẤT, có phân công, phối hợp, kiểm soát.\n- TUYỆT ĐỐI KHÔNG áp dụng mô hình Tam quyền phân lập tư sản.\n\nLưu ý sai lầm thường gặp:\nCạm bẫy đề thi: Nhận định 'Nhà nước Việt Nam tổ chức theo nguyên tắc Tam quyền phân lập' -> SAI hoàn toàn.\nNhận định 'Quyền lực nhà nước ở Việt Nam bị chia nhỏ độc lập đối kháng nhau' -> SAI (quyền lực là thống nhất).",
+      "legal_basis": [
+        "bộ máy nhà nước việt nam",
+        "nguyên tắc tổ chức",
+        "quyền lực nhà nước là thống nhất",
+        "phân công phối hợp kiểm soát",
+        "không áp dụng tam quyền phân lập",
+        "đảng lãnh đạo",
+        "tập trung dân chủ"
+      ]
+    },
+    {
+      "unit_code": "TH_CH02_SEC02_PARLIAMENT_POWER",
+      "chapter_number": 2,
+      "chapter_title": "Chương 2: Bộ máy Nhà nước Cộng hòa Xã hội Chủ nghĩa Việt Nam",
+      "section_title": "Hệ thống Cơ quan Quyền lực Nhà nước: Quốc hội và Hội đồng Nhân dân",
+      "unit_type": "theory",
+      "content": "Hệ thống cơ quan quyền lực nhà nước là các cơ quan đại diện do nhân dân trực tiếp bầu ra, chịu trách nhiệm trước nhân dân:\n1. Quốc hội:\n- Vị trí pháp lý: Cơ quan đại biểu cao nhất của Nhân dân, cơ quan quyền lực nhà nước cao nhất của nước CHXHCN Việt Nam.\n- Chức năng: Thực hiện quyền lập hiến, quyền lập pháp; quyết định các vấn đề quan trọng của đất nước (chiến tranh hòa bình, ngân sách quốc gia, kinh tế xã hội); thực hiện quyền giám sát tối cao đối với toàn bộ hoạt động của Nhà nước.\n- Cơ cấu: Đại biểu Quốc hội do cử tri cả nước bầu theo nhiệm kỳ 5 năm. Người đứng đầu là Chủ tịch Quốc hội.\n2. Hội đồng nhân dân (HĐND) các cấp:\n- Vị trí: Là cơ quan quyền lực nhà nước ở địa phương, đại diện cho ý chí, nguyện vọng và quyền làm chủ của Nhân dân địa phương.\n- Chức năng: Quyết định các biện pháp phát triển kinh tế, xã hội, ngân sách địa phương và giám sát việc tuân theo Hiến pháp, pháp luật tại địa phương.\n- Các cấp HĐND: HĐND cấp tỉnh (tỉnh, thành phố trực thuộc TW), HĐND cấp huyện (quận, huyện, thị xã), HĐND cấp xã (xã, phường, thị trấn).\n\nĐiểm cốt lõi:\n- Quốc hội là cơ quan quyền lực nhà nước cao nhất, nắm độc quyền lập hiến và lập pháp.\n- HĐND là cơ quan quyền lực nhà nước ở địa phương.\n\nLưu ý sai lầm thường gặp:\nCạm bẫy đề thi: Nhận định 'Thủ tướng Chính phủ hoặc Chính phủ là cơ quan quyền lực nhà nước cao nhất' -> SAI (Chính phủ là cơ quan hành chính cao nhất, Quốc hội mới là cơ quan quyền lực cao nhất).\nNhầm lẫn chức năng lập pháp (xây dựng luật) với chức năng tổ chức thi hành luật.",
+      "legal_basis": [
+        "cơ quan quyền lực nhà nước",
+        "quốc hội",
+        "hội đồng nhân dân",
+        "cơ quan đại biểu cao nhất",
+        "quyền lập hiến lập pháp",
+        "giám sát tối cao",
+        "chủ tịch quốc hội"
+      ]
+    },
+    {
+      "unit_code": "TH_CH02_SEC03_STATE_PRESIDENT",
+      "chapter_number": 2,
+      "chapter_title": "Chương 2: Bộ máy Nhà nước Cộng hòa Xã hội Chủ nghĩa Việt Nam",
+      "section_title": "Chủ tịch nước Cộng hòa Xã hội Chủ nghĩa Việt Nam",
+      "unit_type": "theory",
+      "content": "Vị trí pháp lý của Chủ tịch nước (Điều 86 Hiến pháp 2013):\nChủ tịch nước là người đứng đầu Nhà nước, thay mặt nước Cộng hòa xã hội chủ nghĩa Việt Nam về đối nội và đối ngoại (Nguyên thủ quốc gia).\n- Do Quốc hội bầu trong số các đại biểu Quốc hội, chịu trách nhiệm và báo cáo công tác trước Quốc hội.\n- Quyền hạn và nhiệm vụ trọng yếu:\n+ Công bố Hiến pháp, luật, pháp lệnh.\n+ Thống lĩnh lực lượng vũ trang nhân dân, giữ chức Chủ tịch Hội đồng quốc phòng và an ninh.\n+ Đề nghị Quốc hội bầu, miễn nhiệm, bãi nhiệm Phó Chủ tịch nước, Thủ tướng Chính phủ, Chánh án TAND Tối cao, Viện trưởng VKSND Tối cao.\n+ Tiếp nhận đại sứ đặc mệnh toàn quyền nước ngoài; bổ nhiệm, triệu hồi đại sứ Việt Nam; đàm phán, ký điều ước quốc tế nhân danh Nhà nước.\n+ Quyết định tặng thưởng huân chương, huy chương, quyết định đặc xá.\n\nĐiểm cốt lõi:\n- Chủ tịch nước là Nguyên thủ quốc gia, người đứng đầu Nhà nước về đối nội và đối ngoại.\n- Thủ tướng Chính phủ là người đứng đầu cơ quan hành chính (Chính phủ), không phải nguyên thủ quốc gia.\n\nLưu ý sai lầm thường gặp:\nCạm bẫy đề thi: Nhận định 'Thủ tướng Chính phủ là người đứng đầu Nhà nước Việt Nam' -> SAI (Thủ tướng đứng đầu Chính phủ, Chủ tịch nước mới là người đứng đầu Nhà nước).",
+      "legal_basis": [
+        "chủ tịch nước",
+        "nguyên thủ quốc gia",
+        "thay mặt đối nội đối ngoại",
+        "thống lĩnh lực lượng vũ trang nhân dân",
+        "công bố hiến pháp luật"
+      ]
+    },
+    {
+      "unit_code": "TH_CH02_SEC04_GOVERNMENT_ADMIN",
+      "chapter_number": 2,
+      "chapter_title": "Chương 2: Bộ máy Nhà nước Cộng hòa Xã hội Chủ nghĩa Việt Nam",
+      "section_title": "Hệ thống Cơ quan Hành chính Nhà nước: Chính phủ và Ủy ban Nhân dân",
+      "unit_type": "theory",
+      "content": "Hệ thống cơ quan hành chính nhà nước chịu trách nhiệm quản lý, điều hành các lĩnh vực đời sống xã hội và tổ chức thi hành pháp luật:\n1. Chính phủ:\n- Là cơ quan hành chính nhà nước cao nhất của nước CHXHCN Việt Nam, thực hiện quyền hành pháp, là cơ quan chấp hành của Quốc hội.\n- Chính phủ chịu trách nhiệm trước Quốc hội và báo cáo công tác trước Quốc hội, Ủy ban thường vụ Quốc hội, Chủ tịch nước.\n- Cơ cấu gồm: Thủ tướng Chính phủ, các Phó Thủ tướng Chính phủ, các Bộ trưởng và Thủ trưởng cơ quan ngang bộ.\n- Lưu ý học thuật: 'Thủ tướng Chính phủ' là một chức danh lãnh đạo cá nhân, KHÔNG PHẢI là một 'cơ quan nhà nước'. Cơ quan nhà nước ở đây là 'Chính phủ'.\n2. Ủy ban nhân dân (UBND) các cấp:\n- Là cơ quan hành chính nhà nước ở địa phương, là cơ quan chấp hành của Hội đồng nhân dân cùng cấp.\n- UBND chịu trách nhiệm chấp hành Hiến pháp, luật, văn bản của cơ quan nhà nước cấp trên và nghị quyết của HĐND cùng cấp.\n\nĐiểm cốt lõi:\n- Chính phủ: Cơ quan hành chính cao nhất, thực hiện quyền hành pháp, cơ quan chấp hành của Quốc hội.\n- Thủ tướng Chính phủ là chức danh cá nhân đứng đầu Chính phủ, không phải cơ quan nhà nước.\n\nLưu ý sai lầm thường gặp:\nCạm bẫy đề thi: Nhận định 'Thủ tướng Chính phủ là một cơ quan nhà nước trong bộ máy nhà nước Việt Nam' -> SAI (Thủ tướng là chức danh lãnh đạo cá nhân; Chính phủ mới là cơ quan nhà nước).\nNhận định 'Chính phủ là cơ quan quyền lực nhà nước cao nhất' -> SAI (Quốc hội mới là cơ quan quyền lực).",
+      "legal_basis": [
+        "chính phủ",
+        "ủy ban nhân dân",
+        "cơ quan hành chính nhà nước",
+        "quyền hành pháp",
+        "cơ quan chấp hành",
+        "thủ tướng chính phủ",
+        "chủ tịch ubnd"
+      ]
+    },
+    {
+      "unit_code": "TH_CH02_SEC05_JUDICIAL_COURTS",
+      "chapter_number": 2,
+      "chapter_title": "Chương 2: Bộ máy Nhà nước Cộng hòa Xã hội Chủ nghĩa Việt Nam",
+      "section_title": "Hệ thống Cơ quan Xét xử: Tòa án Nhân dân (Mô hình 3 cấp 2025)",
+      "unit_type": "theory",
+      "content": "Tòa án nhân dân là cơ quan xét xử của nước Cộng hòa xã hội chủ nghĩa Việt Nam, thực hiện quyền tư pháp (Điều 102 Hiến pháp 2013).\nNhiệm vụ: Bảo vệ công lý, bảo vệ quyền con người, quyền công dân, bảo vệ chế độ XHCN, bảo vệ lợi ích của Nhà nước, quyền và lợi ích hợp pháp của tổ chức, cá nhân.\nHỆ THỐNG TÒA ÁN NHÂN DÂN THEO LUẬT TỔ CHỨC TAND 2024 SỬA ĐỔI BỞI LUẬT SỐ 81/2025/QH15 (HIỆU LỰC 01/7/2025) GỒM 3 CẤP CHÍNH:\n1. Tòa án nhân dân tối cao: Cơ quan xét xử cao nhất, giám đốc thẩm, tái thẩm và phát triển án lệ.\n2. Tòa án nhân dân cấp tỉnh (tỉnh, thành phố trực thuộc trung ương): Thực hiện nhiệm vụ sơ thẩm và phúc thẩm theo thẩm quyền.\n3. Tòa án nhân dân khu vực: Thực hiện xét xử sơ thẩm phần lớn các vụ án dân sự, hình sự, hành chính, hôn nhân và gia đình.\n(Ngoài ra có Tòa án chuyên biệt và hệ thống Tòa án quân sự theo luật định; mô hình TAND cấp cao và TAND cấp huyện trước đây đã kết thúc hoạt động từ 01/7/2025).\nNguyên tắc xét xử hiến định: Thẩm phán và Hội thẩm xét xử độc lập và chỉ tuân theo pháp luật.\n\nĐiểm cốt lõi:\n- Từ ngày 01/7/2025 (Luật số 81/2025/QH15), Tòa án nhân dân được tổ chức theo mô hình 3 cấp: Tòa án nhân dân tối cao, Tòa án nhân dân cấp tỉnh và Tòa án nhân dân khu vực.\n- Phân biệt rõ mốc lịch sử: giai đoạn 2015-2025 theo Luật 2014 là 4 cấp, từ 01/7/2025 cải cách còn 3 cấp.",
+      "legal_basis": [
+        "Hiến pháp 2013 (Điều 102)",
+        "Luật Tổ chức TAND 2024 (Điều 4)",
+        "Luật số 81/2025/QH15"
+      ]
+    },
+    {
+      "unit_code": "TH_CH02_SEC06_PROCURACY_SYSTEM",
+      "chapter_number": 2,
+      "chapter_title": "Chương 2: Bộ máy Nhà nước Cộng hòa Xã hội Chủ nghĩa Việt Nam",
+      "section_title": "Hệ thống Cơ quan Kiểm sát: Viện Kiểm sát Nhân dân",
+      "unit_type": "theory",
+      "content": "Viện kiểm sát nhân dân là cơ quan thực hành quyền công tố và kiểm sát hoạt động tư pháp của nước CHXHCN Việt Nam (Điều 107 Hiến pháp 2013).\nHai chức năng hiến định độc quyền:\n1. Thực hành quyền công tố: Họat động của VKSND trong việc truy tố tội phạm, đại diện cho Nhà nước khởi tố, điều tra, truy tố người phạm tội trước Tòa án.\n2. Kiểm sát hoạt động tư pháp: Kiểm sát tính hợp pháp của các hành vi, quyết định của cơ quan tiến hành tố tụng (Công an, Tòa án, Thi hành án) nhằm bảo đảm pháp luật được thực hiện nghiêm chỉnh, thống nhất.\nHệ thống VKSND gồm 4 cấp tương ứng hệ thống Tòa án: VKSND Tối cao, VKSND Cấp cao, VKSND Cấp tỉnh, VKSND Cấp huyện (và Viện kiểm sát quân sự).\n\nĐiểm cốt lõi:\n- Hai chức năng cốt lõi: Thực hành quyền công tố và Kiểm sát hoạt động tư pháp.\n- VKSND không có chức năng xét xử (xét xử thuộc quyền của Tòa án).\n\nLưu ý sai lầm thường gặp:\nCạm bẫy đề thi: Nhận định 'Viện kiểm sát có quyền xét xử người phạm tội' -> SAI (chức năng xét xử là độc quyền của Tòa án nhân dân).",
+      "legal_basis": [
+        "viện kiểm sát nhân dân",
+        "quyền công tố",
+        "kiểm sát hoạt động tư pháp",
+        "vksnd tối cao",
+        "vksnd cấp cao",
+        "vksnd cấp tỉnh",
+        "vksnd cấp huyện"
+      ]
+    },
+    {
+      "unit_code": "PR_GT_PLDC_CH3_INHERIT",
+      "chapter_number": 3,
+      "chapter_title": "Chương 3: Pháp luật Dân sự - Thừa kế",
+      "section_title": "Quy trình 6 bước giải bài tập Chia di sản thừa kế",
+      "unit_type": "barem",
+      "content": "Quy trình 6 bước giải bài tập Chia di sản thừa kế\n\nDi sản thừa kế gồm tài sản riêng của người chết và 1/2 tài sản chung với vợ/chồng (Điều 33 Luật HNGĐ, Điều 612 BLDS). Điều 644 bảo vệ người thân thích không phụ thuộc di chúc (được hưởng ít nhất 2/3 của một suất thừa kế theo luật).",
+      "legal_basis": [
+        "CIVIL_INHERIT"
+      ]
+    },
+    {
+      "unit_code": "PR_GT_PLDC_VPPL_ELEMENTS",
+      "chapter_number": 3,
+      "chapter_title": "Chương 3: Vi phạm pháp luật và Trách nhiệm pháp lý",
+      "section_title": "Bốn yếu tố cấu thành Vi phạm pháp luật (VPPL)",
+      "unit_type": "barem",
+      "content": "Bốn yếu tố cấu thành Vi phạm pháp luật (VPPL)\n\nVi phạm pháp luật là hành vi trái pháp luật, có lỗi, do chủ thể có năng lực trách nhiệm pháp lý thực hiện, xâm hại đến các quan hệ xã hội được pháp luật bảo vệ.\n\nBỐN YẾU TỐ CẤU THÀNH VI PHẠM PHÁP LUẬT:\n1. MẶT KHÁCH QUAN:\n- Hành vi trái pháp luật: Hành động hoặc không hành động bị pháp luật cấm hoặc không thực hiện nghĩa vụ pháp lý bắt buộc.\n- Hậu quả nguy hiểm cho xã hội: Thiệt hại về tính mạng, sức khỏe, tài sản, hoặc trật tự xã hội.\n- Mối quan hệ nhân quả: Hành vi trái pháp luật là nguyên nhân trực tiếp, tất yếu dẫn đến hậu quả nguy hiểm.\n- Các yếu tố khác: Thời gian, địa điểm, công cụ, phương tiện vi phạm.\n\n2. MẶT CHỦ QUAN:\n- Lỗi: Thái độ tâm lý của chủ thể đối với hành vi và hậu quả.\n+ Cố ý trực tiếp: Nhận thức rõ hành vi nguy hiểm, thấy trước hậu quả và mong muốn hậu quả xảy ra.\n+ Cố ý gián tiếp: Nhận thức rõ hành vi nguy hiểm, thấy trước hậu quả, không mong muốn nhưng có ý thức để mặc hậu quả xảy ra.\n+ Vô ý vì quá tự tin: Thấy trước hậu quả nhưng tin rằng hậu quả không xảy ra hoặc có thể ngăn ngừa được.\n+ Vô ý do cẩu thả: Không thấy trước hậu quả mặc dù phải thấy trước và có thể thấy trước.\n- Động cơ và Mục đích vi phạm.\n\n3. KHÁCH THỂ:\n- Quan hệ xã hội được pháp luật xác lập và bảo vệ bị hành vi vi phạm xâm hại.\n\n4. CHỦ THỂ:\n- Cá nhân hoặc tổ chức có năng lực trách nhiệm pháp lý (đủ độ tuổi theo luật định và có khả năng nhận thức, điều khiển hành vi).",
+      "legal_basis": [
+        "VPPL_ELEMENTS"
+      ]
+    },
+    {
+      "unit_code": "PR_TMU_PLDC_CH3_QPPL",
+      "chapter_number": 3,
+      "chapter_title": "Chương 3: Quy phạm pháp luật và Thực hiện pháp luật",
+      "section_title": "Cơ cấu Quy phạm và 4 Hình thức Thực hiện Pháp luật (ĐH Thương Mại)",
+      "unit_type": "barem",
+      "content": "Cơ cấu Quy phạm và 4 Hình thức Thực hiện Pháp luật (ĐH Thương Mại)\n\nQuy phạm pháp luật gồm Giả định, Quy định, Chế tài. Thực hiện pháp luật gồm 4 hình thức: Tuân thủ, Thi hành, Sử dụng và Áp dụng pháp luật.",
+      "legal_basis": [
+        "QPPL_STRUCT"
+      ]
+    },
+    {
+      "unit_code": "TB_CH03_3.1.1_3.1.2",
+      "chapter_number": 3,
+      "chapter_title": "Chương 3: Quy phạm pháp luật và Thực hiện pháp luật",
+      "section_title": "Khái niệm và Cơ cấu 3 bộ phận của Quy phạm pháp luật (Giả định - Quy định - Chế tài)",
+      "unit_type": "textbook",
+      "content": "Quy phạm pháp luật là tế bào nhỏ nhất của hệ thống pháp luật; phân tích chi tiết Giả định, Quy định, Chế tài và ví dụ thực tế.\n\nI. KHÁI NIỆM QUY PHẠM PHÁP LUẬT:\nLà quy tắc xử sự mang tính bắt buộc chung do cơ quan nhà nước có thẩm quyền ban hành hoặc thừa nhận và được nhà nước bảo đảm thực hiện để điều chỉnh các quan hệ xã hội.\n\nII. CƠ CẤU 3 BỘ PHẬN CỦA QUY PHẠM PHÁP LUẬT:\n1. Giả định: Nêu lên hoàn cảnh, điều kiện, chủ thể cụ thể chịu sự tác động của quy phạm (Trả lời câu hỏi: Chủ thể nào? Khi nào? Trong điều kiện, hoàn cảnh nào?).\n- Ví dụ: Khoản 1 Điều 35 Hiến pháp 2013: \"Công dân\" (chủ thể) \"có quyền làm việc\".\n2. Quy định: Nêu lên cách xử sự mà chủ thể phải làm, được làm hoặc không được làm khi rơi vào hoàn cảnh nêu ở phần giả định (Trả lời câu hỏi: Phải làm gì? Được làm gì? Không được làm gì?).\n- Phân loại: Quy định bắt buộc (cấm, phải), quy định tùy nghi, quy định trao quyền.\n3. Chế tài: Nêu lên các biện pháp tác động bất lợi (hậu quả pháp lý) mà Nhà nước áp dụng đối với chủ thể vi phạm phần quy định (Trả lời câu hỏi: Hậu quả sẽ ra sao nếu không thực hiện đúng mệnh lệnh?).\n- Phân loại: Chế tài hình sự (phạt tù, tử hình), chế tài hành chính (phạt tiền, tước bằng lái), chế tài dân sự (bồi thường thiệt hại), chế tài kỷ luật (khiển trách, buộc thôi việc).\n\nCăn cứ pháp lý: Giáo trình Pháp luật đại cương (ĐH Thương mại 2021, tr. 71-77)",
+      "legal_basis": [
+        "quy phạm pháp luật",
+        "cơ cấu quy phạm",
+        "3 bộ phận",
+        "giả định",
+        "quy định",
+        "chế tài"
+      ]
+    },
+    {
+      "unit_code": "TB_CH03_3.2.1_3.2.2",
+      "chapter_number": 3,
+      "chapter_title": "Chương 3: Quy phạm pháp luật và Thực hiện pháp luật",
+      "section_title": "Bốn hình thức Thực hiện pháp luật và Áp dụng pháp luật",
+      "unit_type": "textbook",
+      "content": "So sánh 4 hình thức thực hiện pháp luật (Tuân thủ, Thi hành, Sử dụng, Áp dụng); 5 trường hợp áp dụng pháp luật và 4 giai đoạn áp dụng.\n\nI. BỐN HÌNH THỨC THỰC HIỆN PHÁP LUẬT:\n1. Tuân theo (Tuân thủ) pháp luật: Chủ thể kiềm chế không thực hiện điều pháp luật cấm (Hành vi thụ động, dạng không hành động. Ví dụ: Không vượt đèn đỏ, không buôn ma túy).\n2. Thi hành (Chấp hành) pháp luật: Chủ thể chủ động thực hiện nghĩa vụ pháp lý bắt buộc (Hành vi tích cực, dạng hành động. Ví dụ: Đi nghĩa vụ quân sự, đóng thuế đầy đủ).\n3. Sử dụng pháp luật: Chủ thể chủ động quyết định thực hiện hay không thực hiện quyền luật cho phép (Ví dụ: Đăng ký kết hôn, khiếu nại, lập di chúc).\n4. Áp dụng pháp luật: Nhà nước thông qua cơ quan có thẩm quyền ra quyết định cá biệt làm phát sinh, thay đổi, chấm dứt quan hệ pháp luật cụ thể hoặc áp dụng chế tài cưỡng chế (Ví dụ: Tòa án tuyên phạt tù, CSGT ra quyết định xử phạt).\n\nII. ĐẶC ĐIỂM CỦA ÁP DỤNG PHÁP LUẬT:\n- Mang tính quyền lực nhà nước, chỉ do chủ thể có thẩm quyền tiến hành.\n- Tiến hành theo trình tự, thủ tục chặt chẽ do pháp luật quy định.\n- Cá biệt hóa quy phạm pháp luật vào từng trường hợp cụ thể thông qua Văn bản áp dụng pháp luật.\n\nCăn cứ pháp lý: Giáo trình Pháp luật đại cương (ĐH Thương mại 2021, tr. 80-88)",
+      "legal_basis": [
+        "thực hiện pháp luật",
+        "4 hình thức thực hiện",
+        "tuân thủ",
+        "thi hành",
+        "sử dụng",
+        "áp dụng pháp luật",
+        "văn bản áp dụng pháp luật"
+      ]
+    },
+    {
+      "unit_code": "TH_CH03_SEC01_LAW_ORIGIN_NATURE",
+      "chapter_number": 3,
+      "chapter_title": "Chương 3: Nguồn gốc, Bản chất, Thuộc tính và Hình thức (Nguồn) của Pháp luật",
+      "section_title": "Nguồn gốc và Bản chất của Pháp luật",
+      "unit_type": "theory",
+      "content": "Nguồn gốc của Pháp luật:\nTheo quan điểm Mác - Lênin, pháp luật có cùng nguồn gốc ra đời với nhà nước; là sản phẩm của sự tan rã xã hội cộng sản nguyên thủy, xuất hiện khi xã hội phân hóa giai cấp đối kháng và chế độ tư hữu tư liệu sản xuất xuất hiện. Nhà nước hình thành pháp luật bằng hai con đường cơ bản:\n1. Thừa nhận các tập quán, tiền lệ sẵn có phù hợp với ý chí giai cấp thống trị và bảo đảm thi hành bằng quyền lực nhà nước.\n2. Ban hành các quy phạm pháp luật mới mang tính khuôn mẫu xử sự chung cho toàn xã hội.\nBản chất của Pháp luật (mang tính hai mặt kết hợp):\n- Tính giai cấp: Pháp luật trước hết thể hiện ý chí của giai cấp thống trị trong xã hội được nâng lên thành luật; nội dung của ý chí đó do điều kiện sinh họat vật chất của giai cấp thống trị quyết định. Mục đích điều chỉnh quan hệ xã hội theo hướng bảo vệ địa vị giai cấp cầm quyền. Trong nhà nước XHCN, pháp luật thể hiện ý chí của giai cấp công nhân và nhân dân lao động chiếm đa số.\n- Tính xã hội: Pháp luật đồng thời phản ánh nhu cầu, lợi ích chung của toàn xã hội; điều chỉnh các hành vi vì trật tự, ổn định và tiến bộ của cộng đồng (phòng ngừa dịch bệnh, giao thông, an sinh, bảo vệ môi trường).\n\nĐiểm cốt lõi:\n- Pháp luật ra đời cùng với nhà nước do 2 con đường: Thừa nhận tập quán/tiền lệ và Ban hành quy phạm mới.\n- Bản chất luôn gồm cả Tính giai cấp và Tính xã hội.\n\nLưu ý sai lầm thường gặp:\nCạm bẫy đề thi: Nhận định 'Pháp luật trong mọi nhà nước luôn chỉ là ý chí của giai cấp bóc lột chiếm thiểu số' -> SAI (trong nhà nước XHCN, pháp luật thể hiện ý chí của nhân dân lao động chiếm đa số).\nNhận định 'Pháp luật chỉ mang tính giai cấp mà không mang tính xã hội' -> SAI.",
+      "legal_basis": [
+        "nguồn gốc pháp luật",
+        "bản chất pháp luật",
+        "tính giai cấp của pháp luật",
+        "tính xã hội của pháp luật",
+        "ý chí giai cấp thống trị",
+        "mác lênin"
+      ]
+    },
+    {
+      "unit_code": "TH_CH03_SEC02_LAW_ATTRIBUTES",
+      "chapter_number": 3,
+      "chapter_title": "Chương 3: Nguồn gốc, Bản chất, Thuộc tính và Hình thức (Nguồn) của Pháp luật",
+      "section_title": "Ba Thuộc tính Cơ bản của Pháp luật",
+      "unit_type": "theory",
+      "content": "Pháp luật có 3 thuộc tính (đặc trưng) cơ bản phân biệt với mọi loại quy phạm xã hội khác (đạo đức, tôn giáo, tập quán):\n1. Tính quy phạm phổ biến (Tính bắt buộc chung):\n- Pháp luật là khuôn mẫu, thước đo, chuẩn mực xử sự chung cho tất cả các chủ thể khi ở vào điều kiện, hoàn cảnh mà quy phạm dự liệu.\n- Được áp dụng nhiều lần trong thực tế đời sống, trên phạm vi toàn bộ lãnh thổ quốc gia và đối với mọi cá nhân, tổ chức.\n2. Tính xác định chặt chẽ về mặt hình thức:\n- Nội dung pháp luật phải được thể hiện rõ ràng, chính xác, đơn nghĩa bằng ngôn ngữ pháp lý trong các văn bản thành văn (điều, khoản, điểm).\n- Được ban hành bởi các cơ quan có thẩm quyền theo đúng trình tự, thủ tục luật định nghiêm ngặt.\n3. Tính được bảo đảm thực hiện bằng quyền lực nhà nước:\n- Pháp luật được Nhà nước bảo đảm thi hành bằng các biện pháp tuyên truyền, giáo dục, thuyết phục, tổ chức thực hiện, và khi cần thiết là áp dụng các biện pháp CƯỠNG CHẾ NHÀ NƯỚC nghiêm minh (phạt tiền, tước tự do, tịch thu tài sản).\n\nĐiểm cốt lõi:\n- 3 thuộc tính: (1) Tính quy phạm phổ biến; (2) Tính xác định chặt chẽ về hình thức; (3) Tính được bảo đảm bằng quyền lực nhà nước.\n\nLưu ý sai lầm thường gặp:\nCạm bẫy đề thi: Bỏ sót thuộc tính 'xác định chặt chẽ về mặt hình thức'; nhầm lẫn tính quy phạm phổ biến với quyết định cá biệt.",
+      "legal_basis": [
+        "thuộc tính pháp luật",
+        "tính quy phạm phổ biến",
+        "tính xác định chặt chẽ về hình thức",
+        "tính được bảo đảm bằng quyền lực nhà nước",
+        "cưỡng chế nhà nước"
+      ]
+    },
+    {
+      "unit_code": "TH_CH03_SEC03_LAW_AND_MORALS",
+      "chapter_number": 3,
+      "chapter_title": "Chương 3: Nguồn gốc, Bản chất, Thuộc tính và Hình thức (Nguồn) của Pháp luật",
+      "section_title": "Mối quan hệ giữa Pháp luật với Đạo đức và Quy phạm Xã hội",
+      "unit_type": "theory",
+      "content": "So sánh phân biệt Quy phạm Pháp luật và Quy phạm Đạo đức:\nI. Điểm giống nhau: Đều là các quy tắc xử sự chung dùng để điều chỉnh hành vi con người nhằm duy trì trật tự và sự ổn định của xã hội.\nII. Điểm khác biệt cơ bản:\n1. Về nguồn gốc hình thành:\n- Pháp luật: Do Nhà nước ban hành hoặc thừa nhận theo trình tự pháp lý chặt chẽ.\n- Đạo đức: Hình thành tự phát trong đời sống cộng đồng qua phong tục, truyền thống, thói quen lâu đời.\n2. Về hình thức biểu hiện:\n- Pháp luật: Tồn tại dưới dạng thành văn (văn bản QPPL: luật, nghị định, thông tư) chặt chẽ, chính xác.\n- Đạo đức: Tồn tại chủ yếu dưới dạng bất thành văn (quan niệm thiện - ác, lương tâm, ca dao tục ngữ).\n3. Về phạm vi tác động:\n- Pháp luật: Mang tính bắt buộc chung trên toàn lãnh thổ quốc gia.\n- Đạo đức: Mang tính tự giác, giới hạn trong cộng đồng, tôn giáo hoặc vùng văn hóa.\n4. Về cơ chế bảo đảm thi hành:\n- Pháp luật: Được bảo đảm bằng sức mạnh cưỡng chế của bộ máy nhà nước (Tòa án, cảnh sát, nhà tù).\n- Đạo đức: Được bảo đảm bằng lương tâm, danh dự cá nhân và sức ép của dư luận xã hội (lên án, chê trách).\nMối quan hệ hỗ trợ: Pháp luật thể chế hóa các chuẩn mực đạo đức tiến bộ; ngược lại, đạo đức tạo nền tảng cho việc tự giác tôn trọng pháp luật.\n\nĐiểm cốt lõi:\n- Khác biệt lớn nhất: Cơ chế bảo đảm (Pháp luật: cưỡng chế nhà nước; Đạo đức: dư luận và lương tâm).\n- Không phải mọi quy tắc xử sự trong xã hội có nhà nước đều là pháp luật.\n\nLưu ý sai lầm thường gặp:\nCạm bẫy đề thi: Nhận định 'Mọi quy tắc xử sự tồn tại trong xã hội có nhà nước đều là pháp luật' -> SAI (còn có đạo đức, tập quán, quy ước dòng họ, tôn giáo).\nNhận định 'Mọi hành vi vi phạm đạo đức đều bị xử phạt theo pháp luật' -> SAI.",
+      "legal_basis": [
+        "so sánh pháp luật và đạo đức",
+        "quy phạm đạo đức",
+        "quy phạm pháp luật",
+        "cưỡng chế",
+        "dư luận xã hội",
+        "lương tâm",
+        "thành văn",
+        "bất thành văn"
+      ]
+    },
+    {
+      "unit_code": "TH_CH03_SEC04_LAW_SOURCES",
+      "chapter_number": 3,
+      "chapter_title": "Chương 3: Nguồn gốc, Bản chất, Thuộc tính và Hình thức (Nguồn) của Pháp luật",
+      "section_title": "Các Hình thức (Nguồn) của Pháp luật và Phân biệt VBQPPL",
+      "unit_type": "theory",
+      "content": "Hình thức (Nguồn) của Pháp luật là cách thức mà giai cấp thống trị sử dụng để nâng ý chí của mình lên thành pháp luật.\nCó 3 hình thức nguồn pháp luật cơ bản trong lịch sử:\n1. Tập quán pháp: Nhà nước thừa nhận một số tập quán đã lưu truyền sẵn trong xã hội phù hợp với lợi ích giai cấp thống trị và nâng lên thành luật.\n2. Tiền lệ pháp (Án lệ): Nhà nước thừa nhận các bản án, quyết định của Tòa án trong các vụ việc cụ thể làm khuôn mẫu giải quyết các vụ việc tương tự sau này.\n3. Văn bản quy phạm pháp luật (VBQPPL): Hình thức chủ yếu và tiến bộ nhất tại Việt Nam hiện nay, do cơ quan nhà nước có thẩm quyền ban hành theo thể thức, trình tự luật định.\nPHÂN BIỆT VBQPPL VÀ VĂN BẢN ÁP DỤNG PHÁP LUẬT:\n- Văn bản QPPL: Chứa đựng quy tắc xử sự chung, có tính bắt buộc chung, áp dụng lặp đi lặp lại nhiều lần đối với đối tượng không xác định đích danh (ví dụ: Luật Ban hành VBQPPL, Bộ luật Dân sự, Nghị định Chính phủ, Quyết định quy phạm của UBND tỉnh).\n- Văn bản áp dụng pháp luật: Chứa mệnh lệnh cá biệt của cơ quan có thẩm quyền, chỉ áp dụng MỘT LẦN cho một hoặc một số đối tượng xác định cụ thể (ví dụ: Bản án phạt tù của Tòa án, Quyết định xử phạt vi phạm giao thông của CSGT, Quyết định bổ nhiệm cán bộ, Giấy phép xây dựng).\n\nĐiểm cốt lõi:\n- 3 hình thức nguồn: Tập quán pháp, Tiền lệ pháp (Án lệ), Văn bản QPPL.\n- VBQPPL áp dụng nhiều lần cho đối tượng chung; Văn bản áp dụng pháp luật áp dụng 1 lần cho đối tượng xác định cụ thể.\n\nLưu ý sai lầm thường gặp:\nCạm bẫy đề thi: Nhận định 'Mọi văn bản do cơ quan nhà nước ban hành đều là văn bản QPPL' -> SAI (còn có văn bản áp dụng pháp luật cá biệt và văn bản hành chính thông thường).\nNhận định 'Quyết định bổ nhiệm hoặc Quyết định xử phạt là VBQPPL' -> SAI.",
+      "legal_basis": [
+        "nguồn pháp luật",
+        "hình thức pháp luật",
+        "tập quán pháp",
+        "tiền lệ pháp",
+        "án lệ",
+        "văn bản quy phạm pháp luật",
+        "vbqppl",
+        "văn bản áp dụng pháp luật"
+      ]
+    },
+    {
+      "unit_code": "PR_GT_PLDC_CH4_CRIMINAL_AGE",
+      "chapter_number": 4,
+      "chapter_title": "Chương 4: Pháp luật Hình sự - Năng lực TNHS theo Độ tuổi",
+      "section_title": "Barem xác định Năng lực Trách nhiệm hình sự theo Độ tuổi",
+      "unit_type": "barem",
+      "content": "Barem xác định Năng lực Trách nhiệm hình sự theo Độ tuổi\n\nCăn cứ Điều 12 BLHS 2015, độ tuổi chịu TNHS là mốc pháp lý then chốt. Cần đối chiếu với Điều 9 để phân loại mức độ nguy hiểm của hành vi (khung hình phạt tối đa) trước khi kết luận đối tượng có phải chịu TNHS hay không.",
+      "legal_basis": [
+        "CRIMINAL_AGE"
+      ]
+    },
+    {
+      "unit_code": "PR_GT_PLDC_CIVIL_INHERITANCE",
+      "chapter_number": 4,
+      "chapter_title": "Chương 4: Luật Dân sự và Tố tụng Dân sự",
+      "section_title": "Thuật tóan 5 bước giải bài tập Phân chia di sản thừa kế (Bộ luật Dân sự 2015)",
+      "unit_type": "barem",
+      "content": "Thuật tóan 5 bước giải bài tập Phân chia di sản thừa kế (Bộ luật Dân sự 2015)\n\nQUY TRÌNH 5 BƯỚC GIẢI BÀI TÓAN THỪA KẾ:\n\nBƯỚC 1: XÁC ĐỊNH THỜI ĐIỂM, ĐỊA ĐIỂM MỞ THỪA KẾ VÀ TỔNG DI SẢN\n- Thời điểm mở thừa kế: Thời điểm người có tài sản chết.\n- Di sản thừa kế (Điều 612): Bao gồm tài sản riêng của người chết + Phần tài sản của người chết trong khối tài sản chung với người khác (VD: tài sản chung vợ chồng chia đôi).\n- Trừ các nghĩa vụ tài sản và chi phí mai táng (nếu đề bài nêu).\n\nBƯỚC 2: PHÂN CHIA THEO DI CHÚC HỢP PHÁP (NẾU CÓ)\n- Xác định hiệu lực của di chúc. Ai được hưởng theo di chúc và hưởng bao nhiêu.\n- Người từ chối nhận di sản (Điều 620) hoặc người không có quyền hưởng di sản (Điều 621) thì phần đó chia theo pháp luật.\n\nBƯỚC 3: XÁC ĐỊNH SUẤT THỪA KẾ KHÔNG PHỤ THUỘC VÀO NỘI DUNG DI CHÚC (ĐIỀU 644 BLDS 2015)\n- Đối tượng được hưởng: Con chưa thành niên, cha, mẹ, vợ, chồng; Con thành niên mà không có khả năng lao động.\n- Mức hưởng: Được hưởng phần di sản bằng 2/3 của một suất thừa kế theo pháp luật (nếu di sản được chia theo pháp luật chia đều cho tất cả những người thừa kế ở hàng thứ nhất).\n- Công thức: 1 suất thừa kế theo luật = (Tổng di sản) / (Số người thừa kế hàng thứ nhất nếu chia theo luật).\n- Suất Điều 644 = 2/3 * (1 suất thừa kế theo luật).\n- Nếu người thuộc diện Điều 644 đã được hưởng trong di chúc nhưng ít hơn 2/3 suất thì được bù phần còn thiếu từ di sản của những người khác.\n\nBƯỚC 4: XÁC ĐỊNH THỪA KẾ THẾ VỊ (ĐIỀU 652 BLDS 2015)\n- Trường hợp con của người để lại di sản chết trước hoặc cùng một thời điểm với người để lại di sản thì cháu được hưởng phần di sản mà cha hoặc mẹ của cháu được hưởng nếu còn sống; nếu cháu cũng chết trước/cùng lúc thì chắt được hưởng.\n\nBƯỚC 5: PHÂN CHIA DI SẢN CÒN LẠI THEO PHÁP LUẬT (ĐIỀU 651 BLDS 2015)\n- Hàng thừa kế thứ nhất: Vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết.\n- Những người thừa kế cùng hàng được hưởng các phần di sản bằng nhau.",
+      "legal_basis": [
+        "CIVIL_INHERIT"
+      ]
+    },
+    {
+      "unit_code": "PR_TMU_PLDC_CH4_QHPL",
+      "chapter_number": 4,
+      "chapter_title": "Chương 4: Quan hệ pháp luật",
+      "section_title": "Cấu thành Quan hệ pháp luật và Sự kiện pháp lý (ĐH Thương Mại)",
+      "unit_type": "barem",
+      "content": "Cấu thành Quan hệ pháp luật và Sự kiện pháp lý (ĐH Thương Mại)\n\nQuan hệ pháp luật là quan hệ xã hội được quy phạm pháp luật điều chỉnh. Sự kiện pháp lý là cầu nối thực tế làm phát sinh, thay đổi, chấm dứt quan hệ pháp luật.",
+      "legal_basis": [
+        "GENERAL_THEORY"
+      ]
+    },
+    {
+      "unit_code": "TB_CH04_4.1_4.2",
+      "chapter_number": 4,
+      "chapter_title": "Chương 4: Quan hệ pháp luật",
+      "section_title": "Khái niệm, Đặc điểm và Cơ cấu 3 yếu tố của Quan hệ pháp luật",
+      "unit_type": "textbook",
+      "content": "Cơ cấu 3 yếu tố: Chủ thể (năng lực pháp luật, năng lực hành vi, 4 điều kiện pháp nhân Điều 74 BLDS), Khách thể và Nội dung (Quyền & Nghĩa vụ).\n\nI. KHÁI NIỆM QUAN HỆ PHÁP LUẬT & MỐI QUAN HỆ VỚI QUAN HỆ XÃ HỘI:\n- Định nghĩa: Quan hệ pháp luật là những quan hệ xã hội được các quy phạm pháp luật điều chỉnh, trong đó các bên tham gia có các quyền chủ thể và nghĩa vụ pháp lý cụ thể được Nhà nước quy định và bảo đảm thực hiện bằng sức mạnh cưỡng chế.\n- Phân biệt Quan hệ xã hội và Quan hệ pháp luật: Không phải mọi quan hệ xã hội đều được điều chỉnh bằng pháp luật. Pháp luật chỉ điều chỉnh những quan hệ xã hội phổ biến, điển hình, quan trọng gắn liền với lợi ích nhà nước và trật tự công cộng; các quan hệ xã hội khác (như tình bạn, tình yêu, giao tiếp đạo đức, tín ngưỡng tôn giáo thuần túy) do các quy phạm xã hội khác (đạo đức, tập quán, tín điều tôn giáo) điều chỉnh.\n\nII. CƠ CẤU 3 YẾU TỐ CỦA QUAN HỆ PHÁP LUẬT:\n1. Chủ thể: Các bên tham gia quan hệ có năng lực chủ thể gồm:\n- Năng lực pháp luật: Khả năng hưởng quyền và gánh vác nghĩa vụ (có từ khi sinh ra đến khi chết).\n- Năng lực hành vi: Khả năng tự mình bằng hành vi xác lập quyền và nghĩa vụ (phụ thuộc độ tuổi và nhận thức).\n- Cá nhân & Pháp nhân (Pháp nhân phải đủ 4 điều kiện theo Điều 74 BLDS: Thành lập hợp pháp; Cơ cấu chặt chẽ; Tài sản độc lập; Nhân danh mình tham gia quan hệ độc lập).\n2. Khách thể: Lợi ích vật chất, giá trị tinh thần hoặc lợi ích xã hội mà các chủ thể hướng tới (tài sản, quyền tác giả, tính mạng, sức khỏe).\n3. Nội dung: Tổng hợp các Quyền chủ thể (cách xử sự được phép) và Nghĩa vụ pháp lý (cách xử sự bắt buộc phải thực hiện hoặc kiềm chế không làm).\n\nCăn cứ pháp lý: Bộ luật Dân sự 2015 (Điều 16, 19, 74, 105)",
+      "legal_basis": [
+        "quan hệ pháp luật",
+        "cơ cấu quan hệ pháp luật",
+        "chủ thể",
+        "khách thể",
+        "nội dung",
+        "năng lực pháp luật",
+        "năng lực hành vi",
+        "pháp nhân điều 74"
+      ]
+    },
+    {
+      "unit_code": "TB_CH04_4.3",
+      "chapter_number": 4,
+      "chapter_title": "Chương 4: Quan hệ pháp luật",
+      "section_title": "Sự kiện pháp lý (Khái niệm, Sự biến pháp lý và Hành vi pháp lý)",
+      "unit_type": "textbook",
+      "content": "Khái niệm sự kiện pháp lý; phân loại theo ý chí (sự biến pháp lý, hành vi pháp lý) và theo số lượng điều kiện.\n\nI. KHÁI NIỆM SỰ KIỆN PHÁP LÝ:\nSự kiện pháp lý là những sự kiện thực tế xảy ra trong đời sống mà sự xuất hiện hay mất đi của chúng được pháp luật gắn liền với việc làm phát sinh, thay đổi hoặc chấm dứt quan hệ pháp luật.\n\nII. PHÂN LOẠI SỰ KIỆN PHÁP LÝ:\n1. Căn cứ vào tiêu chuẩn ý chí:\n- Sự biến pháp lý: Hiện tượng tự nhiên hoặc xã hội xảy ra không phụ thuộc vào ý chí con người nhưng được pháp luật dự liệu gắn với hậu quả pháp lý (Ví dụ: Người chết làm phát sinh thừa kế; thiên tai lũ lụt là sự kiện bất khả kháng miễn trách nhiệm).\n- Hành vi pháp lý: Sự kiện xảy ra theo ý chí của con người (hành động hoặc không hành động). Gồm:\n+ Hành vi hợp pháp: Ký hợp đồng, nộp thuế, đăng ký kết hôn.\n+ Hành vi không hợp pháp: Trộm cắp, gây thương tích, vi phạm hợp đồng.\n2. Căn cứ vào số lượng điều kiện:\n- Sự kiện pháp lý đơn giản: Chỉ một sự kiện thực tế là đủ (Ví dụ: Cá nhân chết chấm dứt hôn nhân).\n- Sự kiện pháp lý phức tạp: Cần tập hợp nhiều sự kiện liên tiếp (Ví dụ: Để chia thừa kế cần có sự kiện chết + có tài sản + có người thừa kế còn sống).\n\nCăn cứ pháp lý: Bộ luật Dân sự 2015 (Điều 116, 611)",
+      "legal_basis": [
+        "sự kiện pháp lý",
+        "sự biến pháp lý",
+        "hành vi pháp lý",
+        "hợp pháp",
+        "bất hợp pháp",
+        "sự kiện đơn giản",
+        "sự kiện phức tạp"
+      ]
+    },
+    {
+      "unit_code": "TH_CH04_SEC01_QPPL_STRUCTURE",
+      "chapter_number": 4,
+      "chapter_title": "Chương 4: Quy phạm Pháp luật và Quan hệ Pháp luật",
+      "section_title": "Khái niệm và Cơ cấu 3 Bộ phận của Quy phạm Pháp luật",
+      "unit_type": "theory",
+      "content": "Quy phạm pháp luật (QPPL) là quy tắc xử sự chung mang tính bắt buộc do Nhà nước ban hành hoặc thừa nhận và bảo đảm thực hiện để điều chỉnh các quan hệ xã hội theo định hướng của Nhà nước.\nCơ cấu 3 bộ phận chuẩn barem DUT:\n1. Bộ phận Giả định (Hoàn cảnh, điều kiện, chủ thể áp dụng):\n- Trả lời câu hỏi: Chủ thể nào? Trong điều kiện, hoàn cảnh, không gian, thời gian nào?\n- Dấu hiệu nhận diện: Bắt đầu bằng từ 'Người nào', 'Cá nhân, tổ chức nào', 'Khi', 'Trong trường hợp'.\n2. Bộ phận Quy định (Cách thức xử sự của chủ thể):\n- Trả lời câu hỏi: Chủ thể được làm gì, phải làm gì, hoặc không được làm gì? Làm như thế nào?\n- Dấu hiệu nhận diện: Chứa các từ chỉ quyền, nghĩa vụ: 'có quyền', 'được phép', 'phải', 'không được', 'bị nghiêm cấm'.\n3. Bộ phận Chế tài (Hậu quả pháp lý bất lợi từ Nhà nước):\n- Trả lời câu hỏi: Nếu không thực hiện đúng quy định thì chủ thể phải gánh chịu hậu quả bất lợi gì từ Nhà nước?\n- Dấu hiệu nhận diện: Các biện pháp cưỡng chế: 'thì bị phạt tiền', 'bị phạt cảnh cáo', 'bị phạt tù', 'phải bồi thường thiệt hại'.\nCông thức tư duy: 'NẾU [Giả định] THÌ [Quy định], NẾU KHÔNG THỰC HIỆN ĐÚNG THÌ [Chế tài]'.\n\nĐiểm cốt lõi:\n- 3 bộ phận: Giả định (Ai? Khi nào?) - Quy định (Được/Phải/Không được làm gì?) - Chế tài (Hậu quả bất lợi gì?).\n- Trong điều luật cụ thể, chế tài KHÔNG PHẢI là bộ phận bắt buộc không thể thiếu (có thể có quy định ẩn hoặc gửi chế tài).\n\nLưu ý sai lầm thường gặp:\nCạm bẫy đề thi: Nhận định 'Chế tài là bộ phận bắt buộc không thể thiếu trong cấu trúc của mọi quy phạm pháp luật cụ thể' -> SAI (các điều luật nguyên tắc, định nghĩa, hiến định có thể khuyết bộ phận chế tài).\nNhầm lẫn giữa bộ phận Quy định và Chế tài trong các điều luật hình sự.",
+      "legal_basis": [
+        "cấu trúc qppl",
+        "cơ cấu 3 bộ phận quy phạm pháp luật",
+        "giả định",
+        "quy định",
+        "chế tài",
+        "ai trong hoàn cảnh nào",
+        "được làm phải làm cấm làm",
+        "hậu quả bất lợi cưỡng chế"
+      ]
+    },
+    {
+      "unit_code": "TH_CH04_SEC02_QPPL_EXPRESSION",
+      "chapter_number": 4,
+      "chapter_title": "Chương 4: Quy phạm Pháp luật và Quan hệ Pháp luật",
+      "section_title": "Bốn Phương thức Thể hiện của QPPL trong Văn bản Luật",
+      "unit_type": "theory",
+      "content": "Trong kỹ thuật lập pháp, không phải mọi điều luật đều thể hiện đầy đủ cả 3 bộ phận trong một điều khoản. Có 4 phương thức thể hiện cơ bản:\n1. Phương thức Trực tiếp: Điều luật thể hiện đầy đủ, rõ ràng cả 3 bộ phận: Giả định, Quy định và Chế tài trong cùng một điều khoản.\n2. Phương thức Quy định ẩn: Điều luật chỉ nêu rõ bộ phận Giả định và bộ phận Chế tài; bộ phận Quy định bị ẩn đi dưới dạng cấm đoán hoặc bắt buộc ngầm.\n3. Phương thức Gửi chế tài: Bộ phận Giả định và Quy định nằm ở điều luật này, nhưng bộ phận Chế tài được quy định ở điều khoản khác hoặc văn bản xử phạt chuyên ngành riêng (ví dụ: nghĩa vụ đội mũ bảo hiểm quy định tại Điều 33 Luật Trật tự, an toàn giao thông đường bộ 2024, còn chế tài xử phạt quy định tại Điều 7 Nghị định 168/2024/NĐ-CP).\n4. Phương thức Viện dẫn mẫu: Điều luật dẫn chiếu sang điều khoản khác ('theo quy định tại Điều của Luật này').\n\nĐiểm cốt lõi:\n- 4 phương thức: Trực tiếp, Quy định ẩn, Gửi chế tài, Viện dẫn mẫu.\n- Các điều luật hình sự thường thể hiện theo phương thức Quy định ẩn.",
+      "legal_basis": [
+        "Luật TTATGTĐB 2024 (Điều 33)",
+        "Nghị định 168/2024/NĐ-CP (Điều 7)"
+      ]
+    },
+    {
+      "unit_code": "TH_CH04_SEC03_QHPL_ELEMENTS",
+      "chapter_number": 4,
+      "chapter_title": "Chương 4: Quy phạm Pháp luật và Quan hệ Pháp luật",
+      "section_title": "Quan hệ Pháp luật: Điều kiện Phát sinh và Cơ cấu 3 Thành phần",
+      "unit_type": "theory",
+      "content": "Quan hệ pháp luật (QHPL) là quan hệ xã hội được các quy phạm pháp luật điều chỉnh, trong đó các bên tham gia có các quyền chủ thể và nghĩa vụ pháp lý được Nhà nước bảo đảm thực hiện.\nBa điều kiện tiên quyết để làm phát sinh, thay đổi hoặc chấm dứt QHPL:\n1. Có Quy phạm pháp luật tương ứng điều chỉnh quan hệ đó.\n2. Có các Chủ thể có năng lực chủ thể (năng lực pháp luật và năng lực hành vi).\n3. Xuất hiện Sự kiện pháp lý trong thực tế đời sống.\nCơ cấu 3 thành phần của Quan hệ pháp luật:\n1. Chủ thể: Các bên tham gia vào quan hệ pháp luật (Cá nhân, Pháp nhân, Nhà nước). Năng lực chủ thể gồm:\n- Năng lực pháp luật: Khả năng có quyền và nghĩa vụ theo luật định (có từ khi sinh ra / thành lập đến khi chết / giải thể).\n- Năng lực hành vi: Khả năng bằng chính hành vi của mình xác lập và thực hiện các quyền, nghĩa vụ (phụ thuộc vào cả ĐỘ TUỔI và KHẢ NĂNG NHẬN THỨC, sức khỏe tâm thần).\n2. Khách thể: Lợi ích vật chất, tinh thần hoặc các giá trị xã hội mà các chủ thể hướng tới và mong muốn đạt được khi tham gia vào QHPL (tài sản, tiền bạc, danh dự, tính mạng).\n3. Nội dung: Gồm Quyền chủ thể (khả năng xử sự được luật cho phép) và Nghĩa vụ pháp lý (cách xử sự bắt buộc phải thực hiện vì lợi ích bên kia).\n\nĐiểm cốt lõi:\n- 3 điều kiện phát sinh QHPL: Có QPPL + Có chủ thể đủ năng lực + Xuất hiện sự kiện pháp lý.\n- Cơ cấu 3 thành phần: Chủ thể, Khách thể, Nội dung.\n- Năng lực hành vi phụ thuộc vào cả Độ tuổi và Tình trạng sức khỏe tâm thần (không chỉ riêng độ tuổi).\n\nLưu ý sai lầm thường gặp:\nCạm bẫy đề thi: Nhận định 'Độ tuổi là yếu tố duy nhất quyết định năng lực hành vi của cá nhân' -> SAI (còn phụ thuộc khả năng nhận thức, không mắc bệnh tâm thần - Điều 19, 22 BLDS 2015).\nNhận định 'Người đủ 18 tuổi đương nhiên có năng lực hành vi dân sự đầy đủ' -> SAI (nếu bị tòa án tuyên bố mất năng lực hành vi).",
+      "legal_basis": [
+        "quan hệ pháp luật",
+        "điều kiện phát sinh qhpl",
+        "cơ cấu 3 thành phần qhpl",
+        "chủ thể",
+        "khách thể",
+        "nội dung",
+        "năng lực pháp luật",
+        "năng lực hành vi"
+      ]
+    },
+    {
+      "unit_code": "TH_CH04_SEC04_LEGAL_EVENTS",
+      "chapter_number": 4,
+      "chapter_title": "Chương 4: Quy phạm Pháp luật và Quan hệ Pháp luật",
+      "section_title": "Sự kiện Pháp lý: Hành vi Pháp lý và Sự biến Pháp lý",
+      "unit_type": "theory",
+      "content": "Sự kiện pháp lý là những hoàn cảnh, tình huống, điều kiện thực tế của đời sống xảy ra được quy phạm pháp luật gắn liền với việc làm phát sinh, thay đổi hoặc chấm dứt một quan hệ pháp luật cụ thể.\nPhân loại sự kiện pháp lý căn cứ vào yếu tố ý chí con người:\n1. Hành vi pháp lý:\n- Là những sự kiện xảy ra THÔNG QUA Ý CHÍ và nhận thức của con người (dạng hành động hoặc không hành động).\n- Gồm: Hành vi hợp pháp (ký kết hợp đồng, đăng ký kết hôn, lập di chúc, xin thôi việc) và Hành vi bất hợp pháp/trái pháp luật (trộm cắp, giết người, vi phạm hợp đồng, gây tai nạn giao thông).\n2. Sự biến pháp lý:\n- Là những hiện tượng, biến cố xảy ra KHÁCH QUAN, HÒAN TÒAN KHÔNG PHỤ THUỘC vào ý chí chủ quan của con người, nhưng được pháp luật gắn với việc làm phát sinh, thay đổi, chấm dứt quyền và nghĩa vụ pháp lý.\n- Ví dụ: Thiên tai (lũ lụt, sét đánh, động đất làm hư hại tài sản bảo hiểm), dịch bệnh bất khả kháng, sự trôi qua của thời hạn (hết thời hiệu khởi kiện), cái chết tự nhiên của một người (chấm dứt quan hệ hôn nhân, làm phát sinh quan hệ mở thừa kế).\n\nĐiểm cốt lõi:\n- Hành vi pháp lý: Gắn liền với ý chí con người (hợp pháp hoặc bất hợp pháp).\n- Sự biến pháp lý: Xảy ra khách quan ngoài ý chí (thiên tai, cái chết tự nhiên).\n\nLưu ý sai lầm thường gặp:\nCạm bẫy đề thi: Nhận định 'Cái chết tự nhiên của một người là hành vi pháp lý' -> SAI (đây là sự biến pháp lý).",
+      "legal_basis": [
+        "sự kiện pháp lý",
+        "hành vi pháp lý",
+        "sự biến pháp lý",
+        "phát sinh thay đổi chấm dứt qhpl",
+        "ý chí con người",
+        "sự kiện tự nhiên khách quan"
+      ]
+    },
+    {
+      "unit_code": "PR_GT_PLDC_CRIMINAL_AGE_LIABILITY",
+      "chapter_number": 5,
+      "chapter_title": "Chương 5: Luật Hình sự và Tố tụng Hình sự",
+      "section_title": "Độ tuổi chịu Trách nhiệm hình sự (Điều 12 BLHS 2015 sđ 2017)",
+      "unit_type": "barem",
+      "content": "Độ tuổi chịu Trách nhiệm hình sự (Điều 12 BLHS 2015 sđ 2017)\n\nĐỐI CHIẾU ĐỘ TUỔI VÀ TRÁCH NHIỆM HÌNH SỰ (TNHS):\n\n1. DƯỚI 14 TUỔI (Chưa đủ 14 tuổi):\n- Hoàn toàn KHÔNG phải chịu trách nhiệm hình sự về bất kỳ tội phạm nào (Áp dụng biện pháp xử lý hành chính hoặc giáo dục tại gia đình, xã hội).\n\n2. TỪ ĐỦ 14 TUỔI ĐẾN DƯỚI 16 TUỔI (Khoản 2 Điều 12 BLHS):\n- Chỉ phải chịu trách nhiệm hình sự về:\n+ Tội phạm rất nghiêm trọng hoặc Tội phạm đặc biệt nghiêm trọng.\n+ Thuộc một trong các tội danh liệt kê cụ thể tại Khoản 2 Điều 12 (như Tội giết người Điều 123, Tội cố ý gây thương tích Điều 134, Tội hiếp dâm Điều 141, Tội cướp tài sản Điều 168, Tội bắt cóc nhằm chiếm đoạt tài sản Điều 169).\n\n3. TỪ ĐỦ 16 TUỔI TRỞ LÊN (Khoản 1 Điều 12 BLHS):\n- Phải chịu trách nhiệm hình sự về MỌI tội phạm (trừ những tội phạm mà BLHS có quy định khác).\n\n4. PHÂN LOẠI TỘI PHẠM THEO ĐIỀU 9 BLHS:\n- Tội phạm ít nghiêm trọng: Mức cao nhất của khung hình phạt là phạt tiền, phạt cải tạo không giam giữ hoặc phạt tù đến 03 năm.\n- Tội phạm nghiêm trọng: Mức cao nhất của khung phạt tù từ trên 03 năm đến 07 năm.\n- Tội phạm rất nghiêm trọng: Mức cao nhất của khung phạt tù từ trên 07 năm đến 15 năm.\n- Tội phạm đặc biệt nghiêm trọng: Mức cao nhất của khung phạt tù từ trên 15 năm đến 20 năm, tù chung thân hoặc tử hình.",
+      "legal_basis": [
+        "CRIMINAL_AGE"
+      ]
+    },
+    {
+      "unit_code": "PR_TMU_PLDC_CH5_VPPL_TNPL",
+      "chapter_number": 5,
+      "chapter_title": "Chương 5: Vi phạm pháp luật và Trách nhiệm pháp lý",
+      "section_title": "Cấu thành 4 yếu tố VPPL và Phân loại Trách nhiệm pháp lý (ĐH Thương Mại)",
+      "unit_type": "barem",
+      "content": "Cấu thành 4 yếu tố VPPL và Phân loại Trách nhiệm pháp lý (ĐH Thương Mại)\n\nVi phạm pháp luật là hành vi trái pháp luật, có lỗi, do chủ thể có năng lực trách nhiệm pháp lý thực hiện. Không áp dụng đồng thời trách nhiệm hình sự và hành chính trên cùng một vi phạm.",
+      "legal_basis": [
+        "VPPL_4_ELEMENTS"
+      ]
+    },
+    {
+      "unit_code": "TB_CH05_5.1_5.2",
+      "chapter_number": 5,
+      "chapter_title": "Chương 5: Vi phạm pháp luật và Trách nhiệm pháp lý",
+      "section_title": "Bốn dấu hiệu, Cấu thành 4 yếu tố của VPPL và 4 loại Trách nhiệm pháp lý",
+      "unit_type": "textbook",
+      "content": "Khái niệm, 4 dấu hiệu nhận diện, cấu thành 4 yếu tố và bảng phân loại 4 loại vi phạm pháp luật / trách nhiệm pháp lý.\n\nI. BỐN DẤU HIỆU CƠ BẢN CỦA VI PHẠM PHÁP LUẬT:\n1. Là hành vi xác định của con người (hành động hoặc không hành động; tư tưởng trong đầu không bị xử lý).\n2. Có tính trái pháp luật (xâm phạm quan hệ được pháp luật bảo vệ).\n3. Có lỗi của chủ thể (lỗi cố ý trực tiếp, cố ý gián tiếp, vô ý vì quá tự tin, vô ý do cẩu thả).\n4. Do chủ thể có năng lực trách nhiệm pháp lý thực hiện (đủ tuổi luật định và nhận thức bình thường).\n\nII. CẤU THÀNH 4 YẾU TỐ CỦA VI PHẠM PHÁP LUẬT:\n1. Mặt khách quan: Hành vi trái pháp luật, Hậu quả thiệt hại cho xã hội, Mối quan hệ nhân quả giữa hành vi và hậu quả, công cụ/phương tiện.\n2. Mặt chủ quan: Lỗi (cố ý/vô ý), Động cơ vi phạm, Mục đích vi phạm.\n3. Khách thể: Quan hệ xã hội được pháp luật bảo vệ bị hành vi xâm hại.\n4. Chủ thể: Cá nhân hoặc tổ chức có năng lực trách nhiệm pháp lý.\n\nIII. BỐN LOẠI VI PHẠM PHÁP LUẬT VÀ TRÁCH NHIỆM PHÁP LÝ TƯƠNG ỨNG:\n1. Vi phạm hình sự (Tội phạm) -> Trách nhiệm hình sự (Tòa án áp dụng hình phạt nghiêm khắc nhất).\n2. Vi phạm hành chính -> Trách nhiệm hành chính (Cơ quan hành chính nhà nước xử phạt).\n3. Vi phạm dân sự -> Trách nhiệm dân sự (Bồi thường thiệt hại, phạt vi phạm hợp đồng).\n4. Vi phạm kỷ luật -> Trách nhiệm kỷ luật (Cơ quan, đơn vị xử lý khiển trách, cảnh cáo, sa thải).\n\nCăn cứ pháp lý: Bộ luật Hình sự 2015, Bộ luật Dân sự 2015, Luật Xử lý vi phạm hành chính 2012",
+      "legal_basis": [
+        "vi phạm pháp luật",
+        "4 dấu hiệu vppl",
+        "cấu thành vppl",
+        "mặt khách quan",
+        "mặt chủ quan",
+        "yếu tố lỗi",
+        "khách thể",
+        "chủ thể"
+      ]
+    },
+    {
+      "unit_code": "TB_CH05_5.3",
+      "chapter_number": 5,
+      "chapter_title": "Chương 5: Vi phạm pháp luật và Trách nhiệm pháp lý",
+      "section_title": "Phân biệt 4 hình thức lỗi trong vi phạm pháp luật (Cố ý trực tiếp, Cố ý gián tiếp, Vô ý quá tự tin, Vô ý cẩu thả)",
+      "unit_type": "textbook",
+      "content": "Lập bảng so sánh 4 tiêu chí giữa lỗi cố ý trực tiếp và cố ý gián tiếp theo Bộ luật Hình sự 2015 và Giáo trình Pháp luật Đại cương, kèm ví dụ minh họa chi tiết.\n\nI. CĂN CỨ PHÁP LÝ VÀ ĐỊNH NGHĨA (ĐIỀU 10 BLHS 2015):\n1. Cố ý phạm tội trực tiếp (Khoản 1 Điều 10): Người phạm tội nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, thấy trước hậu quả của hành vi đó và mong muốn hậu quả xảy ra.\n2. Cố ý phạm tội gián tiếp (Khoản 2 Điều 10): Người phạm tội nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, thấy trước hậu quả của hành vi đó có thể xảy ra, tuy không mong muốn nhưng vẫn có ý thức để mặc cho hậu quả xảy ra.\n\n---\n\nII. BẢNG TIÊU CHÍ SO SÁNH GIỮA CỐ Ý TRỰC TIẾP VÀ CỐ Ý GIÁN TIẾP:\n\n| Tiêu chí phân biệt | Lỗi cố ý trực tiếp | Lỗi cố ý gián tiếp |\n| :--- | :--- | :--- |\n| **1. Về mặt lý trí (Nhận thức hành vi)** | Nhận thức rõ tính chất nguy hiểm cho xã hội của hành vi của mình. | Nhận thức rõ tính chất nguy hiểm cho xã hội của hành vi của mình. |\n| **2. Về mặt lý trí (Dự kiến hậu quả)** | Thấy trước hậu quả của hành vi là **tất yếu xảy ra** hoặc **chắc chắn xảy ra**. | Thấy trước hậu quả của hành vi là **có thể xảy ra** (khả năng xảy ra). |\n| **3. Về mặt ý chí (Thái độ tâm lý)** | **Mong muốn** hậu quả xảy ra (hậu quả là mục đích hướng tới của chủ thể). | **Không mong muốn**, nhưng **có ý thức chấp nhận, để mặc** cho hậu quả xảy ra. |\n| **4. Mối quan hệ giữa hành vi và mục đích** | Hành vi được thực hiện chính là phương tiện trực tiếp để đạt mục đích phạm tội. | Hành vi được thực hiện nhằm đạt một mục đích khác, hậu quả nguy hại chỉ là hệ quả đi kèm mà chủ thể chấp nhận. |\n\n---\n\nIII. VÍ DỤ MINH HỌA CỤ THỂ:\n- **Ví dụ về Lỗi cố ý trực tiếp**:\nDo mâu thuẫn sâu sắc, A cầm súng ngắm thẳng vào ngực B và bóp cò với mục đích bắn chết B để trả thù. A nhận thức rõ việc bắn súng vào ngực sẽ làm B chết và mong muốn B phải chết. Hành vi của A mang lỗi cố ý trực tiếp.\n- **Ví dụ về Lỗi cố ý gián tiếp**:\nA giăng dây điện trần 220V xung quanh ao cá nhà mình để bẫy kẻ trộm cá. A biết rõ nguồn điện có thể giật chết bất kỳ người nào vô tình vướng phải, nhưng A nghĩ \"ai bước vào bị điện giật chết thì ráng chịu\". Đêm đó, cháu B đi bắt ếch vướng vào dây điện và tử vong. A không chủ tâm muốn giết cháu B, nhưng đã có ý thức để mặc hậu quả chết người xảy ra. Hành vi của A mang lỗi cố ý gián tiếp.\n\nCăn cứ pháp lý: Bộ luật Hình sự năm 2015 (Điều 10, Điều 11), Giáo trình Pháp luật đại cương (ĐH Thương mại 2021, tr. 108-111)",
+      "legal_basis": [
+        "so sánh lỗi cố ý trực tiếp và cố ý gián tiếp",
+        "cố ý trực tiếp và cố ý gián tiếp",
+        "lỗi cố ý trực tiếp",
+        "lỗi cố ý gián tiếp",
+        "cố ý trực tiếp",
+        "cố ý gián tiếp",
+        "ví dụ minh họa",
+        "ví dụ minh họa"
+      ]
+    },
+    {
+      "unit_code": "TB_CH05_5.4",
+      "chapter_number": 5,
+      "chapter_title": "Chương 5: Vi phạm pháp luật và Trách nhiệm pháp lý",
+      "section_title": "Mặt khách quan của vi phạm pháp luật và Dấu hiệu thiệt hại thực tế",
+      "unit_type": "textbook",
+      "content": "Khẳng định nhận định là SAI; phân tích hành vi trái pháp luật là dấu hiệu bắt buộc duy nhất, phân biệt cấu thành hình thức và cấu thành vật chất.\n\nI. KHẲNG ĐỊNH NHẬN ĐỊNH:\nNhận định: \"Thiệt hại thực tế xảy ra cho xã hội là dấu hiệu bắt buộc trong mặt khách quan của vi phạm pháp luật\" là HÒAN TÒAN SAI.\n\nII. LUẬN CỨ GIẢI THÍCH LÝ LUẬN VÀ THỰC TIỄN:\n1. Trong mặt khách quan của vi phạm pháp luật, chỉ có duy nhất **HÀNH VI TRÁI PHÁP LUẬT** là dấu hiệu bắt buộc đối với tất cả các vi phạm pháp luật (vì không có hành vi thể hiện ra thế giới khách quan thì không thể có vi phạm pháp luật).\n2. Yếu tố **Hậu quả thiệt hại thực tế KHÔNG PHẢI là dấu hiệu bắt buộc** trong mọi trường hợp, bởi vì khoa học pháp lý phân chia cấu thành vi phạm thành hai dạng:\n- **Cấu thành vật chất**: Bắt buộc phải có hậu quả thiệt hại thực tế xảy ra thì mới hoàn thành vi phạm (Ví dụ: Tội giết người, Tội trộm cắp tài sản theo giá trị tài sản từ 2 triệu đồng trở lên, trách nhiệm bồi thường thiệt hại ngoài hợp đồng theo Điều 584 BLDS 2015).\n- **Cấu thành hình thức**: Chỉ cần chủ thể thực hiện hành vi nguy hiểm cho xã hội bị pháp luật cấm là vi phạm pháp luật đã hoàn thành đầy đủ, **hoàn toàn không bắt buộc phải có thiệt hại thực tế xảy ra** (Ví dụ: Tội cướp tài sản theo Điều 168 BLHS - chỉ cần có hành vi dùng vũ lực nhằm chiếm đoạt là tội phạm đã hoàn thành; Tội tàng trữ trái phép chất ma túy theo Điều 249 BLHS; hoặc trong luật hành chính, hành vi vượt đèn đỏ, chạy quá tốc độ dù chưa gây ra tai nạn hay thiệt hại thực tế nào vẫn cấu thành vi phạm pháp luật hành chính và bị xử phạt).\n\nCăn cứ pháp lý: Bộ luật Hình sự năm 2015 (Điều 8, Điều 168, Điều 249), Giáo trình Pháp luật đại cương (ĐH Thương mại 2021)",
+      "legal_basis": [
+        "thiệt hại thực tế xảy ra cho xã hội là dấu hiệu bắt buộc",
+        "thiệt hại thực tế",
+        "mặt khách quan",
+        "dấu hiệu bắt buộc",
+        "dấu hiệu bắt buộc trong mặt khách quan",
+        "cấu thành vật chất",
+        "cấu thành hình thức"
+      ]
+    },
+    {
+      "unit_code": "TH_CH05_SEC01_LAW_IMPLEMENTATION",
+      "chapter_number": 5,
+      "chapter_title": "Chương 5: Thực hiện Pháp luật, Vi phạm Pháp luật và Cấu thành Vi phạm Pháp luật",
+      "section_title": "Bốn Hình thức Thực hiện Pháp luật",
+      "unit_type": "theory",
+      "content": "Thực hiện pháp luật là quá trình hoạt động có mục đích, làm cho những quy định của pháp luật đi vào đời sống, trở thành những hành vi hợp pháp của các chủ thể pháp luật. Gồm 4 HÌNH THỨC CƠ BẢN chuẩn barem DUT:\n1. Tuân thủ pháp luật (Tuân theo pháp luật):\n- Bản chất: Các chủ thể kiềm chế không thực hiện những hành vi mà pháp luật cấm (Hành vi thụ động / không hành động).\n- Tương ứng: Quy phạm cấm đoán (ví dụ: Không lái xe khi đã uống rượu bia; Không trộm cắp; Không buôn bán ma túy).\n- Chủ thể: Mọi cá nhân, cơ quan, tổ chức trong xã hội.\n2. Chấp hành pháp luật (Thi hành pháp luật):\n- Bản chất: Các chủ thể tích cực thực hiện nghĩa vụ pháp lý mà pháp luật bắt buộc phải làm (Hành vi chủ động / hành động).\n- Tương ứng: Quy phạm bắt buộc / nghĩa vụ (ví dụ: Nộp thuế thu nhập cá nhân; Đội mũ bảo hiểm khi đi xe máy; Đi khám nghĩa vụ quân sự).\n- Chủ thể: Mọi cá nhân, tổ chức có nghĩa vụ theo luật.\n3. Sử dụng pháp luật:\n- Bản chất: Các chủ thể tự mình quyết định thực hiện hay không thực hiện các quyền mà pháp luật trao cho theo ý chí chủ quan (Hành động hoặc không hành động).\n- Tương ứng: Quy phạm trao quyền / cho phép (ví dụ: Quyền tự do kinh doanh; Quyền kết hôn; Quyền bầu cử, ứng cử; Quyền khiếu nại, tố cáo).\n- Chủ thể: Mọi chủ thể pháp luật theo ý chí tự nguyện.\n4. Áp dụng pháp luật:\n- Bản chất: Họat động mang tính QUYỀN LỰC NHÀ NƯỚC, do cơ quan nhà nước có thẩm quyền hoặc người có thẩm quyền tiến hành nhằm cá biệt hóa quy phạm pháp luật vào trường hợp cụ thể.\n- Đặc điểm riêng biệt: CHỈ DO cơ quan nhà nước, người có thẩm quyền tiến hành theo trình tự luật định và ban hành văn bản áp dụng pháp luật cá biệt (ví dụ: Tòa án ra bản án phạt tù; CSGT ra quyết định xử phạt vi phạm hành chính; UBND cấp Giấy chứng nhận quyền sử dụng đất).\nLưu ý phân biệt: 3 hình thức đầu là hành vi của mọi cá nhân, tổ chức; riêng hình thức Áp dụng pháp luật là độc quyền của cơ quan/người có thẩm quyền nhà nước.\n\nĐiểm cốt lõi:\n- 4 hình thức: Tuân thủ (thụ động, không làm điều cấm) - Chấp hành (chủ động làm nghĩa vụ) - Sử dụng (thực hiện quyền) - Áp dụng (quyền lực công của cơ quan thẩm quyền).\n- Áp dụng pháp luật CHỈ do cơ quan, người có thẩm quyền nhà nước thực hiện.\n\nLưu ý sai lầm thường gặp:\nCạm bẫy đề thi: Nhận định 'Mọi công dân đều có thể thực hiện hình thức áp dụng pháp luật' -> SAI (công dân chỉ tuân thủ, chấp hành, sử dụng; áp dụng pháp luật chỉ do người/cơ quan có thẩm quyền tiến hành).\nNhầm lẫn giữa Tuân thủ (thụ động) và Chấp hành (chủ động).",
+      "legal_basis": [
+        "thực hiện pháp luật",
+        "4 hình thức thực hiện pháp luật",
+        "tuân thủ pháp luật",
+        "chấp hành thi hành pháp luật",
+        "sử dụng pháp luật",
+        "áp dụng pháp luật",
+        "hành vi chủ động",
+        "hành vi thụ động"
+      ]
+    },
+    {
+      "unit_code": "TH_CH05_SEC02_VPPL_SIGNS",
+      "chapter_number": 5,
+      "chapter_title": "Chương 5: Thực hiện Pháp luật, Vi phạm Pháp luật và Cấu thành Vi phạm Pháp luật",
+      "section_title": "Khái niệm và Bốn Dấu hiệu Cơ bản của Vi phạm Pháp luật",
+      "unit_type": "theory",
+      "content": "Vi phạm pháp luật là hành vi trái pháp luật, có lỗi, do chủ thể có năng lực trách nhiệm pháp lý thực hiện, xâm hại đến các quan hệ xã hội được pháp luật xác lập và bảo vệ.\nBốn dấu hiệu nhận diện bắt buộc cấu thành Vi phạm pháp luật:\n1. Là hành vi xác định của con người biểu hiện ra thế giới khách quan (dạng hành động hoặc không hành động). Tư tưởng, ý nghĩ, âm mưu nằm trong đầu chưa biểu hiện ra thành hành vi thực tế thì không bị coi là vi phạm pháp luật.\n2. Là hành vi trái pháp luật (Tính trái pháp luật): Hành vi không thực hiện điều pháp luật buộc phải làm, làm điều pháp luật cấm, hoặc làm vượt quá giới hạn thẩm quyền cho phép.\n3. Chứa đựng yếu tố LỖI của chủ thể: Chủ thể có lỗi khi nhận thức được hành vi của mình là nguy hiểm hoặc buộc phải thấy trước hậu quả nguy hiểm nhưng vẫn thực hiện (Lỗi cố ý hoặc vô ý).\n4. Do chủ thể có NĂNG LỰC TRÁCH NHIỆM PHÁP LÝ thực hiện: Chủ thể đạt độ tuổi luật định và có đầy đủ khả năng nhận thức, điều khiển hành vi (không mắc bệnh tâm thần làm mất năng lực nhận thức).\nMỐI QUAN HỆ LOGIC MẪU CHỐT ĐỀ THI DUT:\n- Vi phạm pháp luật luôn là hành vi trái pháp luật.\n- NHƯNG ngược lại: KHÔNG PHẢI mọi hành vi trái pháp luật đều là vi phạm pháp luật. Ví dụ: Người mắc bệnh tâm thần đập phá tài sản hoặc đứa trẻ 8 tuổi lấy trộm tiền là hành vi trái pháp luật, nhưng không có lỗi hoặc không có năng lực trách nhiệm pháp lý, do đó KHÔNG PHẢI là vi phạm pháp luật.\n\nĐiểm cốt lõi:\n- 4 dấu hiệu: Hành vi cụ thể + Trái pháp luật + Có lỗi + Đủ năng lực trách nhiệm pháp lý.\n- Mọi VPPL đều trái pháp luật, nhưng KHÔNG PHẢI mọi hành vi trái pháp luật đều là VPPL.\n\nLưu ý sai lầm thường gặp:\nCạm bẫy đề thi: Nhận định 'Mọi hành vi trái pháp luật đều là hành vi vi phạm pháp luật' -> SAI (hành vi của người tâm thần hoặc trẻ em dưới tuổi luật định là trái pháp luật nhưng không phải VPPL do không có lỗi/không có năng lực TNPL).\nNhận định 'Suy nghĩ nảy sinh ý định giết người đã là vi phạm pháp luật' -> SAI.",
+      "legal_basis": [
+        "vi phạm pháp luật",
+        "dấu hiệu vppl",
+        "hành vi xác định của con người",
+        "tính trái pháp luật",
+        "có lỗi",
+        "năng lực trách nhiệm pháp lý",
+        "suy nghĩ trong đầu"
+      ]
+    },
+    {
+      "unit_code": "TH_CH05_SEC03_VPPL_FOUR_ELEMENTS",
+      "chapter_number": 5,
+      "chapter_title": "Chương 5: Thực hiện Pháp luật, Vi phạm Pháp luật và Cấu thành Vi phạm Pháp luật",
+      "section_title": "Bốn Yếu tố Cấu thành Vi phạm Pháp luật (Khung Barem ĐHBK Đà Nẵng)",
+      "unit_type": "theory",
+      "content": "Khi phân tích cấu thành vi phạm pháp luật trong đề thi ĐHBK Đà Nẵng, sinh viên BẮT BUỘC phải bóc tách đầy đủ 4 yếu tố sau:\n1. MẶT KHÁCH QUAN:\n- Hành vi trái pháp luật: Mô tả chính xác hành vi thực tế (hành động hoặc không hành động) vi phạm điều khoản luật nào.\n- Hậu quả thiệt hại cho xã hội: Thiệt hại về vật chất (tài sản), tính mạng, sức khỏe thể chất, hoặc tổn hại tinh thần, an ninh trật tự.\n- Mối quan hệ nhân quả: Chứng minh hành vi trái pháp luật xảy ra trước và là nguyên nhân trực tiếp, tất yếu dẫn đến hậu quả thiệt hại.\n- Các điều kiện khách quan khác: Thời gian, địa điểm, công cụ, phương tiện, phương pháp thực hiện vi phạm.\n2. MẶT CHỦ QUAN:\n- Lỗi: Trạng thái tâm lý chủ quan của chủ thể đối với hành vi và hậu quả (Cố ý trực tiếp, Cố ý gián tiếp, Vô ý do quá tự tin, Vô ý do cẩu thả).\n- Động cơ vi phạm: Động lực nội tâm thúc đẩy chủ thể thực hiện hành vi vi phạm (tư thù, lòng tham, ghen tuông).\n- Mục đích vi phạm: Kết quả cuối cùng trong ý thức mà chủ thể hướng tới đạt được.\n3. MẶT KHÁCH THỂ:\n- Là quan hệ xã hội được pháp luật xác lập và bảo vệ bị hành vi vi phạm xâm hại (ví dụ: Quan hệ sở hữu tài sản; Quan hệ bất khả xâm phạm về tính mạng, sức khỏe; Trật tự an toàn giao thông; Trật tự quản lý bảo vệ môi trường).\n4. MẶT CHỦ THỂ:\n- Cá nhân hoặc tổ chức có năng lực trách nhiệm pháp lý thực hiện vi phạm.\n- Phân tích độ tuổi theo luật định (Điều 12 BLHS đối với hình sự; Điều 5 Luật XLVPHC đối với hành chính) và khả năng nhận thức, điều khiển hành vi.\n\nĐẶC BIỆT LƯU Ý VỀ MẶT KHÁCH QUAN CỦA VI PHẠM PHÁP LUẬT:\n- Trong Mặt khách quan, chỉ có HÀNH VI TRÁI PHÁP LUẬT là dấu hiệu bắt buộc đối với mọi vi phạm pháp luật.\n- Dấu hiệu HẬU QUẢ THIỆT HẠI THỰC TẾ CHO XÃ HỘI KHÔNG PHẢI là dấu hiệu bắt buộc trong mọi vi phạm pháp luật:\n+ Đối với vi phạm có CẤU THÀNH HÌNH THỨC (ví dụ: hành vi tàng trữ vũ khí quân dụng trái phép, vượt đèn đỏ khi tham gia giao thông, không đội mũ bảo hiểm): Vi phạm pháp luật được coi là hoàn thành ngay khi chủ thể thực hiện hành vi trái pháp luật mà KHÔNG ĐÒI HỎI PHẢI CÓ THIỆT HẠI THỰC TẾ XẢY RA cho xã hội.\n+ Đối với vi phạm có CẤU THÀNH VẬT CHẤT (ví dụ: tội trộm cắp tài sản, tội cố ý gây thương tích): Hậu quả thiệt hại thực tế xảy ra và quan hệ nhân quả mới là dấu hiệu bắt buộc.\n\nĐiểm cốt lõi:\n- 4 yếu tố: Mặt khách quan (hành vi, hậu quả, nhân quả) + Mặt chủ quan (lỗi, động cơ, mục đích) + Khách thể (quan hệ xã hội bị xâm hại) + Chủ thể (độ tuổi, năng lực TNPL).\n- Khách thể là QUAN HỆ XÃ HỘI bị xâm hại, không phải con người hoặc vật chất cụ thể.\n\nLưu ý sai lầm thường gặp:\nCạm bẫy đề thi: Nhầm lẫn Khách thể của tội giết người là 'người bị chết' -> SAI (khách thể là 'Quyền bất khả xâm phạm về tính mạng của con người được pháp luật hình sự bảo vệ'; người bị chết là đối tượng tác động).\nCạm bẫy đề thi Đúng/Sai: Nhận định 'Thiệt hại thực tế xảy ra cho xã hội là dấu hiệu bắt buộc trong mặt khách quan của vi phạm pháp luật' -> KHẲNG ĐỊNH SAI. Bởi vì đối với các vi phạm pháp luật có cấu thành hình thức, chỉ cần có hành vi trái pháp luật xảy ra là đã cấu thành vi phạm, pháp luật không bắt buộc phải có thiệt hại thực tế xảy ra cho xã hội (Ví dụ: Hành vi vượt đèn đỏ, mang súng trái phép).",
+      "legal_basis": [
+        "cấu thành vi phạm pháp luật",
+        "4 yếu tố cấu thành vppl",
+        "mặt khách quan",
+        "mặt chủ quan",
+        "khách thể",
+        "chủ thể",
+        "hành vi",
+        "hậu quả"
+      ]
+    },
+    {
+      "unit_code": "TH_CH05_SEC04_ERROR_CLASSIFICATION",
+      "chapter_number": 5,
+      "chapter_title": "Chương 5: Thực hiện Pháp luật, Vi phạm Pháp luật và Cấu thành Vi phạm Pháp luật",
+      "section_title": "Bốn Dạng Lỗi trong Mặt Chủ quan của Vi phạm Pháp luật",
+      "unit_type": "theory",
+      "content": "Lỗi là thái độ tâm lý chủ quan của con người đối với hành vi nguy hiểm cho xã hội của mình và đối với hậu quả do hành vi đó gây ra. Bốn hình thức lỗi chuẩn barem DUT:\n1. LỖI CỐ Ý TRỰC TIẾP:\n- Về lý trí: Chủ thể nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, thấy trước hậu quả nguy hiểm tất yếu hoặc có thể xảy ra.\n- Về ý chí: Chủ thể mong muốn cho hậu quả đó xảy ra.\n- Ví dụ: A dùng dao đâm thẳng vào ngực B với mục đích giết B để cướp của.\n2. LỖI CỐ Ý GIÁN TIẾP:\n- Về lý trí: Chủ thể nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, thấy trước hậu quả nguy hiểm có thể xảy ra.\n- Về ý chí: Chủ thể KHÔNG MONG MUỐN hậu quả xảy ra, nhưng có ý thức ĐỂ MẶC / BỎ MẶC cho hậu quả xảy ra (chấp nhận rủi ro xảy ra hay không không quan tâm).\n- Ví dụ: Ông A giăng dây điện trần 220V quanh vườn cây để chống trộm không có biển báo, biết điện có thể giật chết người nhưng bỏ mặc; người hàng xóm vướng điện tử vong.\n3. LỖI VÔ Ý VÌ QUÁ TỰ TIN:\n- Về lý trí: Chủ thể thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội.\n- Về ý chí: Chủ thể KHÔNG MONG MUỐN hậu quả xảy ra, và TIN TƯỞNG RẰNG hậu quả sẽ không xảy ra hoặc có thể ngăn chặn được nhờ vào kinh nghiệm, tay nghề hoặc hoàn cảnh khách quan.\n- Ví dụ: Tài xế lái xe phóng nhanh vượt ẩu vì tự tin vào tay lái lâu năm của mình, không may đâm trúng người qua đường gây tai nạn.\n4. LỖI VÔ Ý DO CẨU THẢ:\n- Về lý trí: Chủ thể KHÔNG THẤY TRƯỚC hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội.\n- Về ý chí: Mặc dù pháp luật BUỘC PHẢI THẤY TRƯỚC và trong hoàn cảnh cụ thể HÒAN TÒAN CÓ THỂ THẤY TRƯỚC hậu quả đó.\n- Ví dụ: Y tá lơ đễnh tiêm nhầm ống thuốc độc cho bệnh nhân mà không đọc nhãn thuốc theo quy trình bắt buộc.\n\nĐiểm cốt lõi:\n- Cố ý trực tiếp: Thấy trước + Mong muốn.\n- Cố ý gián tiếp: Thấy trước + Bỏ mặc / để mặc.\n- Vô ý quá tự tin: Thấy trước + Không mong muốn và tin là ngăn chặn được.\n- Vô ý cẩu thả: Không thấy trước mặc dù phải thấy và có thể thấy trước.\n\nLưu ý sai lầm thường gặp:\nCạm bẫy đề thi: Phân biệt Cố ý gián tiếp và Vô ý quá tự tin: Cả 2 đều thấy trước và không mong muốn, nhưng Cố ý gián tiếp là buông xuôi bỏ mặc không có biện pháp ngăn ngừa; Vô ý quá tự tin có căn cứ chủ quan tin là ngăn ngừa được.\nVụ án giăng điện bẫy trộm làm chết người luôn là Lỗi Cố ý gián tiếp (không phải vô ý).",
+      "legal_basis": [
+        "4 dạng lỗi",
+        "lỗi cố ý trực tiếp",
+        "lỗi cố ý gián tiếp",
+        "lỗi vô ý vì quá tự tin",
+        "lỗi vô ý do cẩu thả",
+        "lý trí",
+        "ý chí",
+        "bẫy điện bẫy chuột"
+      ]
+    },
+    {
+      "unit_code": "TH_CH05_SEC05_CASE_STUDIES",
+      "chapter_number": 5,
+      "chapter_title": "Chương 5: Thực hiện Pháp luật, Vi phạm Pháp luật và Cấu thành Vi phạm Pháp luật",
+      "section_title": "Các Ví dụ Tình huống Cấu thành Vi phạm Pháp luật Điển hình",
+      "unit_type": "theory",
+      "content": "Bốn tình huống thực tế mẫu đại diện cho 4 loại vi phạm pháp luật:\n1. Tình huống Vi phạm Hình sự (Vụ án Đỗ Thị Kim Duân dùng kim đâm thóp trẻ sơ sinh):\n- Khách quan: Hành vi dùng kim khâu lốp 7cm đâm vào đỉnh thóp đầu cháu bé 40 ngày tuổi gây chấn thương sọ não tử vong.\n- Khách thể: Xâm phạm quyền bất khả xâm phạm về tính mạng của con người được BLHS bảo vệ.\n- Chủ quan: Lỗi cố ý trực tiếp (nhận thức rõ nguy hiểm chết người và mong muốn đứa trẻ chết để trả thù mẹ cháu bé).\n- Chủ thể: Đỗ Thị Kim Duân (43 tuổi), đủ tuổi chịu TNHS và năng lực trách nhiệm hình sự.\n- Kết luận: Cấu thành Tội giết người (Điều 123 BLHS 2015).\n2. Tình huống Vi phạm Hành chính (Vụ án Công ty Vedan xả thải ngầm ra sông Thị Vải):\n- Khách quan: Lắp đặt đường ống ngầm bí mật xả nước thải công nghiệp chưa qua xử lý 45.000 m3/tháng ra sông Thị Vải trong 14 năm.\n- Khách thể: Trật tự quản lý nhà nước trong lĩnh vực bảo vệ môi trường và tài nguyên nước.\n- Chủ quan: Lỗi cố ý gián tiếp (biết ô nhiễm nhưng vì tối đa hóa lợi nhuận đã để mặc hậu quả).\n- Chủ thể: Công ty TNHH Vedan Việt Nam (pháp nhân kinh tế có đầy đủ năng lực pháp lý).\n- Kết luận: Vi phạm pháp luật hành chính về bảo vệ môi trường, chịu phạt hành chính và bồi thường thiệt hại.\n3. Tình huống Vi phạm Dân sự (Vụ án trộm cắp xâm phạm quyền sở hữu tài sản):\n- Khách quan: Lợi dụng chủ nhà sơ hở, lén lút lấy 1 chiếc lắc vàng 18K trị giá 22 triệu đồng.\n- Khách thể: Quyền sở hữu tài sản hợp pháp của công dân được Bộ luật Dân sự bảo vệ.\n- Chủ quan: Lỗi cố ý trực tiếp, động cơ lòng tham muốn có tiền tiêu xài.\n- Chủ thể: Nguyễn T Cường (25 tuổi), có đầy đủ năng lực hành vi dân sự.\n- Kết luận: Vừa chịu trách nhiệm bồi thường hòan trả dân sự, vừa chịu TNHS về tội trộm cắp do tài sản trên 2 triệu.\n4. Tình huống Vi phạm Kỷ luật (Sinh viên bỏ học, quay cóp gian lận giờ thi):\n- Khách quan: Mang tài liệu quay cóp trong phòng thi và uống rượu gây rối trong ký túc xá.\n- Khách thể: Kỷ cương, nền nếp, môi trường học thuật của nhà trường.\n- Chủ thể: Sinh viên đại học vi phạm nội quy, quy chế đào tạo.\n\nĐiểm cốt lõi:\n- 4 dạng vi phạm tương ứng 4 loại chế tài: Hình sự, Hành chính, Dân sự, Kỷ luật.\n- Một hành vi có thể vừa cấu thành vi phạm hình sự vừa phát sinh trách nhiệm dân sự bồi thường.\n\nLưu ý sai lầm thường gặp:\nCạm bẫy đề thi: Cho rằng một hành vi chỉ có thể chịu duy nhất một loại trách nhiệm pháp lý -> SAI (người phạm tội trộm cắp vừa phải chịu trách nhiệm hình sự vừa phải chịu trách nhiệm dân sự hòan trả/bồi thường tài sản).",
+      "legal_basis": [
+        "ví dụ cấu thành vppl",
+        "vụ án đỗ thị kim duân",
+        "công ty vedan sông thị vải",
+        "trộm cắp nguyễn t cường",
+        "kỷ luật sinh viên",
+        "đỗ thị kim hoa",
+        "hoa 43 tuổi",
+        "đâm đỉnh thóp đầu"
+      ]
+    },
+    {
+      "unit_code": "PR_TMU_PLDC_CH6_DAN_SU",
+      "chapter_number": 6,
+      "chapter_title": "Chương 6: Một số nội dung cơ bản của Luật Dân sự",
+      "section_title": "Pháp nhân, Giao dịch dân sự, Quyền sở hữu và Thừa kế (ĐH Thương Mại)",
+      "unit_type": "barem",
+      "content": "Pháp nhân, Giao dịch dân sự, Quyền sở hữu và Thừa kế (ĐH Thương Mại)\n\nLuật Dân sự điều chỉnh quan hệ nhân thân và quan hệ tài sản trên nguyên tắc bình đẳng, tự nguyện. Thừa kế bảo đảm quyền định đoạt qua di chúc đồng thời bảo vệ thân nhân theo Điều 644 BLDS 2015.",
+      "legal_basis": [
+        "CIVIL_INHERIT"
+      ]
+    },
+    {
+      "unit_code": "TB_CH06_6.2_6.3",
+      "chapter_number": 6,
+      "chapter_title": "Chương 6: Một số nội dung cơ bản của Luật Dân sự",
+      "section_title": "Giao dịch dân sự, Điều kiện có hiệu lực và Hợp đồng dân sự vô hiệu",
+      "unit_type": "textbook",
+      "content": "Quy định về khái niệm giao dịch dân sự, 4 điều kiện có hiệu lực theo Điều 117 BLDS 2015 và các trường hợp giao dịch dân sự vô hiệu cùng hậu quả pháp lý.\n\nI. KHÁI NIỆM VÀ ĐIỀU KIỆN CÓ HIỆU LỰC CỦA GIAO DỊCH DÂN SỰ (ĐIỀU 116, 117 BLDS 2015):\n1. Khái niệm: Giao dịch dân sự là hợp đồng hoặc hành vi pháp lý đơn phương làm phát sinh, thay đổi hoặc chấm dứt quyền, nghĩa vụ dân sự.\n2. Bốn điều kiện có hiệu lực (Điều 117 BLDS 2015):\n- Chủ thể có năng lực pháp luật dân sự, năng lực hành vi dân sự phù hợp với giao dịch dân sự được xác lập.\n- Chủ thể tham gia giao dịch dân sự hoàn toàn tự nguyện.\n- Mục đích và nội dung của giao dịch dân sự không vi phạm điều cấm của luật, không trái đạo đức xã hội.\n- Hình thức của giao dịch dân sự là điều kiện có hiệu lực trong trường hợp luật có quy định (bằng văn bản, công chứng, chứng thực, đăng ký).\n\nII. CÁC TRƯỜNG HỢP GIAO DỊCH DÂN SỰ VÔ HIỆU (ĐIỀU 122 - 129 BLDS 2015):\n1. Vô hiệu do vi phạm điều cấm của luật, trái đạo đức xã hội (Điều 123).\n2. Vô hiệu do giả tạo (Điều 124): Xác lập giao dịch nhằm che giấu một giao dịch khác hoặc trốn tránh nghĩa vụ.\n3. Vô hiệu do người chưa thành niên, người mất NLHVDS, người có khó khăn trong nhận thức xác lập (Điều 125).\n4. Vô hiệu do nhầm lẫn (Điều 126).\n5. Vô hiệu do bị lừa dối, đe dọa, cưỡng ép (Điều 127).\n6. Vô hiệu do người xác lập không nhận thức và làm chủ được hành vi của mình (Điều 128).\n7. Vô hiệu do không tuân thủ quy định về hình thức (Điều 129).\n\nIII. HẬU QUẢ PHÁP LÝ CỦA GIAO DỊCH DÂN SỰ VÔ HIỆU (ĐIỀU 131 BLDS 2015):\n- Không làm phát sinh, thay đổi, chấm dứt quyền, nghĩa vụ dân sự của các bên từ thời điểm giao dịch được xác lập.\n- Các bên khôi phục lại tình trạng ban đầu, hòan trả cho nhau những gì đã nhận; nếu không hòan trả được bằng hiện vật thì trị giá thành tiền để hòan trả.\n- Bên ngay tình trong việc thu hoa lợi, lợi tức không phải hòan trả hoa lợi, lợi tức đó.\n- Bên có lỗi gây thiệt hại thì phải bồi thường.\n\nCăn cứ pháp lý: Bộ luật Dân sự năm 2015 (Điều 116, Điều 117, Điều 122 - 133, Điều 385, Điều 407, Điều 408)",
+      "legal_basis": [
+        "giao dịch dân sự",
+        "hợp đồng dân sự",
+        "điều kiện có hiệu lực",
+        "giao dịch vô hiệu",
+        "hợp đồng vô hiệu",
+        "điều 117 blds",
+        "điều 122 blds",
+        "lừa dối đe dọa"
+      ]
+    },
+    {
+      "unit_code": "TB_CH06_6.4_6.5",
+      "chapter_number": 6,
+      "chapter_title": "Chương 6: Một số nội dung cơ bản của Luật Dân sự",
+      "section_title": "Tài sản, Quyền sở hữu và Thừa kế theo BLDS 2015",
+      "unit_type": "textbook",
+      "content": "Tài sản Điều 105, 3 quyền sở hữu (Điều 158), Thừa kế theo di chúc, người thừa kế không phụ thuộc nội dung di chúc (Điều 644), 3 hàng thừa kế (Điều 651) và thừa kế thế vị (Điều 652).\n\nI. TÀI SẢN VÀ QUYỀN SỞ HỮU (BLDS 2015):\n- Tài sản (Điều 105): Gồm vật, tiền, giấy tờ có giá và quyền tài sản. Gồm bất động sản và động sản (Điều 107).\n- Quyền sở hữu (Điều 158): Gồm 3 quyền năng:\n1. Quyền chiếm hữu (Điều 179): Chiếm hữu có căn cứ pháp luật (Điều 165) và chiếm hữu không có căn cứ (ngay tình hoặc không ngay tình).\n2. Quyền sử dụng (Điều 189): Khai thác công dụng, hưởng hoa lợi, lợi tức.\n3. Quyền định đoạt (Điều 192): Định đoạt số phận thực tế (tiêu dùng, hủy bỏ) và định đoạt số phận pháp lý (bán, tặng cho, để thừa kế).\n\nII. CHẾ ĐỊNH THỪA KẾ (CHƯƠNG XXII - XXIII BLDS 2015):\n1. Di sản thừa kế (Điều 612): Tài sản riêng của người chết + phần trong khối tài sản chung.\n2. Người thừa kế không phụ thuộc vào nội dung di chúc (Điều 644):\n- Đối tượng: Cha mẹ, vợ chồng, con chưa thành niên, con đã thành niên mất khả năng lao động.\n- Suất hưởng: Được hưởng ít nhất bằng 2/3 của một suất thừa kế theo pháp luật (nếu di sản chia theo pháp luật).\n3. Hàng thừa kế theo pháp luật (Điều 651):\n- Hàng 1: Vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi.\n- Hàng 2: Ông bà nội ngoại, anh chị em ruột, cháu ruột (mà người chết là ông bà).\n- Hàng 3: Cụ nội ngoại, bác chú cậu cô dì ruột, cháu ruột, chắt ruột.\n4. Thừa kế thế vị (Điều 652): Con của người để lại di sản chết trước/cùng thời điểm thì cháu thế vị; cháu chết thì chắt thế vị.\n\nCăn cứ pháp lý: Bộ luật Dân sự 2015 (Điều 105, 158, 179, 189, 192, 612, 644, 651, 652)",
+      "legal_basis": [
+        "tài sản điều 105",
+        "quyền sở hữu",
+        "chiếm hữu",
+        "sử dụng",
+        "định đoạt",
+        "thừa kế",
+        "di sản điều 612",
+        "điều 644"
+      ]
+    },
+    {
+      "unit_code": "TH_CH06_SEC01_LEGAL_LIABILITY",
+      "chapter_number": 6,
+      "chapter_title": "Chương 6: Trách nhiệm Pháp lý và Pháp chế Xã hội Chủ nghĩa",
+      "section_title": "Khái niệm và Bốn Loại Trách nhiệm Pháp lý",
+      "unit_type": "theory",
+      "content": "Trách nhiệm pháp lý là hậu quả pháp lý bất lợi mà chủ thể vi phạm pháp luật phải gánh chịu trước Nhà nước thông qua việc áp dụng các biện pháp cưỡng chế nhà nước được quy định trong phần chế tài của các quy phạm pháp luật.\nBốn loại Trách nhiệm pháp lý cơ bản:\n1. Trách nhiệm hình sự:\n- Là loại trách nhiệm nghiêm khắc nhất, chỉ áp dụng đối với chủ thể thực hiện hành vi phạm tội được quy định trong Bộ luật Hình sự.\n- Thẩm quyền: DUY NHẤT Tòa án có quyền tuyên trách nhiệm hình sự thông qua bản án hình sự có hiệu lực pháp luật.\n- Các hình phạt: Tù có thời hạn, tù chung thân, tử hình, cải tạo không giam giữ, phạt tiền là hình phạt chính.\n2. Trách nhiệm hành chính:\n- Áp dụng đối với các cá nhân, tổ chức có hành vi vi phạm hành chính (vi phạm quy tắc quản lý nhà nước nhưng chưa đến mức truy cứu TNHS).\n- Thẩm quyền: Các cơ quan quản lý nhà nước, người có thẩm quyền xử phạt (CSGT, Thanh tra, Chủ tịch UBND, Hải quan).\n- Chế tài: Cảnh cáo, phạt tiền, tước quyền sử dụng giấy phép, tịch thu tang vật phương tiện vi phạm.\n3. Trách nhiệm dân sự:\n- Mang tính tài sản và tính khôi phục, áp dụng đối với chủ thể có hành vi vi phạm pháp luật dân sự (vi phạm hợp đồng, xâm phạm quyền sở hữu, xâm phạm tính mạng sức khỏe ngoài hợp đồng).\n- Chế tài: Buộc chấm dứt hành vi vi phạm, bồi thường thiệt hại, phạt vi phạm hợp đồng, xin lỗi và cải chính công khai.\n4. Trách nhiệm kỷ luật:\n- Áp dụng đối với cán bộ, công chức, viên chức, người lao động, học sinh sinh viên có hành vi vi phạm kỷ luật nội bộ, nội quy, quy chế của cơ quan, trường học, doanh nghiệp.\n- Thẩm quyền: Thủ trưởng cơ quan, người sử dụng lao động, Ban giám hiệu nhà trường.\n- Chế tài: Khiển trách, cảnh cáo, hạ bậc lương, cách chức, sa thải, buộc thôi việc/buộc thôi học.\n\nĐiểm cốt lõi:\n- 4 loại trách nhiệm pháp lý: Hình sự (nghiêm khắc nhất, Tòa án tuyên) - Hành chính (cơ quan công quyền xử phạt) - Dân sự (mang tính tài sản, bồi thường) - Kỷ luật (nội bộ cơ quan, tổ chức).\n\nLưu ý sai lầm thường gặp:\nCạm bẫy đề thi: Nhận định 'Phạt tiền luôn là chế tài hành chính' -> SAI (phạt tiền có thể là hình phạt trong hình sự hoặc phạt vi phạm trong dân sự).\nNhận định 'Công an có quyền tuyên trách nhiệm hình sự' -> SAI (chỉ có Tòa án mới có quyền tuyên TNHS).",
+      "legal_basis": [
+        "trách nhiệm pháp lý",
+        "4 loại trách nhiệm pháp lý",
+        "trách nhiệm hình sự",
+        "trách nhiệm hành chính",
+        "trách nhiệm dân sự",
+        "trách nhiệm kỷ luật",
+        "cưỡng chế nhà nước",
+        "thẩm quyền"
+      ]
+    },
+    {
+      "unit_code": "TH_CH06_SEC02_EXCLUSIONS",
+      "chapter_number": 6,
+      "chapter_title": "Chương 6: Trách nhiệm Pháp lý và Pháp chế Xã hội Chủ nghĩa",
+      "section_title": "Các Trường hợp Loại trừ Trách nhiệm Pháp lý",
+      "unit_type": "theory",
+      "content": "Trong một số trường hợp đặc biệt, hành vi của một người tuy gây ra thiệt hại cho xã hội nhưng do hoàn cảnh khách quan hoặc quy định đặc thù của pháp luật nên KHÔNG BỊ COI LÀ VI PHẠM PHÁP LUẬT và được LOẠI TRỪ TRÁCH NHIỆM PHÁP LÝ:\n1. Phòng vệ chính đáng (Điều 22 Bộ luật Hình sự 2015):\n- Hành vi của người vì bảo vệ quyền hoặc lợi ích chính đáng của mình, của người khác hoặc lợi ích của Nhà nước, của cơ quan, tổ chức mà chống trả lại một cách cần thiết người đang có hành vi xâm phạm các lợi ích nói trên.\n- Phòng vệ chính đáng không phải là tội phạm. Nếu vượt quá giới hạn phòng vệ chính đáng thì phải chịu trách nhiệm hình sự nhưng được giảm nhẹ.\n2. Tình thế cấp thiết (Điều 23 Bộ luật Hình sự 2015):\n- Hành vi của người vì muốn tránh gây thiệt hại cho quyền, lợi ích hợp pháp của mình hoặc người khác mà không còn cách nào khác phải gây một thiệt hại nhỏ hơn thiệt hại cần ngăn ngừa. Hành động trong tình thế cấp thiết không phải là tội phạm.\n3. Sự kiện bất ngờ (Điều 20 Bộ luật Hình sự 2015):\n- Người thực hiện hành vi gây hậu quả nguy hại cho xã hội trong trường hợp không thể thấy trước hoặc không buộc phải thấy trước hậu quả của hành vi đó thì không phải chịu trách nhiệm hình sự (hoàn toàn không có lỗi).\n4. Người không có năng lực trách nhiệm hình sự (Điều 21 BLHS 2015):\n- Người thực hiện hành vi nguy hiểm trong khi đang mắc bệnh tâm thần hoặc bệnh khác làm mất khả năng nhận thức hoặc điều khiển hành vi.\n5. Người chưa đủ độ tuổi luật định (Điều 12 BLHS 2015):\n- Người dưới 14 tuổi hoàn toàn không phải chịu trách nhiệm hình sự về mọi hành vi; người từ 14 đến dưới 16 tuổi chỉ chịu TNHS về một số tội phạm rất nghiêm trọng hoặc đặc biệt nghiêm trọng luật định.\n\nĐiểm cốt lõi:\n- Các căn cứ loại trừ TNPL: Phòng vệ chính đáng, Tình thế cấp thiết, Sự kiện bất ngờ, Mất năng lực nhận thức (tâm thần), Chưa đủ tuổi luật định.\n- Vượt quá giới hạn phòng vệ chính đáng vẫn phải chịu TNHS (được xem xét tình tiết giảm nhẹ).\n\nLưu ý sai lầm thường gặp:\nCạm bẫy đề thi: Nhận định 'Vượt quá giới hạn phòng vệ chính đáng không phải chịu trách nhiệm hình sự' -> SAI (vượt quá giới hạn vẫn phải chịu TNHS).\nNhận định 'Gây thiệt hại trong tình thế cấp thiết lớn hơn thiệt hại cần ngăn ngừa vẫn được miễn trừ' -> SAI.",
+      "legal_basis": [
+        "loại trừ trách nhiệm pháp lý",
+        "phòng vệ chính đáng",
+        "tình thế cấp thiết",
+        "sự kiện bất ngờ",
+        "không có năng lực trách nhiệm hình sự",
+        "mắc bệnh tâm thần",
+        "trẻ em dưới tuổi"
+      ]
+    },
+    {
+      "unit_code": "TH_CH06_SEC03_SOCIALIST_LEGALITY",
+      "chapter_number": 6,
+      "chapter_title": "Chương 6: Trách nhiệm Pháp lý và Pháp chế Xã hội Chủ nghĩa",
+      "section_title": "Pháp chế Xã hội Chủ nghĩa và Nguyên tắc Tối cao của Hiến pháp, Pháp luật",
+      "unit_type": "theory",
+      "content": "Pháp chế Xã hội chủ nghĩa là một chế độ chính trị - pháp lý đặc biệt của xã hội, trong đó mọi cơ quan nhà nước, tổ chức kinh tế, tổ chức xã hội, đơn vị vũ trang nhân dân và mọi công dân đều phải triệt để tôn trọng và nghiêm chỉnh, bình đẳng chấp hành Hiến pháp và pháp luật.\nBốn yêu cầu cơ bản của Pháp chế XHCN:\n1. Tôn trọng tính tối cao của Hiến pháp và Luật: Hiến pháp là đạo luật cơ bản có hiệu lực pháp lý cao nhất; mọi văn bản quy phạm pháp luật khác đều phải phù hợp với Hiến pháp. Mọi hành vi vi phạm pháp luật đều phải bị xử lý nghiêm minh, không có vùng cấm, không có ngoại lệ.\n2. Bảo đảm tính thống nhất của pháp luật: Pháp luật phải được hiểu và thi hành thống nhất, đồng bộ trên phạm vi toàn bộ lãnh thổ quốc gia, chống tư tưởng cục bộ địa phương.\n3. Mối quan hệ giữa Pháp chế và Dân chủ XHCN: Dân chủ là tiền đề, điều kiện để xây dựng pháp chế; pháp chế là công cụ, phương tiện hữu hiệu để bảo vệ và hiện thực hóa dân chủ. Tách rời pháp chế và dân chủ sẽ dẫn đến độc đoán chuyên quyền hoặc vô chính phủ.\n4. Tăng cường công tác kiểm tra, giám sát, phòng chống tham nhũng, lãng phí và tiêu cực trong bộ máy nhà nước.\n\nĐiểm cốt lõi:\n- Pháp chế XHCN đòi hỏi thượng tôn Hiến pháp và pháp luật, không có vùng cấm.\n- Pháp chế và Dân chủ gắn bó hữu cơ làm tiền đề cho nhau.\n\nLưu ý sai lầm thường gặp:\nCạm bẫy đề thi: Nhận định 'Pháp chế xã hội chủ nghĩa chỉ là việc ban hành thật nhiều luật' -> SAI (pháp chế bao gồm cả ban hành, tổ chức thi hành và kiểm tra giám sát tuân thủ nghiêm minh).\nNhận định 'Có thể vi phạm pháp luật nếu vì mục đích dân chủ' -> SAI.",
+      "legal_basis": [
+        "pháp chế xã hội chủ nghĩa",
+        "thượng tôn pháp luật",
+        "tính tối cao của hiến pháp",
+        "bình đẳng trước pháp luật",
+        "tăng cường kiểm tra giám sát",
+        "phòng chống tham nhũng"
+      ]
+    },
+    {
+      "unit_code": "PR_TMU_PLDC_CH7_HINH_SU",
+      "chapter_number": 7,
+      "chapter_title": "Chương 7: Một số nội dung cơ bản của Luật Hình sự",
+      "section_title": "Tội phạm, Phân loại, Đồng phạm và Loại trừ TNHS (ĐH Thương Mại)",
+      "unit_type": "barem",
+      "content": "Tội phạm, Phân loại, Đồng phạm và Loại trừ TNHS (ĐH Thương Mại)\n\nTội phạm là hành vi nguy hiểm cho xã hội quy định trong BLHS. Phòng vệ chính đáng và tình thế cấp thiết là các trường hợp loại trừ tính chất phạm tội và trách nhiệm hình sự.",
+      "legal_basis": [
+        "GENERAL_THEORY"
+      ]
+    },
+    {
+      "unit_code": "TB_CH07_7.1",
+      "chapter_number": 7,
+      "chapter_title": "Chương 7: Một số nội dung cơ bản của Luật Hình sự",
+      "section_title": "Khái niệm, Đối tượng và Phương pháp điều chỉnh, Các nguyên tắc cơ bản và Nguồn của Luật Hình sự",
+      "unit_type": "textbook",
+      "content": "Khái niệm Luật Hình sự, đối tượng điều chỉnh giữa Nhà nước và người phạm tội, phương pháp mệnh lệnh - quyền uy nghiêm ngặt; 6 nguyên tắc cơ bản; các nguồn của Luật Hình sự (Hiến pháp 2013, BLHS 2015 sửa đổi 2017, Án lệ).\n\nI. KHÁI NIỆM, ĐỐI TƯỢNG VÀ PHƯƠNG PHÁP ĐIỀU CHỈNH CỦA LUẬT HÌNH SỰ:\n1. Khái niệm Luật Hình sự:\n- Luật Hình sự là một ngành luật độc lập trong hệ thống pháp luật Việt Nam, bao gồm hệ thống các quy phạm pháp luật do Nhà nước ban hành, xác định những hành vi nguy hiểm cho xã hội nào là tội phạm, đồng thời quy định các loại và biện pháp hình phạt, biện pháp tư pháp áp dụng đối với người hoặc pháp nhân thương mại thực hiện tội phạm đó.\n2. Đối tượng điều chỉnh của Luật Hình sự:\n- Là các quan hệ xã hội phát sinh giữa Nhà nước (thông qua cơ quan tiến hành tố tụng: Cơ quan điều tra, Viện kiểm sát, Tòa án) và người phạm tội (hoặc pháp nhân thương mại phạm tội) khi có hành vi phạm tội xảy ra trên thực tế.\n- Vị thế các bên trong quan hệ:\n+ Nhà nước có quyền và nghĩa vụ truy tố, xét xử, áp dụng hình phạt và các biện pháp cưỡng chế hình sự tương xứng đối với chủ thể phạm tội.\n+ Người/pháp nhân phạm tội có nghĩa vụ chấp hành sự cưỡng chế và hình phạt do Tòa án tuyên, đồng thời được pháp luật bảo đảm các quyền tố tụng chính đáng (quyền bào chữa, suy đoán vô tội).\n3. Phương pháp điều chỉnh của Luật Hình sự:\n- Sử dụng **phương pháp quyền uy - mệnh lệnh (phục tùng)** mang tính cưỡng chế nhà nước nghiêm ngặt và triệt để nhất. Nhà nước đơn phương quy định tội danh và mức hình phạt trong Bộ luật Hình sự, các chủ thể bắt buộc phải phục tùng mà không có sự bình đẳng, thỏa thuận như trong luật dân sự.\n\nII. CÁC NGUYÊN TẮC PHÁP LÝ CƠ BẢN CỦA LUẬT HÌNH SỰ VIỆT NAM (ĐIỀU 2 BLHS 2015):\n1. Nguyên tắc pháp chế XHCN: \"Không có tội phạm, không có hình phạt nếu luật không quy định\" (Nullum crimen, nulla poena sine lege). Chỉ hành vi nào được quy định trong Bộ luật Hình sự mới cấu thành tội phạm và chỉ được áp dụng các hình phạt do BLHS quy định.\n2. Nguyên tắc bình đẳng trước pháp luật: Mọi người phạm tội đều bình đẳng trước pháp luật hình sự, không phân biệt giới tính, dân tộc, tín ngưỡng, tôn giáo, thành phần, địa vị xã hội.\n3. Nguyên tắc nhân đạo XHCN: Khoan hồng đối với người tự thú, đầu thú, thành khẩn khai báo, ăn năn hối cải, lập công chuộc tội; không áp dụng tử hình đối với người dưới 18 tuổi, phụ nữ có thai/nuôi con nhỏ dưới 36 tháng, người từ đủ 75 tuổi trở lên khi phạm tội hoặc khi xét xử.\n4. Nguyên tắc có lỗi: Chỉ truy cứu trách nhiệm hình sự đối với người thực hiện hành vi nguy hiểm cho xã hội khi họ có lỗi (cố ý hoặc vô ý). Không truy cứu trách nhiệm hình sự khi có sự kiện bất ngờ.\n5. Nguyên tắc kết hợp giữa trừng trị nghiêm khắc và khoan hồng, giáo dục, cải tạo: Nghiêm trị kẻ chủ mưu, cầm đầu, tái phạm nguy hiểm; đồng thời lấy việc cảm hóa, giáo dục, hòan lương làm mục tiêu hàng đầu.\n6. Nguyên tắc phân hóa và cá thể hóa trách nhiệm hình sự: Tòa án căn cứ vào tính chất, mức độ nguy hiểm của hành vi, nhân thân người phạm tội, các tình tiết giảm nhẹ và tăng nặng để quyết định một hình phạt thích đáng đối với từng cá nhân cụ thể.\n\nIII. NGUỒN CỦA PHÁP LUẬT HÌNH SỰ Ở VIỆT NAM HIỆN NAY:\n1. Hiến pháp năm 2013: Là đạo luật gốc có giá trị pháp lý cao nhất, quy định các quyền con người bất khả xâm phạm và nguyên tắc tư pháp tối cao (nguyên tắc suy đoán vô tội tại Điều 31).\n2. Bộ luật Hình sự năm 2015 (sửa đổi, bổ sung năm 2017): Là nguồn **cơ bản, chủ yếu và trực tiếp duy nhất** quy định về tội phạm và hình phạt tại Việt Nam.\n3. Án lệ của Hội đồng Thẩm phán TAND Tối cao: Các bản án, quyết định hình sự có tính chuẩn mực được công bố để các Tòa án nghiên cứu, áp dụng thống nhất trong xét xử các vụ việc tương tự.\n4. Các Nghị quyết của Hội đồng Thẩm phán TAND Tối cao: Văn bản hướng dẫn áp dụng thống nhất các quy định của Bộ luật Hình sự trong thực tiễn xét xử.\n\nCăn cứ pháp lý: Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 2013 (Điều 14, 19, 31), Bộ luật Hình sự năm 2015 (sửa đổi, bổ sung năm 2017) Điều 1, 2, 3, 8, Giáo trình Pháp luật đại cương (ĐH Thương mại 2021, tr. 148 - 159)",
+      "legal_basis": [
+        "luật hình sự",
+        "khái niệm luật hình sự",
+        "đối tượng điều chỉnh luật hình sự",
+        "phương pháp điều chỉnh luật hình sự",
+        "nguyên tắc của luật hình sự",
+        "nguyên tắc pháp lý cơ bản của luật hình sự",
+        "nguyên tắc pháp chế",
+        "nguồn của luật hình sự"
+      ]
+    },
+    {
+      "unit_code": "TB_CH07_7.2",
+      "chapter_number": 7,
+      "chapter_title": "Chương 7: Một số nội dung cơ bản của Luật Hình sự",
+      "section_title": "Khái niệm tội phạm và Bốn yếu tố cấu thành tội phạm",
+      "unit_type": "textbook",
+      "content": "Khái niệm tội phạm theo Điều 8 BLHS 2015, phân loại 4 mức độ tội phạm và phân tích chi tiết 4 yếu tố cấu thành tội phạm trong luật hình sự.\n\nI. KHÁI NIỆM VÀ ĐẶC ĐIỂM CỦA TỘI PHẠM (ĐIỀU 8 BLHS 2015):\nTội phạm là hành vi nguy hiểm cho xã hội được quy định trong Bộ luật hình sự, do người có năng lực trách nhiệm hình sự hoặc pháp nhân thương mại thực hiện một cách có lỗi, cố ý hoặc vô ý, xâm phạm độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ Tổ quốc, xâm phạm chế độ chính trị, chế độ kinh tế, trật tự, an toàn xã hội, tính mạng, sức khỏe, danh dự, nhân phẩm của công dân.\n- Phân loại tội phạm (Điều 9 BLHS): Tội phạm ít nghiêm trọng (phạt tù đến 3 năm); Tội phạm nghiêm trọng (từ trên 3 năm đến 7 năm); Tội phạm rất nghiêm trọng (từ trên 7 năm đến 15 năm); Tội phạm đặc biệt nghiêm trọng (từ trên 15 năm đến 20 năm, tù chung thân hoặc tử hình).\n\nII. BỐN YẾU TỐ CẤU THÀNH TỘI PHẠM:\n1. Khách thể của tội phạm: Là quan hệ xã hội được luật hình sự bảo vệ và bị tội phạm xâm hại hoặc đe dọa xâm hại gây thiệt hại.\n2. Mặt khách quan của tội phạm: Gồm hành vi nguy hiểm cho xã hội (hành động phạm tội hoặc không hành động phạm tội), hậu quả nguy hại cho xã hội, mối quan hệ nhân quả giữa hành vi và hậu quả, cùng điều kiện thời gian, địa điểm, phương tiện phạm tội.\n3. Mặt chủ quan của tội phạm: Trạng thái tâm lý bên trong của chủ thể khi thực hiện hành vi phạm tội gồm:\n- Lỗi: Lỗi cố ý trực tiếp, Lỗi cố ý gián tiếp, Lỗi vô ý do quá tự tin, Lỗi vô ý do cẩu thả.\n- Động cơ và Mục đích phạm tội (dấu hiệu bắt buộc trong một số cấu thành tội phạm cụ thể).\n4. Chủ thể của tội phạm: Cá nhân có năng lực trách nhiệm hình sự và đạt độ tuổi luật định (từ đủ 16 tuổi chịu TNHS về mọi tội phạm; từ đủ 14 đến dưới 16 tuổi chịu TNHS về tội rất nghiêm trọng, đặc biệt nghiêm trọng do cố ý theo Điều 12 BLHS) hoặc pháp nhân thương mại phạm tội theo luật định.\n\nCăn cứ pháp lý: Bộ luật Hình sự năm 2015 (sửa đổi, bổ sung năm 2017) - Điều 8, Điều 9, Điều 10, Điều 11, Điều 12",
+      "legal_basis": [
+        "tội phạm",
+        "khái niệm tội phạm",
+        "cấu thành tội phạm",
+        "dấu hiệu tội phạm",
+        "mặt khách quan tội phạm",
+        "mặt chủ quan tội phạm",
+        "chủ thể tội phạm",
+        "khách thể tội phạm"
+      ]
+    },
+    {
+      "unit_code": "TB_CH07_7.2_7.3",
+      "chapter_number": 7,
+      "chapter_title": "Chương 7: Một số nội dung cơ bản của Luật Hình sự",
+      "section_title": "Tội phạm, Đồng phạm, Phòng vệ chính đáng, Tình thế cấp thiết và Hệ thống hình phạt",
+      "unit_type": "textbook",
+      "content": "Khái niệm tội phạm, 4 phân loại, đồng phạm (4 loại người), so sánh phòng vệ chính đáng vs tình thế cấp thiết, hệ thống 7 hình phạt chính & 7 hình phạt bổ sung.\n\nI. TỘI PHẠM VÀ ĐỒNG PHẠM (BLHS 2015):\n- Tội phạm (Điều 8): Hành vi nguy hiểm cao độ cho xã hội, trái pháp luật hình sự, có lỗi và phải chịu trách nhiệm hình sự. Phân thành 4 loại (Điều 9): Ít nghiêm trọng (đến 3 năm tù), Nghiêm trọng (3-7 năm), Rất nghiêm trọng (7-15 năm), Đặc biệt nghiêm trọng (15-20 năm, tù chung thân, tử hình).\n- Đồng phạm (Điều 17): Hai người trở lên cùng cố ý thực hiện tội phạm. Gồm 4 vai trò: Người thực hành (trực tiếp), Người tổ chức (chủ mưu, cầm đầu), Người xúi giục (kích động), Người giúp sức (tạo điều kiện vật chất/tinh thần).\n\nII. PHÂN BIỆT PHÒNG VỆ CHÍNH ĐÁNG VÀ TÌNH THẾ CẤP THIẾT:\n1. Phòng vệ chính đáng (Điều 22):\n- Nguồn gốc nguy hiểm: Do hành vi tấn công trái pháp luật của con người.\n- Đối tượng tác động: Gây thiệt hại cho chính kẻ đang tấn công.\n- Yêu cầu thiệt hại: Chống trả một cách cần thiết (thiệt hại gây ra có thể lớn hơn hoặc bằng thiệt hại bị đe dọa). Không phải bồi thường dân sự.\n2. Tình thế cấp thiết (Điều 23):\n- Nguồn gốc nguy hiểm: Do thiên tai, súc vật, sự cố máy móc hoặc con người gây ra.\n- Đối tượng tác động: Gây thiệt hại cho quyền, lợi ích hợp pháp của người thứ ba vô tội.\n- Yêu cầu thiệt hại: Thiệt hại gây ra bắt buộc phải NHỎ HƠN thiệt hại cần ngăn ngừa. Phải bồi thường thiệt hại dân sự theo Điều 595 BLDS 2015.\n\nIII. HỆ THỐNG HÌNH PHẠT ĐỐI VỚI CÁ NHÂN (ĐIỀU 32 BLHS 2015):\n- 7 Hình phạt chính: Cảnh cáo, Phạt tiền, Cải tạo không giam giữ, Trục xuất, Tù có thời hạn, Tù chung thân, Tử hình (Điều 40: không áp dụng tử hình đối với người dưới 18 tuổi, phụ nữ có thai/nuôi con nhỏ dưới 36 tháng, người đủ 75 tuổi trở lên).\n- 7 Hình phạt bổ sung: Cấm đảm nhiệm chức vụ, Cấm cư trú, Quản chế, Tước quyền công dân, Tịch thu tài sản, Phạt tiền, Trục xuất.\n\nCăn cứ pháp lý: Bộ luật Hình sự năm 2015 (sửa đổi 2017) Điều 8, 9, 12, 17, 22, 23, 30, 32, 40",
+      "legal_basis": [
+        "tội phạm điều 8",
+        "phân loại tội phạm điều 9",
+        "đồng phạm điều 17",
+        "phòng vệ chính đáng điều 22",
+        "tình thế cấp thiết điều 23",
+        "hệ thống hình phạt điều 32",
+        "tử hình điều 40"
+      ]
+    },
+    {
+      "unit_code": "PR_TMU_PLDC_CH8_HANH_CHINH",
+      "chapter_number": 8,
+      "chapter_title": "Chương 8: Một số nội dung cơ bản của Luật Hành chính",
+      "section_title": "Quản lý hành chính nhà nước và Xử phạt VPHC (ĐH Thương Mại)",
+      "unit_type": "barem",
+      "content": "Quản lý hành chính nhà nước và Xử phạt VPHC (ĐH Thương Mại)\n\nLuật Hành chính điều chỉnh các quan hệ chấp hành và điều hành của nhà nước bằng phương pháp mệnh lệnh đơn phương. Xử phạt VPHC nhằm bảo đảm trật tự quản lý hành chính.",
+      "legal_basis": [
+        "GENERAL_THEORY"
+      ]
+    },
+    {
+      "unit_code": "TB_CH08_8.1_8.3",
+      "chapter_number": 8,
+      "chapter_title": "Chương 8: Một số nội dung cơ bản của Luật Hành chính",
+      "section_title": "Quản lý hành chính nhà nước, Vi phạm hành chính và Xử phạt VPHC",
+      "unit_type": "textbook",
+      "content": "Quản lý hành chính nhà nước, phương pháp mệnh lệnh đơn phương; định nghĩa vi phạm hành chính, các hình thức xử phạt và biện pháp ngăn chặn Điều 119 Luật XLVPHC 2012.\n\nI. ĐẶC TRƯNG CỦA LUẬT HÀNH CHÍNH:\n1. Đối tượng điều chỉnh: Các quan hệ xã hội phát sinh trong hoạt động chấp hành và điều hành của các cơ quan quản lý nhà nước (quan hệ dọc giữa cấp trên - cấp dưới; quan hệ ngang giữa các cơ quan cùng cấp; quan hệ giữa cơ quan nhà nước với cá nhân, tổ chức).\n2. Phương pháp điều chỉnh: Phương pháp mệnh lệnh đơn phương (Quyền uy - phục tùng). Cơ quan nhà nước nhân danh quyền lực công ra quyết định bắt buộc đối tượng quản lý phải phục tùng.\n\nII. VI PHẠM HÀNH CHÍNH VÀ XỬ PHẠT (LUẬT XLVPHC 2012):\n1. Định nghĩa (Khoản 1 Điều 2): Là hành vi có lỗi do cá nhân, tổ chức thực hiện, vi phạm quy định của pháp luật về quản lý nhà nước mà không phải là tội phạm và theo quy định của pháp luật phải bị xử phạt vi phạm hành chính.\n2. Các hình thức xử phạt (Điều 21):\n- Cảnh cáo; Phạt tiền;\n- Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn;\n- Tịch thu tang vật, phương tiện vi phạm hành chính; Trục xuất.\n3. Các biện pháp ngăn chặn và bảo đảm xử phạt (Điều 119):\n- Tạm giữ người theo thủ tục hành chính, áp giải người vi phạm;\n- Tạm giữ tang vật, phương tiện; Khám người, khám phương tiện, nơi cất giấu tang vật.\n\nCăn cứ pháp lý: Luật Xử lý vi phạm hành chính năm 2012 (sửa đổi 2020) Điều 2, 21, 119",
+      "legal_basis": [
+        "luật hành chính",
+        "quản lý hành chính",
+        "phương pháp quyền uy",
+        "quan hệ hành chính dọc ngang",
+        "vi phạm hành chính",
+        "xử phạt vphc",
+        "biện pháp ngăn chặn điều 119"
+      ]
+    },
+    {
+      "unit_code": "PR_TMU_PLDC_CH9_THAM_NHUNG",
+      "chapter_number": 9,
+      "chapter_title": "Chương 9: Pháp luật về Phòng, chống tham nhũng",
+      "section_title": "Dấu hiệu tham nhũng và Các biện pháp phòng ngừa (ĐH Thương Mại)",
+      "unit_type": "barem",
+      "content": "Dấu hiệu tham nhũng và Các biện pháp phòng ngừa (ĐH Thương Mại)\n\nTham nhũng là hành vi của người có chức vụ quyền hạn lợi dụng chức vụ quyền hạn vì vụ lợi. Phòng ngừa là giải pháp căn cơ qua công khai minh bạch, kê khai tài sản và cải cách hành chính.",
+      "legal_basis": [
+        "GENERAL_THEORY"
+      ]
+    },
+    {
+      "unit_code": "TB_CH09_9.1_9.2",
+      "chapter_number": 9,
+      "chapter_title": "Chương 9: Một số nội dung cơ bản của pháp luật về Phòng, chống tham nhũng",
+      "section_title": "Khái niệm, Dấu hiệu tham nhũng, 12 Hành vi tham nhũng và Các biện pháp phòng ngừa",
+      "unit_type": "textbook",
+      "content": "Khái niệm tham nhũng 3 dấu hiệu (chủ thể, hành vi, mục đích), 12 hành vi tham nhũng luật định và 6 biện pháp phòng ngừa tham nhũng căn cơ.\n\nI. KHÁI NIỆM VÀ 3 DẤU HIỆU CƠ BẢN CỦA THAM NHŨNG:\n- Khái niệm: Tham nhũng là hành vi của người có chức vụ, quyền hạn đã lợi dụng chức vụ, quyền hạn đó vì vụ lợi.\n- Ba dấu hiệu pháp lý bắt buộc:\n1. Chủ thể: Phải là người có chức vụ, quyền hạn (do bổ nhiệm, bầu cử, hợp đồng hoặc giao nhiệm vụ công vụ theo Điều 352 BLHS).\n2. Hành vi: Lợi dụng chức vụ, quyền hạn được giao làm phương tiện để thực hiện hành vi trái pháp luật.\n3. Mục đích: Bắt buộc phải có động cơ VỤ LỢI (vụ lợi vật chất như tiền, tài sản hoặc vụ lợi phi vật chất như danh tiếng, địa vị).\n\nII. CÁC HÀNH VI THAM NHŨNG ĐIỂN HÌNH:\nTham ô tài sản; Nhận hối lộ; Lạm dụng chức vụ quyền hạn chiếm đoạt tài sản; Lạm quyền trong khi thi hành công vụ; Lợi dụng chức vụ quyền hạn gây ảnh hưởng với người khác để trục lợi; Giả mạo trong công tác; Nhũng nhiễu vì vụ lợi; Không thực hiện công vụ vì vụ lợi\n\nIII. CÁC BIỆN PHÁP PHÒNG NGỪA THAM NHŨNG CĂN CƠ:\n1. Công khai, minh bạch trong hoạt động của cơ quan, tổ chức, đơn vị (mua sắm công, tài chính, dự án, đất đai).\n2. Xây dựng và thực hiện nghiêm ngặt các chế độ, định mức, tiêu chuẩn.\n3. Quy tắc ứng xử, đạo đức nghề nghiệp và chuyển đổi vị trí công tác định kỳ đối với cán bộ, công chức làm ở vị trí nhạy cảm.\n4. Minh bạch tài sản, thu nhập: Kê khai tài sản hàng năm của bản thân, vợ/chồng, con chưa thành niên và giải trình nguồn gốc tài sản tăng thêm.\n5. Đề cao trách nhiệm và xử lý nghiêm trách nhiệm của người đứng đầu khi để xảy ra tham nhũng trong cơ quan.\n6. Cải cách hành chính, đổi mới công nghệ quản lý và thanh toán không dùng tiền mặt qua hệ thống ngân hàng.\n\nCăn cứ pháp lý: Luật Phòng, chống tham nhũng năm 2018 (và các quy định sửa đổi), Bộ luật Hình sự 2015 (Điều 352-366)",
+      "legal_basis": [
+        "phòng chống tham nhũng",
+        "tham nhũng là gì",
+        "3 dấu hiệu tham nhũng",
+        "12 hành vi tham nhũng",
+        "biện pháp phòng ngừa tham nhũng",
+        "kê khai tài sản",
+        "minh bạch"
+      ]
+    }
+  ]
+}
