@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+  --bg-canvas: #fafaf9;
+  --bg-rail: #f5f5f4;
+  --bg-surface: #ffffff;
+  --bg-subtle: #efefed;
+  --border-hairline: #e7e5e4;
+  --border-strong: #d6d3d1;
+  --text-primary: #18181b;
+  --text-secondary: #52525b;
+  --text-muted: #4b5563;
+  --accent-primary: #1d4ed8;
+  --accent-hover: #1e40af;
+  --accent-contrast: #ffffff;
+  --accent-subtle: #eff6ff;
+  --accent-border: #bfdbfe;
+  --status-success: #047857;
+  --status-success-bg: #ecfdf5;
+  --status-success-border: #a7f3d0;
+  --status-warning: #b45309;
+  --status-warning-bg: #fffbeb;
+  --status-warning-border: #fde68a;
+  --status-danger: #b91c1c;
+  --status-danger-contrast: #ffffff;
+  --status-danger-bg: #fef2f2;
+  --status-danger-border: #fecaca;
+  --overlay-backdrop: rgba(24, 24, 27, 0.48);
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: "Source Serif 4", Georgia, Cambria, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-canvas: #121214;
+  --bg-rail: #16161a;
+  --bg-surface: #1e1e24;
+  --bg-subtle: #26262e;
+  --border-hairline: #2e2e38;
+  --border-strong: #3f3f4e;
+  --text-primary: #f4f4f6;
+  --text-secondary: #e2e8f0;
+  --text-muted: #94a3b8;
+  --accent-primary: #38bdf8;
+  --accent-hover: #7dd3fc;
+  --accent-contrast: #121214;
+  --accent-subtle: #17253b;
+  --accent-border: #1e3a5f;
+  --status-success: #34d399;
+  --status-success-bg: #132a24;
+  --status-success-border: #1b4338;
+  --status-warning: #fbbf24;
+  --status-warning-bg: #2a2212;
+  --status-warning-border: #4b3b18;
+  --status-danger: #f87171;
+  --status-danger-contrast: #121214;
+  --status-danger-bg: #2d191d;
+  --status-danger-border: #52252c;
+  --overlay-backdrop: rgba(9, 9, 11, 0.72);
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    font-size: 16px;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    overflow-x: hidden;
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--text-muted);
+    opacity: 1;
+  }
+}
+
+.legal-prose {
+  font-family: var(--font-serif);
+  line-height: 1.72;
+  max-width: 74ch;
+  overflow-wrap: anywhere;
+}
+
+.tabular-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.overlay-backdrop {
+  background-color: var(--overlay-backdrop);
+}
