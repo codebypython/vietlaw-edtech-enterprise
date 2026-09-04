@@ -1,0 +1,4809 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "VietLaw EdTech Enterprise API",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/v1/auth/register": {
+      "post": {
+        "tags": [
+          "Authentication"
+        ],
+        "summary": "Register",
+        "operationId": "register_api_v1_auth_register_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegisterRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TokenPairResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/auth/login": {
+      "post": {
+        "tags": [
+          "Authentication"
+        ],
+        "summary": "Login",
+        "operationId": "login_api_v1_auth_login_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TokenPairResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/auth/refresh": {
+      "post": {
+        "tags": [
+          "Authentication"
+        ],
+        "summary": "Refresh Tokens",
+        "operationId": "refresh_tokens_api_v1_auth_refresh_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RefreshRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TokenPairResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/auth/logout": {
+      "post": {
+        "tags": [
+          "Authentication"
+        ],
+        "summary": "Logout",
+        "operationId": "logout_api_v1_auth_logout_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LogoutRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/users/me": {
+      "get": {
+        "tags": [
+          "Users"
+        ],
+        "summary": "Get My Profile",
+        "operationId": "get_my_profile_api_v1_users_me_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserResponse"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/admin/users": {
+      "post": {
+        "tags": [
+          "Admin Users"
+        ],
+        "summary": "Admin Create User",
+        "operationId": "admin_create_user_api_v1_admin_users_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AdminCreateUserRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/corpus/documents": {
+      "get": {
+        "tags": [
+          "Legal Corpus"
+        ],
+        "summary": "List Documents",
+        "operationId": "list_documents_api_v1_corpus_documents_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/LegalDocumentSummary"
+                  },
+                  "type": "array",
+                  "title": "Response List Documents Api V1 Corpus Documents Get"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/corpus/articles": {
+      "get": {
+        "tags": [
+          "Legal Corpus"
+        ],
+        "summary": "List Articles",
+        "operationId": "list_articles_api_v1_corpus_articles_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "law_code",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 32
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Law Code"
+            }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "$ref": "#/components/schemas/DocumentStatus"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Status"
+            }
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 200
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Q"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "default": 20,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "default": 0,
+              "title": "Offset"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ArticleListResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/corpus/lookup": {
+      "get": {
+        "tags": [
+          "Legal Corpus"
+        ],
+        "summary": "Lookup Article",
+        "operationId": "lookup_article_api_v1_corpus_lookup_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "law_code",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 2,
+              "maxLength": 32,
+              "title": "Law Code"
+            }
+          },
+          {
+            "name": "article_number",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "maximum": 2000,
+              "minimum": 1,
+              "title": "Article Number"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LegalArticleDetailResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/corpus/search": {
+      "post": {
+        "tags": [
+          "Legal Corpus"
+        ],
+        "summary": "Search Corpus",
+        "operationId": "search_corpus_api_v1_corpus_search_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CorpusSearchRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CorpusSearchResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/admin/corpus/documents": {
+      "post": {
+        "tags": [
+          "Admin Corpus"
+        ],
+        "summary": "Ingest Document",
+        "operationId": "ingest_document_api_v1_admin_corpus_documents_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DocumentIngestRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DocumentIngestResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/admin/corpus/documents/{code}/supersede": {
+      "patch": {
+        "tags": [
+          "Admin Corpus"
+        ],
+        "summary": "Supersede Document",
+        "operationId": "supersede_document_api_v1_admin_corpus_documents__code__supersede_patch",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "code",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Code"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SupersedeDocumentRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LegalDocumentSummary"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/curriculum/chapters": {
+      "get": {
+        "tags": [
+          "Curriculum"
+        ],
+        "summary": "List Chapters",
+        "operationId": "list_chapters_api_v1_curriculum_chapters_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CurriculumChaptersResponse"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/curriculum/search": {
+      "post": {
+        "tags": [
+          "Curriculum"
+        ],
+        "summary": "Search Curriculum",
+        "operationId": "search_curriculum_api_v1_curriculum_search_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CurriculumSearchRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CurriculumSearchResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/admin/llm/status": {
+      "get": {
+        "tags": [
+          "Admin LLM"
+        ],
+        "summary": "Get Llm Status",
+        "operationId": "get_llm_status_api_v1_admin_llm_status_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LLMStatusResponse"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/admin/telemetry/status": {
+      "get": {
+        "tags": [
+          "Admin Telemetry"
+        ],
+        "summary": "Get Telemetry Status",
+        "operationId": "get_telemetry_status_api_v1_admin_telemetry_status_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TelemetryStatusResponse"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/verify/inheritance": {
+      "post": {
+        "tags": [
+          "Symbolic Verification"
+        ],
+        "summary": "Verify Inheritance",
+        "operationId": "verify_inheritance_api_v1_verify_inheritance_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/VerifyInheritanceRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/VerifyInheritanceResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/verify/criminal-age": {
+      "post": {
+        "tags": [
+          "Symbolic Verification"
+        ],
+        "summary": "Verify Criminal Age",
+        "operationId": "verify_criminal_age_api_v1_verify_criminal_age_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/VerifyCriminalAgeRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/VerifyCriminalAgeResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/verify/guardrail": {
+      "post": {
+        "tags": [
+          "Symbolic Verification"
+        ],
+        "summary": "Verify Guardrail",
+        "operationId": "verify_guardrail_api_v1_verify_guardrail_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/VerifyGuardrailRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GuardrailAuditResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/sessions": {
+      "get": {
+        "tags": [
+          "Study Sessions"
+        ],
+        "summary": "List Sessions",
+        "operationId": "list_sessions_api_v1_sessions_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 200
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Q"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "default": 20,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "default": 0,
+              "title": "Offset"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SessionListResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Study Sessions"
+        ],
+        "summary": "Create Session",
+        "operationId": "create_session_api_v1_sessions_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SessionCreateRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SessionSummary"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/sessions/{session_id}": {
+      "get": {
+        "tags": [
+          "Study Sessions"
+        ],
+        "summary": "Get Session Detail",
+        "operationId": "get_session_detail_api_v1_sessions__session_id__get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "session_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Session Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SessionDetailResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "patch": {
+        "tags": [
+          "Study Sessions"
+        ],
+        "summary": "Update Session",
+        "operationId": "update_session_api_v1_sessions__session_id__patch",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "session_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Session Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SessionUpdateRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SessionSummary"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Study Sessions"
+        ],
+        "summary": "Delete Session",
+        "operationId": "delete_session_api_v1_sessions__session_id__delete",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "session_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Session Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/sessions/{session_id}/messages/{turn_index}/regenerate": {
+      "put": {
+        "tags": [
+          "Study Sessions"
+        ],
+        "summary": "Regenerate Message In Place",
+        "operationId": "regenerate_message_in_place_api_v1_sessions__session_id__messages__turn_index__regenerate_put",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "session_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Session Id"
+            }
+          },
+          {
+            "name": "turn_index",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Turn Index"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegenerateRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StudyChatResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/study/chat": {
+      "post": {
+        "tags": [
+          "Study Workspace"
+        ],
+        "summary": "Study Chat",
+        "operationId": "study_chat_api_v1_study_chat_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/StudyChatRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StudyChatResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/study/grade": {
+      "post": {
+        "tags": [
+          "Study Workspace"
+        ],
+        "summary": "Study Grade",
+        "operationId": "study_grade_api_v1_study_grade_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/StudyGradeRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StudyGradeResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/study/extract-document": {
+      "post": {
+        "tags": [
+          "Study Workspace"
+        ],
+        "summary": "Extract Document Endpoint",
+        "operationId": "extract_document_endpoint_api_v1_study_extract_document_post",
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_extract_document_endpoint_api_v1_study_extract_document_post"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DocumentExtractResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v1/health/live": {
+      "get": {
+        "tags": [
+          "Health"
+        ],
+        "summary": "Health Live",
+        "operationId": "health_live_api_v1_health_live_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": {
+                    "type": "string"
+                  },
+                  "type": "object",
+                  "title": "Response Health Live Api V1 Health Live Get"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/health/ready": {
+      "get": {
+        "tags": [
+          "Health"
+        ],
+        "summary": "Health Ready",
+        "operationId": "health_ready_api_v1_health_ready_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AdminCreateUserRequest": {
+        "properties": {
+          "email": {
+            "type": "string",
+            "format": "email",
+            "title": "Email"
+          },
+          "password": {
+            "type": "string",
+            "maxLength": 128,
+            "minLength": 8,
+            "pattern": "\\S",
+            "title": "Password"
+          },
+          "full_name": {
+            "type": "string",
+            "maxLength": 150,
+            "minLength": 2,
+            "pattern": "\\S",
+            "title": "Full Name"
+          },
+          "role": {
+            "$ref": "#/components/schemas/UserRole"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "email",
+          "password",
+          "full_name",
+          "role"
+        ],
+        "title": "AdminCreateUserRequest",
+        "description": "Admin-only user provisioning DTO supporting LECTURER and ADMIN roles."
+      },
+      "ArticleIngestInput": {
+        "properties": {
+          "article_number": {
+            "type": "integer",
+            "maximum": 2000.0,
+            "minimum": 1.0,
+            "title": "Article Number"
+          },
+          "title": {
+            "type": "string",
+            "maxLength": 350,
+            "minLength": 2,
+            "pattern": "\\S",
+            "title": "Title"
+          },
+          "chapter_title": {
+            "type": "string",
+            "maxLength": 300,
+            "title": "Chapter Title",
+            "default": ""
+          },
+          "full_text": {
+            "type": "string",
+            "maxLength": 50000,
+            "minLength": 5,
+            "pattern": "\\S",
+            "title": "Full Text"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "article_number",
+          "title",
+          "full_text"
+        ],
+        "title": "ArticleIngestInput"
+      },
+      "ArticleListResponse": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/LegalArticleSummary"
+            },
+            "type": "array",
+            "title": "Items"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "limit": {
+            "type": "integer",
+            "title": "Limit"
+          },
+          "offset": {
+            "type": "integer",
+            "title": "Offset"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items",
+          "total",
+          "limit",
+          "offset"
+        ],
+        "title": "ArticleListResponse"
+      },
+      "AuditedCitation": {
+        "properties": {
+          "raw_mention": {
+            "type": "string",
+            "title": "Raw Mention"
+          },
+          "law_code": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Law Code"
+          },
+          "article_number": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Article Number"
+          },
+          "clause_number": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Clause Number"
+          },
+          "point_letter": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Point Letter"
+          },
+          "clause_path": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Clause Path"
+          },
+          "status": {
+            "$ref": "#/components/schemas/CitationVerificationStatus"
+          },
+          "superseded_by_code": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Superseded By Code"
+          },
+          "temporal_warning": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/TemporalWarning"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "detail": {
+            "type": "string",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "required": [
+          "raw_mention",
+          "status",
+          "detail"
+        ],
+        "title": "AuditedCitation",
+        "description": "Structured citation verification entry consumed by SSE and Wave 3 Frontend."
+      },
+      "Body_extract_document_endpoint_api_v1_study_extract_document_post": {
+        "properties": {
+          "file": {
+            "type": "string",
+            "format": "binary",
+            "title": "File"
+          }
+        },
+        "type": "object",
+        "required": [
+          "file"
+        ],
+        "title": "Body_extract_document_endpoint_api_v1_study_extract_document_post"
+      },
+      "CitationVerificationStatus": {
+        "type": "string",
+        "enum": [
+          "VERIFIED_ACTIVE",
+          "WARN_SUPERSEDED",
+          "UNVERIFIED_CLAUSE",
+          "UNVERIFIED_ARTICLE",
+          "EXTERNAL_STATUTE"
+        ],
+        "title": "CitationVerificationStatus",
+        "description": "Canonical verification classification for each extracted statutory citation."
+      },
+      "ClauseItem": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "clause_number": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Clause Number"
+          },
+          "point_letter": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Point Letter"
+          },
+          "clause_path": {
+            "type": "string",
+            "title": "Clause Path"
+          },
+          "content": {
+            "type": "string",
+            "title": "Content"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "clause_number",
+          "point_letter",
+          "clause_path",
+          "content"
+        ],
+        "title": "ClauseItem"
+      },
+      "CorpusSearchHit": {
+        "properties": {
+          "hit_level": {
+            "type": "string",
+            "title": "Hit Level"
+          },
+          "law_code": {
+            "type": "string",
+            "title": "Law Code"
+          },
+          "law_title": {
+            "type": "string",
+            "title": "Law Title"
+          },
+          "article_number": {
+            "type": "integer",
+            "title": "Article Number"
+          },
+          "article_code": {
+            "type": "string",
+            "title": "Article Code"
+          },
+          "clause_path": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Clause Path"
+          },
+          "clause_number": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Clause Number"
+          },
+          "point_letter": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Point Letter"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "snippet": {
+            "type": "string",
+            "title": "Snippet"
+          },
+          "status": {
+            "$ref": "#/components/schemas/DocumentStatus"
+          },
+          "effective_from": {
+            "type": "string",
+            "format": "date",
+            "title": "Effective From"
+          },
+          "effective_to": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Effective To"
+          },
+          "superseded_by_code": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Superseded By Code"
+          },
+          "temporal_warning": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/TemporalWarning"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "fts_score": {
+            "type": "number",
+            "title": "Fts Score"
+          },
+          "vector_score": {
+            "type": "number",
+            "title": "Vector Score"
+          },
+          "rrf_score": {
+            "type": "number",
+            "title": "Rrf Score"
+          },
+          "match_sources": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Match Sources"
+          }
+        },
+        "type": "object",
+        "required": [
+          "hit_level",
+          "law_code",
+          "law_title",
+          "article_number",
+          "article_code",
+          "clause_path",
+          "clause_number",
+          "point_letter",
+          "title",
+          "snippet",
+          "status",
+          "effective_from",
+          "effective_to",
+          "superseded_by_code",
+          "fts_score",
+          "vector_score",
+          "rrf_score",
+          "match_sources"
+        ],
+        "title": "CorpusSearchHit"
+      },
+      "CorpusSearchRequest": {
+        "properties": {
+          "query": {
+            "type": "string",
+            "maxLength": 2000,
+            "minLength": 2,
+            "pattern": "\\S",
+            "title": "Query"
+          },
+          "top_k": {
+            "type": "integer",
+            "maximum": 25.0,
+            "minimum": 1.0,
+            "title": "Top K",
+            "default": 6
+          },
+          "law_code": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 32
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Law Code"
+          },
+          "include_superseded": {
+            "type": "boolean",
+            "title": "Include Superseded",
+            "default": false
+          },
+          "as_of_date": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "As Of Date"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "query"
+        ],
+        "title": "CorpusSearchRequest"
+      },
+      "CorpusSearchResponse": {
+        "properties": {
+          "query": {
+            "type": "string",
+            "title": "Query"
+          },
+          "as_of_date": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "As Of Date"
+          },
+          "include_superseded": {
+            "type": "boolean",
+            "title": "Include Superseded"
+          },
+          "embedding_backend": {
+            "type": "string",
+            "title": "Embedding Backend"
+          },
+          "total_found": {
+            "type": "integer",
+            "title": "Total Found"
+          },
+          "hits": {
+            "items": {
+              "$ref": "#/components/schemas/CorpusSearchHit"
+            },
+            "type": "array",
+            "title": "Hits"
+          }
+        },
+        "type": "object",
+        "required": [
+          "query",
+          "as_of_date",
+          "include_superseded",
+          "embedding_backend",
+          "total_found",
+          "hits"
+        ],
+        "title": "CorpusSearchResponse"
+      },
+      "CrimeSeverity": {
+        "type": "string",
+        "enum": [
+          "LESS_SERIOUS",
+          "SERIOUS",
+          "VERY_SERIOUS",
+          "EXTREMELY_SERIOUS"
+        ],
+        "title": "CrimeSeverity",
+        "description": "Crime classification under Article 9 Penal Code 2015 (amended 2017)."
+      },
+      "CriminalAgeInput": {
+        "properties": {
+          "subject_name": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Subject Name",
+            "default": "Chủ thể"
+          },
+          "age_years": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 150.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Age Years"
+          },
+          "offense_date": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Offense Date"
+          },
+          "birth_year": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 2100.0,
+                "minimum": 1900.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Birth Year"
+          },
+          "birth_month": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 12.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Birth Month"
+          },
+          "birth_day": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 31.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Birth Day"
+          },
+          "birth_quarter": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 4.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Birth Quarter"
+          },
+          "birth_half": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 2.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Birth Half"
+          },
+          "forensic_age_min": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 150.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Forensic Age Min"
+          },
+          "forensic_age_max": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 150.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Forensic Age Max"
+          },
+          "offense_name": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Offense Name"
+          },
+          "offense_article_blhs": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 500.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Offense Article Blhs"
+          },
+          "offense_clause_blhs": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 10.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Offense Clause Blhs"
+          },
+          "asset_or_damage_vnd": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Asset Or Damage Vnd"
+          },
+          "max_penalty_years": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 50.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Max Penalty Years"
+          },
+          "severity": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/CrimeSeverity"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "is_intentional": {
+            "type": "boolean",
+            "title": "Is Intentional",
+            "default": true
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "offense_name"
+        ],
+        "title": "CriminalAgeInput",
+        "description": "Structured input for CRIMINAL_AGE deterministic solver."
+      },
+      "CriminalAgeResult": {
+        "properties": {
+          "subject_name": {
+            "type": "string",
+            "title": "Subject Name"
+          },
+          "age_years": {
+            "type": "number",
+            "title": "Age Years"
+          },
+          "art_417_applied": {
+            "type": "boolean",
+            "title": "Art 417 Applied"
+          },
+          "art_417_rule": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Art 417 Rule"
+          },
+          "liable_for_criminal_responsibility": {
+            "type": "boolean",
+            "title": "Liable For Criminal Responsibility"
+          },
+          "severity_resolved": {
+            "$ref": "#/components/schemas/CrimeSeverity"
+          },
+          "in_art_12_clause_2_catalog": {
+            "type": "boolean",
+            "title": "In Art 12 Clause 2 Catalog"
+          },
+          "matched_article_blhs": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Matched Article Blhs"
+          },
+          "resolved_from_db": {
+            "type": "boolean",
+            "title": "Resolved From Db",
+            "default": false
+          },
+          "source_clause_path": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source Clause Path"
+          },
+          "applicable_articles": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Applicable Articles"
+          },
+          "reasoning_summary": {
+            "type": "string",
+            "title": "Reasoning Summary"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "subject_name",
+          "age_years",
+          "art_417_applied",
+          "liable_for_criminal_responsibility",
+          "severity_resolved",
+          "in_art_12_clause_2_catalog",
+          "reasoning_summary"
+        ],
+        "title": "CriminalAgeResult",
+        "description": "Verified criminal age determination covering Art. 9, Art. 12(1)/(2), and Art. 417 BLTTHS."
+      },
+      "CurriculumChapterSummary": {
+        "properties": {
+          "chapter_number": {
+            "type": "integer",
+            "title": "Chapter Number"
+          },
+          "chapter_title": {
+            "type": "string",
+            "title": "Chapter Title"
+          },
+          "units": {
+            "items": {
+              "$ref": "#/components/schemas/CurriculumUnitItem"
+            },
+            "type": "array",
+            "title": "Units"
+          }
+        },
+        "type": "object",
+        "required": [
+          "chapter_number",
+          "chapter_title",
+          "units"
+        ],
+        "title": "CurriculumChapterSummary"
+      },
+      "CurriculumChaptersResponse": {
+        "properties": {
+          "total_units": {
+            "type": "integer",
+            "title": "Total Units"
+          },
+          "chapters": {
+            "items": {
+              "$ref": "#/components/schemas/CurriculumChapterSummary"
+            },
+            "type": "array",
+            "title": "Chapters"
+          }
+        },
+        "type": "object",
+        "required": [
+          "total_units",
+          "chapters"
+        ],
+        "title": "CurriculumChaptersResponse"
+      },
+      "CurriculumSearchHit": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "unit_code": {
+            "type": "string",
+            "title": "Unit Code"
+          },
+          "chapter_number": {
+            "type": "integer",
+            "title": "Chapter Number"
+          },
+          "chapter_title": {
+            "type": "string",
+            "title": "Chapter Title"
+          },
+          "section_title": {
+            "type": "string",
+            "title": "Section Title"
+          },
+          "unit_type": {
+            "type": "string",
+            "title": "Unit Type"
+          },
+          "content": {
+            "type": "string",
+            "title": "Content"
+          },
+          "legal_basis": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Legal Basis"
+          },
+          "rank_score": {
+            "type": "number",
+            "title": "Rank Score"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "unit_code",
+          "chapter_number",
+          "chapter_title",
+          "section_title",
+          "unit_type",
+          "content",
+          "legal_basis",
+          "rank_score"
+        ],
+        "title": "CurriculumSearchHit"
+      },
+      "CurriculumSearchRequest": {
+        "properties": {
+          "query": {
+            "type": "string",
+            "maxLength": 500,
+            "minLength": 2,
+            "pattern": "\\S",
+            "title": "Query"
+          },
+          "chapter_number": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 20.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Chapter Number"
+          },
+          "top_k": {
+            "type": "integer",
+            "maximum": 30.0,
+            "minimum": 1.0,
+            "title": "Top K",
+            "default": 8
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "query"
+        ],
+        "title": "CurriculumSearchRequest"
+      },
+      "CurriculumSearchResponse": {
+        "properties": {
+          "query": {
+            "type": "string",
+            "title": "Query"
+          },
+          "total_found": {
+            "type": "integer",
+            "title": "Total Found"
+          },
+          "hits": {
+            "items": {
+              "$ref": "#/components/schemas/CurriculumSearchHit"
+            },
+            "type": "array",
+            "title": "Hits"
+          }
+        },
+        "type": "object",
+        "required": [
+          "query",
+          "total_found",
+          "hits"
+        ],
+        "title": "CurriculumSearchResponse"
+      },
+      "CurriculumUnitItem": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "unit_code": {
+            "type": "string",
+            "title": "Unit Code"
+          },
+          "chapter_number": {
+            "type": "integer",
+            "title": "Chapter Number"
+          },
+          "chapter_title": {
+            "type": "string",
+            "title": "Chapter Title"
+          },
+          "section_title": {
+            "type": "string",
+            "title": "Section Title"
+          },
+          "unit_type": {
+            "type": "string",
+            "title": "Unit Type"
+          },
+          "content": {
+            "type": "string",
+            "title": "Content"
+          },
+          "legal_basis": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Legal Basis"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "unit_code",
+          "chapter_number",
+          "chapter_title",
+          "section_title",
+          "unit_type",
+          "content",
+          "legal_basis"
+        ],
+        "title": "CurriculumUnitItem"
+      },
+      "DocumentExtractResponse": {
+        "properties": {
+          "filename": {
+            "type": "string",
+            "title": "Filename"
+          },
+          "file_type": {
+            "type": "string",
+            "enum": [
+              "txt",
+              "md",
+              "docx",
+              "pdf"
+            ],
+            "title": "File Type"
+          },
+          "byte_size": {
+            "type": "integer",
+            "title": "Byte Size"
+          },
+          "total_characters": {
+            "type": "integer",
+            "title": "Total Characters"
+          },
+          "normalized_text": {
+            "type": "string",
+            "title": "Normalized Text"
+          },
+          "shared_context": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Shared Context"
+          },
+          "questions_count": {
+            "type": "integer",
+            "title": "Questions Count"
+          },
+          "questions": {
+            "items": {
+              "$ref": "#/components/schemas/ExtractedQuestionItem"
+            },
+            "type": "array",
+            "title": "Questions"
+          }
+        },
+        "type": "object",
+        "required": [
+          "filename",
+          "file_type",
+          "byte_size",
+          "total_characters",
+          "normalized_text",
+          "questions_count",
+          "questions"
+        ],
+        "title": "DocumentExtractResponse",
+        "description": "Response from POST /api/v1/study/extract-document."
+      },
+      "DocumentIngestRequest": {
+        "properties": {
+          "code": {
+            "type": "string",
+            "maxLength": 32,
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Code"
+          },
+          "title": {
+            "type": "string",
+            "maxLength": 350,
+            "minLength": 2,
+            "pattern": "\\S",
+            "title": "Title"
+          },
+          "doc_type": {
+            "type": "string",
+            "maxLength": 32,
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Doc Type"
+          },
+          "official_number": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 2,
+            "pattern": "\\S",
+            "title": "Official Number"
+          },
+          "issuing_body": {
+            "type": "string",
+            "maxLength": 150,
+            "minLength": 2,
+            "pattern": "\\S",
+            "title": "Issuing Body"
+          },
+          "effective_from": {
+            "type": "string",
+            "format": "date",
+            "title": "Effective From"
+          },
+          "effective_to": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Effective To"
+          },
+          "status": {
+            "$ref": "#/components/schemas/DocumentStatus",
+            "default": "ACTIVE"
+          },
+          "superseded_by_code": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 32
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Superseded By Code"
+          },
+          "articles": {
+            "items": {
+              "$ref": "#/components/schemas/ArticleIngestInput"
+            },
+            "type": "array",
+            "maxItems": 500,
+            "minItems": 1,
+            "title": "Articles"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "code",
+          "title",
+          "doc_type",
+          "official_number",
+          "issuing_body",
+          "effective_from",
+          "articles"
+        ],
+        "title": "DocumentIngestRequest"
+      },
+      "DocumentIngestResponse": {
+        "properties": {
+          "document_id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Document Id"
+          },
+          "code": {
+            "type": "string",
+            "title": "Code"
+          },
+          "status": {
+            "$ref": "#/components/schemas/DocumentStatus"
+          },
+          "articles_ingested": {
+            "type": "integer",
+            "title": "Articles Ingested"
+          },
+          "clauses_generated": {
+            "type": "integer",
+            "title": "Clauses Generated"
+          },
+          "source_sha256": {
+            "type": "string",
+            "title": "Source Sha256"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Updated At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "document_id",
+          "code",
+          "status",
+          "articles_ingested",
+          "clauses_generated",
+          "source_sha256",
+          "updated_at"
+        ],
+        "title": "DocumentIngestResponse"
+      },
+      "DocumentStatus": {
+        "type": "string",
+        "enum": [
+          "ACTIVE",
+          "SUPERSEDED",
+          "REPEALED"
+        ],
+        "title": "DocumentStatus",
+        "description": "Temporal validity status of a legal normative document."
+      },
+      "ExamArchetype": {
+        "type": "string",
+        "enum": [
+          "AUTO",
+          "CIVIL_INHERIT",
+          "CRIMINAL_AGE",
+          "VPPL_ELEMENTS",
+          "QPPL_STRUCTURE",
+          "QHPL_STRUCTURE",
+          "TRUE_FALSE",
+          "GENERAL_THEORY",
+          "FREE_CHAT"
+        ],
+        "title": "ExamArchetype",
+        "description": "Legal problem archetypes supported by Neuro-Symbolic and DUT Barem solvers."
+      },
+      "ExtractedQuestionItem": {
+        "properties": {
+          "index": {
+            "type": "integer",
+            "title": "Index"
+          },
+          "section_title": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Section Title"
+          },
+          "question_text": {
+            "type": "string",
+            "title": "Question Text"
+          },
+          "full_prompt": {
+            "type": "string",
+            "title": "Full Prompt"
+          },
+          "detected_archetype": {
+            "$ref": "#/components/schemas/ExamArchetype"
+          }
+        },
+        "type": "object",
+        "required": [
+          "index",
+          "question_text",
+          "full_prompt",
+          "detected_archetype"
+        ],
+        "title": "ExtractedQuestionItem",
+        "description": "Single extracted exam question preserving shared case context."
+      },
+      "GuardrailAuditResponse": {
+        "properties": {
+          "citations": {
+            "items": {
+              "$ref": "#/components/schemas/AuditedCitation"
+            },
+            "type": "array",
+            "title": "Citations"
+          },
+          "guardrail": {
+            "$ref": "#/components/schemas/GuardrailAuditResult"
+          }
+        },
+        "type": "object",
+        "required": [
+          "citations",
+          "guardrail"
+        ],
+        "title": "GuardrailAuditResponse",
+        "description": "Unified citation audit contract for Wave 2 SSE and Wave 3 Frontend."
+      },
+      "GuardrailAuditResult": {
+        "properties": {
+          "total_citations": {
+            "type": "integer",
+            "title": "Total Citations"
+          },
+          "verified_active_count": {
+            "type": "integer",
+            "title": "Verified Active Count"
+          },
+          "warn_superseded_count": {
+            "type": "integer",
+            "title": "Warn Superseded Count"
+          },
+          "unverified_clause_count": {
+            "type": "integer",
+            "title": "Unverified Clause Count"
+          },
+          "unverified_article_count": {
+            "type": "integer",
+            "title": "Unverified Article Count"
+          },
+          "external_statute_count": {
+            "type": "integer",
+            "title": "External Statute Count"
+          },
+          "precision": {
+            "type": "number",
+            "title": "Precision"
+          },
+          "has_cjk_leak": {
+            "type": "boolean",
+            "title": "Has Cjk Leak"
+          },
+          "cjk_snippets": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Cjk Snippets"
+          },
+          "anchor_consistent": {
+            "type": "boolean",
+            "title": "Anchor Consistent"
+          },
+          "anchor_discrepancies": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Anchor Discrepancies"
+          },
+          "severe_violation": {
+            "type": "boolean",
+            "title": "Severe Violation"
+          },
+          "latency_ms": {
+            "type": "number",
+            "title": "Latency Ms"
+          },
+          "citations": {
+            "items": {
+              "$ref": "#/components/schemas/AuditedCitation"
+            },
+            "type": "array",
+            "title": "Citations"
+          },
+          "verified_citations": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Verified Citations"
+          },
+          "unverified_citations": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Unverified Citations"
+          },
+          "superseded_warnings": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Superseded Warnings"
+          }
+        },
+        "type": "object",
+        "required": [
+          "total_citations",
+          "verified_active_count",
+          "warn_superseded_count",
+          "unverified_clause_count",
+          "unverified_article_count",
+          "external_statute_count",
+          "precision",
+          "has_cjk_leak",
+          "anchor_consistent",
+          "severe_violation",
+          "latency_ms"
+        ],
+        "title": "GuardrailAuditResult",
+        "description": "Full sub-10ms guardrail audit report across citations, CJK leaks, and symbolic anchors."
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "HeirNode-Input": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Id"
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Name"
+          },
+          "relation": {
+            "$ref": "#/components/schemas/HeirRelation"
+          },
+          "age": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 150.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Age"
+          },
+          "is_minor": {
+            "type": "boolean",
+            "title": "Is Minor",
+            "default": false
+          },
+          "is_incapable_of_work": {
+            "type": "boolean",
+            "title": "Is Incapable Of Work",
+            "default": false
+          },
+          "status": {
+            "$ref": "#/components/schemas/HeirStatus",
+            "default": "ALIVE"
+          },
+          "will_share_fraction": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 32
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Will Share Fraction"
+          },
+          "will_amount_vnd": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Will Amount Vnd"
+          },
+          "is_di_tang_646": {
+            "type": "boolean",
+            "title": "Is Di Tang 646",
+            "default": false
+          },
+          "children": {
+            "items": {
+              "$ref": "#/components/schemas/HeirNode-Input"
+            },
+            "type": "array",
+            "title": "Children"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "relation"
+        ],
+        "title": "HeirNode",
+        "description": "Recursive heir tree node for Art. 651 orders 1-3, Art. 652 representation, and wills."
+      },
+      "HeirNode-Output": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Id"
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Name"
+          },
+          "relation": {
+            "$ref": "#/components/schemas/HeirRelation"
+          },
+          "age": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 150.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Age"
+          },
+          "is_minor": {
+            "type": "boolean",
+            "title": "Is Minor",
+            "default": false
+          },
+          "is_incapable_of_work": {
+            "type": "boolean",
+            "title": "Is Incapable Of Work",
+            "default": false
+          },
+          "status": {
+            "$ref": "#/components/schemas/HeirStatus",
+            "default": "ALIVE"
+          },
+          "will_share_fraction": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 32
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Will Share Fraction"
+          },
+          "will_amount_vnd": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Will Amount Vnd"
+          },
+          "is_di_tang_646": {
+            "type": "boolean",
+            "title": "Is Di Tang 646",
+            "default": false
+          },
+          "children": {
+            "items": {
+              "$ref": "#/components/schemas/HeirNode-Output"
+            },
+            "type": "array",
+            "title": "Children"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "relation"
+        ],
+        "title": "HeirNode",
+        "description": "Recursive heir tree node for Art. 651 orders 1-3, Art. 652 representation, and wills."
+      },
+      "HeirRelation": {
+        "type": "string",
+        "enum": [
+          "SPOUSE",
+          "CHILD",
+          "FATHER",
+          "MOTHER",
+          "PATERNAL_GRANDFATHER",
+          "PATERNAL_GRANDMOTHER",
+          "MATERNAL_GRANDFATHER",
+          "MATERNAL_GRANDMOTHER",
+          "SIBLING",
+          "GRANDCHILD_DIRECT",
+          "GREAT_GRANDPARENT",
+          "UNCLE_AUNT",
+          "NEPHEW_NIECE",
+          "GRANDCHILD_REPRESENTATION",
+          "OTHER_WILL_BENEFICIARY"
+        ],
+        "title": "HeirRelation",
+        "description": "Statutory (Orders 1, 2, 3 under Art. 651), representation (Art. 652), or will relation."
+      },
+      "HeirShareAllocation": {
+        "properties": {
+          "heir_id": {
+            "type": "string",
+            "title": "Heir Id"
+          },
+          "heir_name": {
+            "type": "string",
+            "title": "Heir Name"
+          },
+          "relation": {
+            "$ref": "#/components/schemas/HeirRelation"
+          },
+          "exact_fraction": {
+            "type": "string",
+            "title": "Exact Fraction"
+          },
+          "amount_vnd": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Amount Vnd"
+          },
+          "forced_heir_644_topup_vnd": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Forced Heir 644 Topup Vnd",
+            "default": 0
+          },
+          "legal_basis": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Legal Basis"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "heir_id",
+          "heir_name",
+          "relation",
+          "exact_fraction",
+          "amount_vnd"
+        ],
+        "title": "HeirShareAllocation",
+        "description": "Exact fraction and VND allocation for one beneficiary."
+      },
+      "HeirStatus": {
+        "type": "string",
+        "enum": [
+          "ALIVE",
+          "PREDECEASED",
+          "DISINHERITED",
+          "UNWORTHY_621",
+          "DISCLAIMED_620"
+        ],
+        "title": "HeirStatus",
+        "description": "Eligibility status under Civil Code 2015."
+      },
+      "InheritanceCaseState-Input": {
+        "properties": {
+          "deceased_name": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Deceased Name",
+            "default": "Người để lại di sản"
+          },
+          "spouse_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Spouse Name"
+          },
+          "tai_san_chung_vnd": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Tai San Chung Vnd",
+            "default": 0
+          },
+          "tai_san_rieng_vnd": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Tai San Rieng Vnd",
+            "default": 0
+          },
+          "no_chung_vo_chong_vnd": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "No Chung Vo Chong Vnd",
+            "default": 0
+          },
+          "no_rieng_vnd": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "No Rieng Vnd",
+            "default": 0
+          },
+          "chi_phi_mai_tang_vnd": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Chi Phi Mai Tang Vnd",
+            "default": 0
+          },
+          "has_valid_will": {
+            "type": "boolean",
+            "title": "Has Valid Will",
+            "default": false
+          },
+          "heirs": {
+            "items": {
+              "$ref": "#/components/schemas/HeirNode-Input"
+            },
+            "type": "array",
+            "title": "Heirs"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "InheritanceCaseState",
+        "description": "Canonical structured state for deterministic Civil Code 2015 inheritance solving."
+      },
+      "InheritanceCaseState-Output": {
+        "properties": {
+          "deceased_name": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Deceased Name",
+            "default": "Người để lại di sản"
+          },
+          "spouse_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Spouse Name"
+          },
+          "tai_san_chung_vnd": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Tai San Chung Vnd",
+            "default": 0
+          },
+          "tai_san_rieng_vnd": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Tai San Rieng Vnd",
+            "default": 0
+          },
+          "no_chung_vo_chong_vnd": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "No Chung Vo Chong Vnd",
+            "default": 0
+          },
+          "no_rieng_vnd": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "No Rieng Vnd",
+            "default": 0
+          },
+          "chi_phi_mai_tang_vnd": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Chi Phi Mai Tang Vnd",
+            "default": 0
+          },
+          "has_valid_will": {
+            "type": "boolean",
+            "title": "Has Valid Will",
+            "default": false
+          },
+          "heirs": {
+            "items": {
+              "$ref": "#/components/schemas/HeirNode-Output"
+            },
+            "type": "array",
+            "title": "Heirs"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "InheritanceCaseState",
+        "description": "Canonical structured state for deterministic Civil Code 2015 inheritance solving."
+      },
+      "InheritanceSolverResult": {
+        "properties": {
+          "net_estate_vnd": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Net Estate Vnd"
+          },
+          "intestate_order_used": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Intestate Order Used"
+          },
+          "art_644_applied": {
+            "type": "boolean",
+            "title": "Art 644 Applied",
+            "default": false
+          },
+          "state_escheat_622_vnd": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "State Escheat 622 Vnd",
+            "default": 0
+          },
+          "allocations": {
+            "items": {
+              "$ref": "#/components/schemas/HeirShareAllocation"
+            },
+            "type": "array",
+            "title": "Allocations"
+          },
+          "conservation_verified": {
+            "type": "boolean",
+            "title": "Conservation Verified"
+          },
+          "steps": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Steps"
+          },
+          "citations": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Citations"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "net_estate_vnd",
+          "conservation_verified"
+        ],
+        "title": "InheritanceSolverResult",
+        "description": "Verified deterministic output from the inheritance solver."
+      },
+      "LLMStatusResponse": {
+        "properties": {
+          "provider": {
+            "type": "string",
+            "title": "Provider"
+          },
+          "configured": {
+            "type": "boolean",
+            "title": "Configured"
+          },
+          "reachable": {
+            "type": "boolean",
+            "title": "Reachable"
+          },
+          "raw_llm_available": {
+            "type": "boolean",
+            "title": "Raw Llm Available"
+          },
+          "model_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Model Name"
+          },
+          "fast_model_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Fast Model Name"
+          },
+          "endpoint": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Endpoint"
+          },
+          "fallback_mode": {
+            "type": "string",
+            "title": "Fallback Mode"
+          },
+          "detail": {
+            "type": "string",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "required": [
+          "provider",
+          "configured",
+          "reachable",
+          "raw_llm_available",
+          "model_name",
+          "fast_model_name",
+          "endpoint",
+          "fallback_mode",
+          "detail"
+        ],
+        "title": "LLMStatusResponse",
+        "description": "Admin/Lecturer diagnostic status for configured LLM Gateway."
+      },
+      "LegalArticleDetailResponse": {
+        "properties": {
+          "article": {
+            "$ref": "#/components/schemas/LegalArticleSummary"
+          },
+          "clauses": {
+            "items": {
+              "$ref": "#/components/schemas/ClauseItem"
+            },
+            "type": "array",
+            "title": "Clauses"
+          },
+          "temporal_warning": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/TemporalWarning"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "article",
+          "clauses"
+        ],
+        "title": "LegalArticleDetailResponse"
+      },
+      "LegalArticleSummary": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "law_code": {
+            "type": "string",
+            "title": "Law Code"
+          },
+          "law_title": {
+            "type": "string",
+            "title": "Law Title"
+          },
+          "article_number": {
+            "type": "integer",
+            "title": "Article Number"
+          },
+          "article_code": {
+            "type": "string",
+            "title": "Article Code"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "chapter_title": {
+            "type": "string",
+            "title": "Chapter Title"
+          },
+          "full_text": {
+            "type": "string",
+            "title": "Full Text"
+          },
+          "status": {
+            "$ref": "#/components/schemas/DocumentStatus"
+          },
+          "effective_from": {
+            "type": "string",
+            "format": "date",
+            "title": "Effective From"
+          },
+          "effective_to": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Effective To"
+          },
+          "superseded_by_code": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Superseded By Code"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "law_code",
+          "law_title",
+          "article_number",
+          "article_code",
+          "title",
+          "chapter_title",
+          "full_text",
+          "status",
+          "effective_from",
+          "effective_to",
+          "superseded_by_code"
+        ],
+        "title": "LegalArticleSummary"
+      },
+      "LegalDocumentSummary": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "code": {
+            "type": "string",
+            "title": "Code"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "doc_type": {
+            "type": "string",
+            "title": "Doc Type"
+          },
+          "official_number": {
+            "type": "string",
+            "title": "Official Number"
+          },
+          "issuing_body": {
+            "type": "string",
+            "title": "Issuing Body"
+          },
+          "effective_from": {
+            "type": "string",
+            "format": "date",
+            "title": "Effective From"
+          },
+          "effective_to": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Effective To"
+          },
+          "status": {
+            "$ref": "#/components/schemas/DocumentStatus"
+          },
+          "superseded_by_code": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Superseded By Code"
+          },
+          "article_count": {
+            "type": "integer",
+            "title": "Article Count"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "code",
+          "title",
+          "doc_type",
+          "official_number",
+          "issuing_body",
+          "effective_from",
+          "effective_to",
+          "status",
+          "superseded_by_code",
+          "article_count"
+        ],
+        "title": "LegalDocumentSummary"
+      },
+      "LoginRequest": {
+        "properties": {
+          "email": {
+            "type": "string",
+            "format": "email",
+            "title": "Email"
+          },
+          "password": {
+            "type": "string",
+            "maxLength": 128,
+            "minLength": 8,
+            "pattern": "\\S",
+            "title": "Password"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "email",
+          "password"
+        ],
+        "title": "LoginRequest",
+        "description": "Login credentials DTO."
+      },
+      "LogoutRequest": {
+        "properties": {
+          "refresh_token": {
+            "type": "string",
+            "maxLength": 2048,
+            "minLength": 20,
+            "pattern": "\\S",
+            "title": "Refresh Token"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "refresh_token"
+        ],
+        "title": "LogoutRequest",
+        "description": "Logout refresh token revocation DTO."
+      },
+      "PatchOpType": {
+        "type": "string",
+        "enum": [
+          "SET_FIELD",
+          "UPDATE_HEIR_STATUS",
+          "ADD_HEIR",
+          "REMOVE_HEIR"
+        ],
+        "title": "PatchOpType",
+        "description": "Supported deterministic What-If state mutations."
+      },
+      "PatchOperation": {
+        "properties": {
+          "op": {
+            "$ref": "#/components/schemas/PatchOpType"
+          },
+          "target_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Target Id"
+          },
+          "field": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Field"
+          },
+          "value": {
+            "title": "Value"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "op"
+        ],
+        "title": "PatchOperation",
+        "description": "Single deterministic mutation applied to InheritanceCaseState."
+      },
+      "RefreshRequest": {
+        "properties": {
+          "refresh_token": {
+            "type": "string",
+            "maxLength": 2048,
+            "minLength": 20,
+            "pattern": "\\S",
+            "title": "Refresh Token"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "refresh_token"
+        ],
+        "title": "RefreshRequest",
+        "description": "Refresh token rotation DTO."
+      },
+      "RegenerateRequest": {
+        "properties": {
+          "content": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 12000,
+                "minLength": 2,
+                "pattern": "\\S"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Content"
+          },
+          "study_mode": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/StudyMode"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "archetype_mode": {
+            "type": "string",
+            "maxLength": 32,
+            "title": "Archetype Mode",
+            "default": "AUTO"
+          },
+          "stream": {
+            "type": "boolean",
+            "title": "Stream",
+            "default": false
+          },
+          "enable_self_repair": {
+            "type": "boolean",
+            "title": "Enable Self Repair",
+            "default": true
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "RegenerateRequest",
+        "description": "Edit or re-run an existing conversation turn in place."
+      },
+      "RegisterRequest": {
+        "properties": {
+          "email": {
+            "type": "string",
+            "format": "email",
+            "title": "Email"
+          },
+          "password": {
+            "type": "string",
+            "maxLength": 128,
+            "minLength": 8,
+            "pattern": "\\S",
+            "title": "Password"
+          },
+          "full_name": {
+            "type": "string",
+            "maxLength": 150,
+            "minLength": 2,
+            "pattern": "\\S",
+            "title": "Full Name"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "email",
+          "password",
+          "full_name"
+        ],
+        "title": "RegisterRequest",
+        "description": "Public self-registration DTO (always creates a STUDENT account)."
+      },
+      "RubricCriterionScore": {
+        "properties": {
+          "criterion": {
+            "type": "string",
+            "title": "Criterion"
+          },
+          "max_points": {
+            "type": "number",
+            "title": "Max Points"
+          },
+          "awarded_points": {
+            "type": "number",
+            "title": "Awarded Points"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "PASS",
+              "PARTIAL",
+              "MISSING",
+              "ERROR"
+            ],
+            "title": "Status"
+          },
+          "comment": {
+            "type": "string",
+            "title": "Comment"
+          }
+        },
+        "type": "object",
+        "required": [
+          "criterion",
+          "max_points",
+          "awarded_points",
+          "status",
+          "comment"
+        ],
+        "title": "RubricCriterionScore",
+        "description": "Single grading rubric item scored against DUT Barem or statutory rules."
+      },
+      "SessionCreateRequest": {
+        "properties": {
+          "title": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200,
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Title"
+          },
+          "study_mode": {
+            "$ref": "#/components/schemas/StudyMode",
+            "default": "EXAM_BAREM_SOLVER"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "SessionCreateRequest",
+        "description": "Create a new server-owned study session."
+      },
+      "SessionDetailResponse": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "is_title_locked": {
+            "type": "boolean",
+            "title": "Is Title Locked"
+          },
+          "study_mode": {
+            "type": "string",
+            "title": "Study Mode"
+          },
+          "is_pinned": {
+            "type": "boolean",
+            "title": "Is Pinned"
+          },
+          "structured_state": {
+            "type": "object",
+            "title": "Structured State"
+          },
+          "messages": {
+            "items": {
+              "$ref": "#/components/schemas/StudyMessageItem"
+            },
+            "type": "array",
+            "title": "Messages"
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Created At"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Updated At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "is_title_locked",
+          "study_mode",
+          "is_pinned",
+          "created_at",
+          "updated_at"
+        ],
+        "title": "SessionDetailResponse",
+        "description": "Full study session details including structured state and ordered message turns."
+      },
+      "SessionListResponse": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/SessionSummary"
+            },
+            "type": "array",
+            "title": "Items"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "limit": {
+            "type": "integer",
+            "title": "Limit"
+          },
+          "offset": {
+            "type": "integer",
+            "title": "Offset"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items",
+          "total",
+          "limit",
+          "offset"
+        ],
+        "title": "SessionListResponse",
+        "description": "Paginated list of user-owned study sessions."
+      },
+      "SessionSummary": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "is_title_locked": {
+            "type": "boolean",
+            "title": "Is Title Locked"
+          },
+          "study_mode": {
+            "type": "string",
+            "title": "Study Mode"
+          },
+          "is_pinned": {
+            "type": "boolean",
+            "title": "Is Pinned"
+          },
+          "message_count": {
+            "type": "integer",
+            "title": "Message Count"
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Created At"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Updated At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "is_title_locked",
+          "study_mode",
+          "is_pinned",
+          "message_count",
+          "created_at",
+          "updated_at"
+        ],
+        "title": "SessionSummary",
+        "description": "Paginated study session summary."
+      },
+      "SessionUpdateRequest": {
+        "properties": {
+          "title": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200,
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Title"
+          },
+          "is_pinned": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Is Pinned"
+          },
+          "study_mode": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/StudyMode"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "SessionUpdateRequest",
+        "description": "Patch title (locks auto-overwrite), pin state, or active study mode."
+      },
+      "StudyChatRequest": {
+        "properties": {
+          "session_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uuid"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Session Id"
+          },
+          "query": {
+            "type": "string",
+            "maxLength": 12000,
+            "minLength": 2,
+            "pattern": "\\S",
+            "title": "Query"
+          },
+          "study_mode": {
+            "$ref": "#/components/schemas/StudyMode",
+            "default": "EXAM_BAREM_SOLVER"
+          },
+          "archetype_mode": {
+            "type": "string",
+            "maxLength": 32,
+            "title": "Archetype Mode",
+            "default": "AUTO"
+          },
+          "stream": {
+            "type": "boolean",
+            "title": "Stream",
+            "default": false
+          },
+          "enable_self_repair": {
+            "type": "boolean",
+            "title": "Enable Self Repair",
+            "default": true
+          },
+          "as_of_date": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "As Of Date"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "query"
+        ],
+        "title": "StudyChatRequest",
+        "description": "Unified request for POST /api/v1/study/chat (JSON or SSE stream)."
+      },
+      "StudyChatResponse": {
+        "properties": {
+          "session_id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Session Id"
+          },
+          "turn_index": {
+            "type": "integer",
+            "title": "Turn Index"
+          },
+          "study_mode": {
+            "$ref": "#/components/schemas/StudyMode"
+          },
+          "archetype_mode": {
+            "$ref": "#/components/schemas/ExamArchetype"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "answer": {
+            "type": "string",
+            "title": "Answer"
+          },
+          "reasoning_trace": {
+            "type": "string",
+            "title": "Reasoning Trace",
+            "default": ""
+          },
+          "provenance": {
+            "type": "object",
+            "title": "Provenance"
+          },
+          "symbolic_anchor": {
+            "anyOf": [
+              {
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Symbolic Anchor"
+          },
+          "citation_audit": {
+            "$ref": "#/components/schemas/GuardrailAuditResult"
+          },
+          "telemetry": {
+            "type": "object",
+            "title": "Telemetry"
+          },
+          "was_repaired": {
+            "type": "boolean",
+            "title": "Was Repaired",
+            "default": false
+          }
+        },
+        "type": "object",
+        "required": [
+          "session_id",
+          "turn_index",
+          "study_mode",
+          "archetype_mode",
+          "title",
+          "answer",
+          "citation_audit"
+        ],
+        "title": "StudyChatResponse",
+        "description": "Non-streaming response for POST /api/v1/study/chat and in-place regenerate."
+      },
+      "StudyGradeRequest": {
+        "properties": {
+          "question": {
+            "type": "string",
+            "maxLength": 12000,
+            "minLength": 2,
+            "pattern": "\\S",
+            "title": "Question"
+          },
+          "student_draft": {
+            "type": "string",
+            "maxLength": 12000,
+            "minLength": 2,
+            "pattern": "\\S",
+            "title": "Student Draft"
+          },
+          "rubric_hint": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 2000
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rubric Hint"
+          },
+          "session_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uuid"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Session Id"
+          },
+          "archetype_mode": {
+            "type": "string",
+            "maxLength": 32,
+            "title": "Archetype Mode",
+            "default": "AUTO"
+          },
+          "stream": {
+            "type": "boolean",
+            "title": "Stream",
+            "default": false
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "question",
+          "student_draft"
+        ],
+        "title": "StudyGradeRequest",
+        "description": "Request for STUDENT_DRAFT_GRADER mode (POST /api/v1/study/grade)."
+      },
+      "StudyGradeResponse": {
+        "properties": {
+          "submission_id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Submission Id"
+          },
+          "archetype_mode": {
+            "$ref": "#/components/schemas/ExamArchetype"
+          },
+          "total_score": {
+            "type": "number",
+            "title": "Total Score"
+          },
+          "max_score": {
+            "type": "number",
+            "title": "Max Score",
+            "default": 10.0
+          },
+          "criteria": {
+            "items": {
+              "$ref": "#/components/schemas/RubricCriterionScore"
+            },
+            "type": "array",
+            "title": "Criteria"
+          },
+          "errors_detected": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Errors Detected"
+          },
+          "missing_elements": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Missing Elements"
+          },
+          "suggestions": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Suggestions"
+          },
+          "citation_audit": {
+            "$ref": "#/components/schemas/GuardrailAuditResult"
+          },
+          "feedback_markdown": {
+            "type": "string",
+            "title": "Feedback Markdown"
+          },
+          "telemetry": {
+            "type": "object",
+            "title": "Telemetry"
+          }
+        },
+        "type": "object",
+        "required": [
+          "submission_id",
+          "archetype_mode",
+          "total_score",
+          "criteria",
+          "citation_audit",
+          "feedback_markdown"
+        ],
+        "title": "StudyGradeResponse",
+        "description": "Structured evaluation returned by STUDENT_DRAFT_GRADER."
+      },
+      "StudyMessageItem": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "turn_index": {
+            "type": "integer",
+            "title": "Turn Index"
+          },
+          "role": {
+            "type": "string",
+            "title": "Role"
+          },
+          "content": {
+            "type": "string",
+            "title": "Content"
+          },
+          "reasoning_trace": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reasoning Trace"
+          },
+          "provenance": {
+            "type": "object",
+            "title": "Provenance"
+          },
+          "telemetry": {
+            "type": "object",
+            "title": "Telemetry"
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Created At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "turn_index",
+          "role",
+          "content",
+          "created_at"
+        ],
+        "title": "StudyMessageItem",
+        "description": "Serialized conversation turn stored in PostgreSQL."
+      },
+      "StudyMode": {
+        "type": "string",
+        "enum": [
+          "EXAM_BAREM_SOLVER",
+          "STUDENT_DRAFT_GRADER",
+          "FLEXIBLE_LEGAL_QA"
+        ],
+        "title": "StudyMode",
+        "description": "Three pedagogical EdTech interaction modes."
+      },
+      "SupersedeDocumentRequest": {
+        "properties": {
+          "superseded_by_code": {
+            "type": "string",
+            "maxLength": 32,
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Superseded By Code"
+          },
+          "effective_to": {
+            "type": "string",
+            "format": "date",
+            "title": "Effective To"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "superseded_by_code",
+          "effective_to"
+        ],
+        "title": "SupersedeDocumentRequest"
+      },
+      "TelemetryStatusResponse": {
+        "properties": {
+          "otel_enabled": {
+            "type": "boolean",
+            "title": "Otel Enabled"
+          },
+          "otlp_configured": {
+            "type": "boolean",
+            "title": "Otlp Configured"
+          },
+          "service_name": {
+            "type": "string",
+            "title": "Service Name"
+          },
+          "app_version": {
+            "type": "string",
+            "title": "App Version"
+          },
+          "log_format": {
+            "type": "string",
+            "title": "Log Format"
+          },
+          "uptime_seconds": {
+            "type": "number",
+            "title": "Uptime Seconds"
+          },
+          "requests_total": {
+            "type": "integer",
+            "title": "Requests Total"
+          },
+          "status_2xx": {
+            "type": "integer",
+            "title": "Status 2Xx"
+          },
+          "status_4xx": {
+            "type": "integer",
+            "title": "Status 4Xx"
+          },
+          "status_429": {
+            "type": "integer",
+            "title": "Status 429"
+          },
+          "status_5xx": {
+            "type": "integer",
+            "title": "Status 5Xx"
+          },
+          "symbolic_solves_total": {
+            "type": "integer",
+            "title": "Symbolic Solves Total"
+          },
+          "guardrail_audits_total": {
+            "type": "integer",
+            "title": "Guardrail Audits Total"
+          },
+          "guardrail_repairs_total": {
+            "type": "integer",
+            "title": "Guardrail Repairs Total"
+          },
+          "recent_latency_p95_ms": {
+            "type": "number",
+            "title": "Recent Latency P95 Ms"
+          },
+          "recent_guardrail_p95_ms": {
+            "type": "number",
+            "title": "Recent Guardrail P95 Ms"
+          }
+        },
+        "type": "object",
+        "required": [
+          "otel_enabled",
+          "otlp_configured",
+          "service_name",
+          "app_version",
+          "log_format",
+          "uptime_seconds",
+          "requests_total",
+          "status_2xx",
+          "status_4xx",
+          "status_429",
+          "status_5xx",
+          "symbolic_solves_total",
+          "guardrail_audits_total",
+          "guardrail_repairs_total",
+          "recent_latency_p95_ms",
+          "recent_guardrail_p95_ms"
+        ],
+        "title": "TelemetryStatusResponse",
+        "description": "Operational metrics and OpenTelemetry configuration snapshot (ADMIN only)."
+      },
+      "TemporalWarning": {
+        "properties": {
+          "law_code": {
+            "type": "string",
+            "title": "Law Code"
+          },
+          "status": {
+            "$ref": "#/components/schemas/DocumentStatus"
+          },
+          "effective_from": {
+            "type": "string",
+            "format": "date",
+            "title": "Effective From"
+          },
+          "effective_to": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Effective To"
+          },
+          "superseded_by_code": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Superseded By Code"
+          },
+          "message": {
+            "type": "string",
+            "title": "Message"
+          }
+        },
+        "type": "object",
+        "required": [
+          "law_code",
+          "status",
+          "effective_from",
+          "effective_to",
+          "superseded_by_code",
+          "message"
+        ],
+        "title": "TemporalWarning"
+      },
+      "TokenPairResponse": {
+        "properties": {
+          "access_token": {
+            "type": "string",
+            "title": "Access Token"
+          },
+          "refresh_token": {
+            "type": "string",
+            "title": "Refresh Token"
+          },
+          "token_type": {
+            "type": "string",
+            "title": "Token Type",
+            "default": "bearer"
+          },
+          "expires_in": {
+            "type": "integer",
+            "title": "Expires In"
+          },
+          "user": {
+            "$ref": "#/components/schemas/UserResponse"
+          }
+        },
+        "type": "object",
+        "required": [
+          "access_token",
+          "refresh_token",
+          "expires_in",
+          "user"
+        ],
+        "title": "TokenPairResponse",
+        "description": "Stateless access + refresh token pair DTO."
+      },
+      "UserResponse": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "email": {
+            "type": "string",
+            "title": "Email"
+          },
+          "full_name": {
+            "type": "string",
+            "title": "Full Name"
+          },
+          "role": {
+            "$ref": "#/components/schemas/UserRole"
+          },
+          "is_active": {
+            "type": "boolean",
+            "title": "Is Active"
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Created At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "email",
+          "full_name",
+          "role",
+          "is_active",
+          "created_at"
+        ],
+        "title": "UserResponse",
+        "description": "Public representation of an authenticated user."
+      },
+      "UserRole": {
+        "type": "string",
+        "enum": [
+          "STUDENT",
+          "LECTURER",
+          "ADMIN"
+        ],
+        "title": "UserRole",
+        "description": "Supported RBAC roles for VietLaw EdTech Enterprise."
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      },
+      "VerifyCriminalAgeRequest": {
+        "properties": {
+          "query": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 8000,
+                "minLength": 2,
+                "pattern": "\\S"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Query"
+          },
+          "structured_input": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/CriminalAgeInput"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "VerifyCriminalAgeRequest",
+        "description": "Request payload for POST /api/v1/verify/criminal-age."
+      },
+      "VerifyCriminalAgeResponse": {
+        "properties": {
+          "extraction_method": {
+            "type": "string",
+            "enum": [
+              "llm_structured",
+              "deterministic_fallback",
+              "direct_state"
+            ],
+            "title": "Extraction Method"
+          },
+          "structured_input": {
+            "$ref": "#/components/schemas/CriminalAgeInput"
+          },
+          "result": {
+            "$ref": "#/components/schemas/CriminalAgeResult"
+          },
+          "conclusion": {
+            "type": "string",
+            "title": "Conclusion"
+          },
+          "latency_ms": {
+            "type": "number",
+            "title": "Latency Ms"
+          }
+        },
+        "type": "object",
+        "required": [
+          "extraction_method",
+          "structured_input",
+          "result",
+          "conclusion",
+          "latency_ms"
+        ],
+        "title": "VerifyCriminalAgeResponse",
+        "description": "Response payload for POST /api/v1/verify/criminal-age."
+      },
+      "VerifyGuardrailRequest": {
+        "properties": {
+          "text": {
+            "type": "string",
+            "maxLength": 8000,
+            "minLength": 2,
+            "pattern": "\\S",
+            "title": "Text"
+          },
+          "symbolic_anchor": {
+            "anyOf": [
+              {
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Symbolic Anchor"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "text"
+        ],
+        "title": "VerifyGuardrailRequest",
+        "description": "Request payload for POST /api/v1/verify/guardrail."
+      },
+      "VerifyInheritanceRequest": {
+        "properties": {
+          "query": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 8000,
+                "minLength": 2,
+                "pattern": "\\S"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Query"
+          },
+          "case_state": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/InheritanceCaseState-Input"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "patches": {
+            "items": {
+              "$ref": "#/components/schemas/PatchOperation"
+            },
+            "type": "array",
+            "title": "Patches"
+          },
+          "slots_override": {
+            "anyOf": [
+              {
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Slots Override"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "VerifyInheritanceRequest",
+        "description": "Request payload for POST /api/v1/verify/inheritance."
+      },
+      "VerifyInheritanceResponse": {
+        "properties": {
+          "extraction_method": {
+            "type": "string",
+            "enum": [
+              "llm_structured",
+              "deterministic_fallback",
+              "direct_state"
+            ],
+            "title": "Extraction Method"
+          },
+          "case_state": {
+            "$ref": "#/components/schemas/InheritanceCaseState-Output"
+          },
+          "result": {
+            "$ref": "#/components/schemas/InheritanceSolverResult"
+          },
+          "solution_text": {
+            "type": "string",
+            "title": "Solution Text"
+          },
+          "latency_ms": {
+            "type": "number",
+            "title": "Latency Ms"
+          }
+        },
+        "type": "object",
+        "required": [
+          "extraction_method",
+          "case_state",
+          "result",
+          "solution_text",
+          "latency_ms"
+        ],
+        "title": "VerifyInheritanceResponse",
+        "description": "Response payload for POST /api/v1/verify/inheritance."
+      }
+    },
+    "securitySchemes": {
+      "HTTPBearer": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  }
+}
